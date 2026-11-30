@@ -12,6 +12,7 @@ Uso (en Windows, `py` en lugar de `python`):
   py run.py semillas --set red.familia=transfer                   # 30 semillas de la mejor configuración
   py run.py figuras                                               # figuras de comparación (sin reentrenar)
   py run.py evaluacion                                            # Grad-CAM, alertas, por grupo, arquitecturas
+  py run.py demo                                                  # demostración < 2 min (sin reentrenar)
 
 Opciones comunes:
   --config configs/m2.yaml       archivo de configuración
@@ -30,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 from m2.utils import entorno, load_config, resolve, set_seed  # noqa: E402
 
-PASOS = ["inventario", "duplicados", "particion", "preproceso", "baseline", "entrenar", "busqueda", "semillas", "figuras", "evaluacion"]
+PASOS = ["inventario", "duplicados", "particion", "preproceso", "baseline", "entrenar", "busqueda", "semillas", "figuras", "evaluacion", "demo"]
 COMPUESTOS = {"datos": ["inventario", "duplicados", "particion", "preproceso"]}
 # Pasos que viven dentro de otro módulo: paso -> (módulo, función)
 FUNCIONES = {"entrenar": ("redes", "entrenar"), "busqueda": ("redes", "busqueda"), "semillas": ("redes", "semillas"),

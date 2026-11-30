@@ -136,6 +136,9 @@ alertas:
   prevalencia_supuesta: 0.10 # fracción de imágenes con distracción supuesta en operación real
   cocientes_costo: [1, 5, 10, 20]   # costo de una distracción no detectada / costo de una falsa alarma
 
+demo:
+  max_imagenes_cpu: 300      # sin GPU se evalúa una muestra estratificada para no pasar de 2 minutos
+
 salidas:
   figuras: figuras
   resultados: resultados

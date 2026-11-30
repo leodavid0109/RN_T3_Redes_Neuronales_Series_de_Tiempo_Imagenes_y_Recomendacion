@@ -1,0 +1,28 @@
+{
+  "dispositivo": "cuda",
+  "imagenes": 1133,
+  "tabla": [
+    {
+      "modelo": "Referencia (logística)",
+      "exactitud": 0.7052,
+      "f1_macro": 0.6977,
+      "f1_state_farm": 0.7468,
+      "f1_fotos_2024": 0.237
+    },
+    {
+      "modelo": "CNN desde cero (semilla 0)",
+      "exactitud": 0.7679,
+      "f1_macro": 0.7579,
+      "f1_state_farm": 0.8254,
+      "f1_fotos_2024": 0.1402
+    },
+    {
+      "modelo": "Transfer learning (semilla 0)",
+      "exactitud": 0.8297,
+      "f1_macro": 0.8305,
+      "f1_state_farm": 0.9025,
+      "f1_fotos_2024": 0.2022
+    }
+  ],
+  "segundos": 22.2
+}

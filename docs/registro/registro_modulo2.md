@@ -22,7 +22,9 @@ Este registro documenta, en orden cronológico, las decisiones tomadas en el Mó
 | Modelo de referencia (logística sobre características congeladas) | Hecho: F1 macro en prueba 0,698 (State Farm 0,747; fotos de 2024 0,237) | Sección 12 |
 | CNN desde cero | Hecho: F1 prueba 0,656 ± 0,102 (30 semillas) | Sección 15 |
 | Transfer learning | **Hecho: F1 prueba 0,855 ± 0,021 (30 semillas); mejor modelo** | Sección 15 |
-| Grad-CAM, aciertos y errores, política de alertas | [pendiente] | |
+| Grad-CAM, aciertos y errores, política de alertas, por grupo, arquitecturas | Hecho | Sección 17 |
+| `api.py`, página de la app, modo demo | Hecho y probado con el modelo real (falta integrarlo al cascarón de C) | Sección 18 |
+| Documentos (matemática, ética, `modulo_2.md`, referencias) | Primera versión integrable entregada; quedan pendientes las partes de A y C | Sección 19 |
 
 ---
 
@@ -491,11 +493,124 @@ Usa los modelos guardados (`models/<familia>_final.pt`, semilla 0), sin reentren
 
 **Pruebas** con datos sintéticos y modelos mínimos: el paso completo corre. Se corrigió un error: el *hook* de Grad-CAM quedaba registrado y fallaba en una pasada posterior sin gradientes; ahora solo actúa con gradientes y se retira al terminar.
 
-Resultados reales: **[pendiente]**.
+### 17. Evaluación del modelo final: resultados (2026-11-25; `py run.py evaluacion`, 27 s)
+
+**Nota de reproducibilidad:** el modelo final (transfer, semilla 0) da exactitud 0,8297 en prueba en este paso, frente a 0,834 al terminar el entrenamiento (5 imágenes de diferencia). La causa es que el entrenamiento evalúa con precisión mixta bfloat16 y este paso evalúa en float32. Los resultados que usa la aplicación son los de float32.
+
+**17.1 Grad-CAM: ¿en qué se fija el modelo?** (Figs. M2-13 a M2-15)
+- **Promedio por clase en State Farm** (Fig. M2-15): el modelo se apoya en **zonas del conductor, distintas para cada clase**, y no en el fondo ni en las ventanas:
+  - conducción segura: manos sobre el volante y parte superior del torso;
+  - giro (*reaching behind*): parte baja e izquierda, donde el torso gira y el brazo va hacia atrás;
+  - escribir: el centro, donde quedan las manos con el teléfono;
+  - hablar: la cabeza y la oreja;
+  - otros: un mapa difuso, coherente con una clase que reúne conductas distintas (radio, beber, peinarse o maquillarse, hablar con el pasajero).
+- **Aciertos** (Fig. M2-13): los mapas caen sobre el teléfono en la mano (escribir), la mano junto a la oreja (hablar) y el torso girado (giro). En las dos fotos de 2024 acertadas («otros»: conductor que mira hacia el lado), el mapa cae sobre la cabeza girada.
+- **Limitación del método:** Grad-CAM muestra zonas asociadas a la decisión, no una explicación causal. Con un mapa de 7 × 7, la resolución solo distingue regiones grandes (cabeza, manos, torso).
+
+**17.2 Diez errores** (Fig. M2-14; `resultados/gradcam_errores.csv`). Por la regla de selección (hasta 3 fotos de 2024 reservadas, una por clase real y el resto al azar), 7 de los 10 son fotos de 2024: es la procedencia con más errores. Observación general: las fotos de 2024 parecen tomadas en un **automóvil particular estacionado** (se ven otros autos aparcados por la ventana), con la cámara en otro ángulo y otro encuadre que en State Farm.
+
+| # | Real → predicha (confianza) | Procedencia | Explicación |
+|---|---|---|---|
+| 1 | Escribir → otros (0,79) | 2024 | El teléfono está bajo, cerca del regazo, y el mapa cae sobre la cara y el cuello, no sobre el teléfono. Encuadre y postura distintos a los de State Farm. |
+| 2 | Otros → conducción segura (0,95) | 2024 | Manos en el volante y mirada al frente: visualmente no se ve la conducta riesgosa. Posible etiqueta ambigua (p. ej. somnolencia leve). |
+| 3 | Giro → conducción segura (0,87) | 2024 | La cabeza gira levemente y las manos no se ven estirándose. En 2024, «giro» es un giro real; en State Farm significa *reaching behind*. El modelo nunca aprendió este significado (consecuencia de H2-7). |
+| 4 | Conducción segura → otros (0,93) | State Farm p051 | Conductor con la cabeza girada hacia el lado del pasajero; el mapa cae sobre la cabeza. En State Farm, «hablar con el pasajero» (c9, dentro de «otros») se define justo por esa postura. La frontera entre clases es ambigua. |
+| 5 | Giro → otros (0,47) | 2024 | Cabeza girada hacia la ventana. El modelo la asocia con «hablar con el pasajero», pero con baja confianza. Mismo conflicto de significado que en el #3. |
+| 6 | Escribir → otros (0,95) | State Farm p012 | El teléfono está en la mano extendida hacia la consola; el mapa cae sobre la mano y el teléfono. La postura se parece a «manejar la radio» (c5, dentro de «otros»). |
+| 7 | Hablar → otros (0,88) | 2024 | Teléfono en la oreja, claramente visible, y el mapa sobre la mano y la cara, pero el modelo elige «otros». Una mano junto a la cabeza también aparece en «peinarse o maquillarse» (c8); a eso se suma el cambio de dominio. |
+| 8 | Otros → conducción segura (1,00) | State Farm p012 | Ambas manos en el volante y la boca abierta (hablando con el pasajero, c9) sin girar la cabeza. Visualmente es casi idéntica a una conducción segura. |
+| 9 | Hablar → otros (0,99) | 2024 | Como el #7: el teléfono en la oreja es visible, pero el modelo, entrenado en State Farm, no generaliza al nuevo encuadre. |
+| 10 | Giro → conducción segura (0,90) | 2024 | El conductor mira al frente con las manos en el volante: es un giro real del volante. Que se clasifique como conducción segura es razonable; el error está en la etiqueta mezclada, no tanto en el modelo. |
+
+Patrones:
+- **«otros» es el sumidero de errores:** 6 de las 10 predicciones equivocadas son «otros». Con escribir, hablar y conducción segura comparte posturas (mano hacia la consola, mano junto a la cabeza, cabeza girada).
+- **Conflicto de significado de «giro»** entre State Farm (*reaching behind*) y las fotos de 2024 (giro real): 3 errores.
+- **Cambio de dominio** en las fotos de 2024: incluso con el teléfono visible en la oreja, el modelo falla.
+
+**17.3 Política de alertas** (Fig. M2-16; `resultados/alertas_umbral_prueba.csv`). Modelo final; umbral elegido en validación y resultados en prueba, por cada 1.000 imágenes.
+
+| Prevalencia de distracción | Costo FN/FP | Umbral (validación) | Falsas alarmas (prueba) | No detectadas (prueba) |
+|---|---|---|---|---|
+| 74,8 % (conjunto de prueba) | 1 | 0,82 | 23,8 | 70,6 |
+| 74,8 % | 5 | 0,12 | 56,5 | 22,1 |
+| 74,8 % | 10 y 20 | 0,08 | 60,0 | 18,5 |
+| **10 % (supuesta)** | 1, 5 y 10 | 0,98 | 22,0 | 18,3 (el 18 % de las distracciones) |
+| **10 % (supuesta)** | 20 | 0,82 | 85,0 | 9,4 (el 9 %) |
+
+Lectura:
+- A mayor costo de no detectar, el umbral baja y se cambian distracciones perdidas por falsas alarmas.
+- Con una prevalencia realista (10 %), las falsas alarmas dominan el total: el umbral es alto salvo que no detectar cueste 20 veces más.
+- **El umbral elegido en validación no es el óptimo en prueba.** Con 10 % y costo 20, en prueba el umbral 0,50 da 125,9 falsas alarmas y 5,1 no detectadas (costo 227), mejor que el 0,82 elegido (costo 274). Validación y prueba tienen conductores distintos (sección 12), y el umbral hereda esa variabilidad.
+- **Recomendación inicial para la empresa:** suponiendo una distracción cada 10 imágenes y que no detectarla cueste unas 20 veces más que una falsa alarma, usar un umbral cercano a 0,8. Igual quedan unas 85 falsas alarmas por cada 1.000 imágenes. Para la fatiga de alertas, se recomienda alertar solo si la distracción persiste en varias imágenes consecutivas (p. ej. 3 de 5), lo que reduce las falsas alarmas aisladas. **No se evaluó**, porque el conjunto no tiene secuencias temporales. Las cifras dependen de la prevalencia y de los costos supuestos.
+
+**17.4 Exactitud por grupo de prueba** (Fig. M2-17; media ± desviación entre semillas)
+
+| Grupo | Referencia | CNN desde cero | Transfer learning |
+|---|---|---|---|
+| Conductor p012 (State Farm) | 0,760 | 0,772 ± 0,117 | 0,887 ± 0,035 |
+| Conductor p039 | 0,785 | 0,796 ± 0,104 | 0,943 ± 0,039 |
+| Conductor p051 | 0,901 | 0,795 ± 0,118 | 0,950 ± 0,045 |
+| Conductor p075 | 0,567 | 0,542 ± 0,174 | 0,890 ± 0,045 |
+| Sesión de 2024 | 0,302 | 0,247 ± 0,037 | 0,395 ± 0,051 |
+
+- Transfer mejora en todos los grupos, y sobre todo en el conductor más difícil (p075: de 0,57 a 0,89). Es decir, **reduce la dependencia del conductor**.
+- La CNN desde cero tiene una variabilidad entre semillas de hasta 0,17 dentro de un mismo conductor.
+
+**17.5 Arquitecturas** (Fig. M2-18):
+- **EfficientNet-B0:** 9 bloques. Bloques 0 a 4 congelados (308.660 parámetros); bloques 5 a 8 ajustados (3.698.888); cabeza Dropout(0,2) + Lineal(1.280 → 5) (6.405). Activación SiLU.
+- **CNN desde cero:** 5 bloques con 16, 32, 64, 128 y 256 filtros; salida de 256 × 7 × 7; GAP; Dropout(0,4); Lineal(256 → 5); ReLU; 1.181.045 parámetros.
+
+### 18. Integración con la aplicación (2026-11-30)
+
+Contrato definido por C (Streamlit 1.67.0; entorno de la app con CPU, Python 3.14.7 y torch 2.11.0+cpu): `from modulo2.api import predict`; `predict(imagen: bytes, umbral: float) -> dict`.
+
+**`modulo2/api.py`:**
+- Usa el modelo final (transfer, semilla 0) en CPU, sin descargar pesos. Solo depende de torch, torchvision, numpy y Pillow.
+- **Preprocesamiento idéntico** al de entrenamiento: EXIF → RGB → 224 × 224 estirada (bicúbica) → JPEG calidad 90 → normalización de ImageNet.
+- **Alerta:** puntaje = 1 − P(conducción segura); alerta si puntaje ≥ umbral (comparación inclusiva). Las clases que alertan son giro, escribir, hablar y otros. El umbral por defecto se lee de `resultados/evaluacion.json` (`supuesta_costo20`: elegido en validación con prevalencia supuesta del 10 % y costo 20; vale 0,82). La API no fija otro umbral.
+- **Grad-CAM** de la clase predicha, calculado con gradientes (`torch.enable_grad`, fuera de `inference_mode`) e interpolado al tamaño de la imagen orientada.
+- Devuelve las 4 claves acordadas más `clase_explicada`, `puntaje_alerta`, `umbral`, `tamano_orientado` y `transformaciones`.
+- Para no cargar matplotlib ni pandas en la app, las clases se movieron a `src/m2/clases.py`. Se agregaron `modulo2/__init__.py` y `modulo2/src/__init__.py`.
+
+**Verificación con el modelo real:**
+- La API reproduce las probabilidades de `py run.py evaluacion` en tres imágenes de prueba: 0,9462 frente a 0,9463; 1,0000 frente a 1,0; 0,8802 frente a 0,8804 (diferencias de CPU frente a GPU).
+- En una foto con rotación EXIF, el Grad-CAM tiene el tamaño de la imagen orientada (3280 × 2460).
+- Las probabilidades suman 1, y la API rechaza umbrales fuera de [0, 1].
+
+**Página** (`modulo2/pagina_conduccion.py`, que se copia a `app/pages/2_conduccion.py` cuando el cascarón de C esté en `main`):
+- carga de la imagen en memoria, sin guardarla;
+- control del umbral, con el valor por defecto de la API y su justificación;
+- resultado de la alerta, imagen y Grad-CAM superpuesto (paleta propia, sin matplotlib), probabilidades de las 5 clases y limitaciones;
+- sin imágenes de ejemplo, por la licencia de State Farm.
+
+Probada con `streamlit.testing.v1.AppTest` (Streamlit 1.67.0) y el modelo real: carga sin excepciones; una foto de 2024 da «otros» con alerta; una imagen de conducción segura da «sin alerta»; con umbral 0 todo alerta. **[pendiente]** Confirmar la firma de `app.comun.preparar_pagina`.
+
+**Modo demostración** (`py run.py demo`, `src/m2/demo.py`):
+- evalúa en prueba los modelos guardados (referencia, CNN y transfer; con GPU la prueba completa, sin GPU una muestra estratificada de 300);
+- prueba la API con 3 imágenes y guarda la superposición en `resultados/demo/`;
+- imprime la tabla de comparación de las 30 semillas.
+Probado con datos sintéticos. Se corrigió un uso de `groupby().apply` que en pandas 3 elimina la columna de agrupación; ahora se usa `groupby().sample`.
+
+**Demo en la máquina de la sección 1 (2026-11-30):** `py run.py demo` tarda **22,2 s** con la GPU y la prueba completa, y da resultados idénticos en 5 ejecuciones seguidas. Referencia: F1 0,6977, idéntico al de `baseline`. Modelo final (transfer, semilla 0) en float32: F1 macro 0,8305; State Farm 0,9025; **fotos de 2024 0,2022**. Este último valor es inferior a la media de las 30 semillas en esa procedencia (0,387): la semilla 0 se fijó de antemano como modelo final y en ese subconjunto quedó entre las débiles. Se declara en el reporte. Versiones para C: joblib 1.6.0 y scikit-learn 1.9.1, iguales a las del entorno de la app.
+
+### 19. Documentos del reporte (2026-11-30)
+
+En `docs/reporte/`:
+- `modulo_2.md`: sección del Módulo 2 para el blog (Quarto). Cubre caso de uso, datos y procedencia, análisis descriptivo, partición, modelos, resultados, interpretabilidad, preguntas de negocio, fundamentación matemática del módulo, discusión y aprendizajes, ética y limitaciones. Tiene 18 figuras (`{#fig-m2-N}`) y 5 tablas (`{#tbl-m2-N}`), todas citadas en el texto (comprobado con un script), y citas con el formato `[@clave]`.
+- `matematica_comun.md`: neurona, activaciones (ReLU, SiLU, sigmoide, tanh, softmax), retropropagación, optimizadores (SGD con Nesterov, Adam, AdamW y programa coseno) y regularización (L2 / weight decay, dropout, parada temprana, normalización por lotes, aumento de datos). Las ecuaciones de SGD con Nesterov y de AdamW siguen la implementación de PyTorch. Lo de M1 queda **[pendiente: A]**.
+- `etica.md`: marco común de 4 ejes (procedencia, privacidad, sesgos y riesgos de implementación), resumen de M2 y puntos sugeridos para M1 y M3 **[pendiente: A y C]**.
+- `refs_modulo2.bib`: 23 entradas, todas citadas. 10 verificadas en esta sesión contra la fuente o el registro editorial (los dos conjuntos de datos, State Farm, EfficientNet, Grad-CAM, la inicialización de He, SiLU, Geirhos et al., Kapoor y Narayanan, Cawley y Talbot) y 13 clásicas marcadas **[C]** para que C las confirme al consolidar.
+
+**Verificación del texto contra la evidencia:** al revisar el borrador se corrigieron dos afirmaciones sin sustento suficiente:
+- «se informó al profesor»: la consulta todavía no constaba;
+- que en State Farm «el vehículo era remolcado»: provenía de una fuente que no se agregó ni se verificó.
+Ambas se reescribieron.
+
+**Hallazgo sobre las fuentes:** el artículo de Afridi et al. cita el conjunto en Zenodo (DOI 10.5281/zenodo.14908802), mientras que el enunciado usa el registro de Mendeley (DOI 10.17632/mzb4b6dff3.1, versión 1, 15-11-2024, CC BY 4.0). Se cita el de Mendeley, que es el que se descargó.
 
 ### Próximos pasos
 
-1. Verificar con A y C que todo el equipo usa Python 3.14 y PyTorch 2.11.0, como se acordó en el día 0.
-2. Informar a A, C y al profesor sobre la procedencia del conjunto.
-3. Correr `py run.py evaluacion`, revisar los Grad-CAM y explicar los 10 errores.
-4. `api.py`, página de la app y modo demo.
+1. Informar a A, C y al profesor sobre la procedencia del conjunto, y registrar la respuesta del profesor.
+2. Integrar la página en el cascarón de C cuando esté en `main`.
+3. Que C consolide la bibliografía, y que A y C completen sus partes de la matemática común y la ética.
+4. Video individual.

@@ -5,7 +5,7 @@ import torch
 from torch import nn
 from torchvision import models
 
-from .inventario import CLASES
+from .clases import CLASES
 
 
 class CNNDesdeCero(nn.Module):
