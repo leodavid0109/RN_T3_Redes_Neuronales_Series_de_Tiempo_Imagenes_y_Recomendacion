@@ -1,0 +1,86 @@
+{
+  "parametros_efectivos": {
+    "cuota": 0.2,
+    "ocupacion_objetivo": 0.85,
+    "horas_operacion_dia": 18,
+    "horas_alistamiento_por_tramo": 0.5,
+    "balance": "max",
+    "jornada_dia": 7.833333333333333,
+    "dias_lab": 6,
+    "umbral_2c": 8,
+    "ausentismo": 0.05,
+    "f_capacidad": 1.0,
+    "f_recorrido": 1.0,
+    "f_demanda": 1.0,
+    "capacidad": {
+      "bus": 40,
+      "buseta": 25,
+      "microbus": 16
+    },
+    "pares": {
+      "1": {
+        "nombre": "Bogotá – Villavicencio",
+        "clase": "bus",
+        "horas_recorrido": 3.0
+      },
+      "2": {
+        "nombre": "Bogotá – Ibagué",
+        "clase": "bus",
+        "horas_recorrido": 4.0
+      },
+      "3": {
+        "nombre": "Bogotá – Girardot",
+        "clase": "buseta",
+        "horas_recorrido": 3.0
+      },
+      "4": {
+        "nombre": "Bogotá – Neiva",
+        "clase": "bus",
+        "horas_recorrido": 6.0
+      },
+      "5": {
+        "nombre": "Bogotá – Bucaramanga",
+        "clase": "bus",
+        "horas_recorrido": 8.5
+      },
+      "6": {
+        "nombre": "Pereira – Armenia",
+        "clase": "microbus",
+        "horas_recorrido": 1.0
+      },
+      "7": {
+        "nombre": "Duitama – Sogamoso",
+        "clase": "microbus",
+        "horas_recorrido": 0.5
+      },
+      "8": {
+        "nombre": "Cartagena – Barranquilla",
+        "clase": "buseta",
+        "horas_recorrido": 2.0
+      }
+    }
+  },
+  "resumen_plan_principal": {
+    "flota_pico": 88.0,
+    "vehiculos_dia": 1613.0,
+    "despachos": 7250.0,
+    "conductores_turno_pico": 217.0,
+    "plantilla_conductores": 250.0
+  },
+  "parametro_mas_influyente": "horas_operacion_dia",
+  "rango_sensibilidad_pct": {
+    "horas_operacion_dia": 33.54,
+    "horas_recorrido": 31.56,
+    "horas_alistamiento_por_tramo": 19.22,
+    "capacidad": 18.1,
+    "ocupacion_objetivo": 18.1,
+    "demanda": 18.04
+  },
+  "semana_alta": [
+    "2023-12-25",
+    "2023-12-31"
+  ],
+  "uso_flota_adicional_diciembre": 0.156,
+  "razon_p90_puntual_validacion": 1.2986,
+  "segundos": 4.4
+}

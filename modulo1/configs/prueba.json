@@ -1,0 +1,16 @@
+{
+  "prueba": {
+    "salida_dir": "resultados/prueba",
+    "origen": "2023-12-01",
+    "_nota": "Evaluación ÚNICA del periodo reservado 2023-12-02..2023-12-31. Todas las configuraciones vienen congeladas de la validación (baselines.json, mlp.json, gru.json). Los modelos ven solo datos <= origen: la serie se enmascara (NaN) después del origen antes de construir cualquier entrada.",
+    "mlp_config_congelada": {"capas": [128, 64], "dropout": 0.1, "perdida": "poisson"},
+    "mlp_semillas_ensamble": [0, 1, 2, 3, 4],
+    "gru_semillas_ensamble": [0, 1, 2, 3, 4],
+    "gru_config_congelada": {"unidades": 64, "dropout": 0.1},
+    "_nota_gru": "gcfg1, elegida por la búsqueda GRU (MASE 0,9993 frente a 1,1074 de gcfg0 en los 6 orígenes de búsqueda; resultados/gru/01_busqueda_hiperparametros.csv). Congelada antes de abrir la prueba.",
+    "semillas_extra_dispersion": 25,
+    "_nota_semillas_extra": "Semillas adicionales (5..29) solo para reportar media, desviación, mínimo y máximo con 30 semillas en la prueba (requisito del enunciado). No cambian el modelo congelado (ensamble de las semillas 0..4) ni se usan para decidir nada. 0 = desactivado.",
+    "p90_semilla": 0,
+    "tau": 0.9
+  }
+}

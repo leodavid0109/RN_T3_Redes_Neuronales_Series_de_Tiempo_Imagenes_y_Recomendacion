@@ -1,0 +1,17 @@
+ruta,cobertura,ruta_nombre
+08001-13001,0.867,Barranquilla → Cartagena
+11001-25307,0.933,Bogotá → Girardot
+11001-41001,0.936,Bogotá → Neiva
+11001-50001,0.888,Bogotá → Villavicencio
+11001-68001,0.927,Bogotá → Bucaramanga
+11001-73001,0.924,Bogotá → Ibagué
+13001-08001,0.894,Cartagena → Barranquilla
+15238-15759,0.873,Duitama → Sogamoso
+15759-15238,0.906,Sogamoso → Duitama
+25307-11001,0.882,Girardot → Bogotá
+41001-11001,0.888,Neiva → Bogotá
+50001-11001,0.818,Villavicencio → Bogotá
+63001-66001,0.882,Armenia → Pereira
+66001-63001,0.912,Pereira → Armenia
+68001-11001,0.876,Bucaramanga → Bogotá
+73001-11001,0.852,Ibagué → Bogotá

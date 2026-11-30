@@ -1,0 +1,20 @@
+# Dependencias del Módulo 1 (Python 3.12). Versiones fijas obtenidas con `pip freeze`.
+# Se amplía por etapas: cada librería nueva se agrega cuando una etapa la necesita.
+# Etapa 0: manejo de datos tabulares y arreglos numéricos.
+numpy==2.5.5
+pandas==3.1.1
+# Etapa 3: figuras del análisis descriptivo.
+matplotlib==3.11.2
+# Etapa 5: red neuronal (CPU en Windows nativo; TF >= 2.11 no usa GPU fuera de WSL2).
+tensorflow==2.21.0
+keras==3.15.1
+# Dependencias transitivas (fijadas para reproducibilidad)
+python-dateutil==4.0.0
+tzdata==2026.6
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3

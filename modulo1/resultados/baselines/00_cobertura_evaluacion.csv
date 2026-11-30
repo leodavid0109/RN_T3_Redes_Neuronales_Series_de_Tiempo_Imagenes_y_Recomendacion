@@ -1,0 +1,9 @@
+variante,modelo,pronosticos,con_real,sin_prediccion,evaluables
+principal,A_naive_estacional,5280,5256,0,5256
+principal,B_promedio_4_semanas,5280,5256,0,5256
+principal,C_regresion_desde_2021-01,5280,5256,0,5256
+principal,C_regresion_desde_2021-07,5280,5256,0,5256
+sin_dup,A_naive_estacional,5280,5256,0,5256
+sin_dup,B_promedio_4_semanas,5280,5256,0,5256
+sin_dup,C_regresion_desde_2021-01,5280,5256,0,5256
+sin_dup,C_regresion_desde_2021-07,5280,5256,0,5256

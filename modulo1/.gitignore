@@ -1,0 +1,21 @@
+# .gitignore propio del Módulo 1 (las rutas son relativas a modulo1/).
+
+# Entorno virtual local (se recrea con requirements.txt)
+.venv/
+
+# Datos crudos: el CSV de operación pesa ~5 GB (GitHub rechaza archivos > 100 MB).
+# Se descarga de datos.gov.co; el procedimiento se documenta en README.md.
+# Excepción: DIVIPOLA (~82 KB) sí se versiona para que la ejecución no dependa de internet.
+data/raw/*
+!data/raw/DIVIPOLA-_Códigos_municipios_*.csv
+
+# Intermedios regenerables desde los datos crudos (no se versionan)
+data/interim/
+
+# Salidas temporales del ensayo en seco (tools/ensayo_seco_prueba.py)
+resultados/_ensayo_seco/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,38 @@
+{
+  "calendario": {
+    "desde": "2020-12-01",
+    "hasta": "2024-01-31",
+    "archivo": "data/external/calendario_colombia.csv"
+  },
+  "baselines": {
+    "salida_dir": "resultados/baselines",
+    "rutas": "data/processed/rutas_seleccionadas_propuesta.csv",
+    "inicio_datos": "2021-01-01",
+    "horizonte": 30,
+    "origenes_validacion": ["2022-12-31", "2023-01-31", "2023-02-28", "2023-03-31", "2023-04-30", "2023-05-31",
+                            "2023-06-30", "2023-07-31", "2023-08-31", "2023-09-30", "2023-10-31"],
+    "grupos_horizonte": [[1, 7], [8, 14], [15, 30]],
+    "variantes": {"principal": "pasajeros", "sin_dup": "pasajeros_sin_dup"},
+    "naive_semanas_respaldo": 4,
+    "promedio_semanas": 4,
+    "regresion": {
+      "inicios_entrenamiento": ["2021-01-01", "2021-07-01"],
+      "alpha_ridge": 1.0,
+      "aplicar_tope": true,
+      "factor_tope_maximo_entrenamiento": 1.0,
+      "min_obs_nivel_28": 14,
+      "min_obs_nivel_7": 4,
+      "variables_calendario": ["festivo", "en_puente", "ultimo_dia_puente", "dia_previo_puente", "dia_antes_festivo",
+                               "dia_despues_festivo", "semana_santa", "jueves_viernes_santo", "temporada_fin_anio",
+                               "navidad", "anio_nuevo"]
+    },
+    "_nota_choques": "Marcas retrospectivas (EDA). NO se usan como predictores; solo para análisis de sensibilidad de la evaluación.",
+    "choques": [
+      {"rutas": ["50001-11001", "11001-50001"], "desde": "2023-07-18", "hasta": "2023-10-31",
+       "motivo": "Reducción de operación en el corredor Bogotá–Villavicencio (EDA 6.1); causa hipotética, sin fuente primaria"},
+      {"rutas": ["50001-11001"], "desde": "2021-12-19", "hasta": "2021-12-22", "motivo": "Días con registros y casi 0 pasajeros (EDA 5)"},
+      {"rutas": ["50001-11001"], "desde": "2022-03-13", "hasta": "2022-03-28", "motivo": "Días con registros y casi 0 pasajeros (EDA 5)"},
+      {"rutas": ["todas"], "desde": "2021-04-28", "hasta": "2021-05-31", "motivo": "Caída general de mayo de 2021 (Etapa 1, A05; hipótesis: Paro Nacional)"}
+    ]
+  }
+}

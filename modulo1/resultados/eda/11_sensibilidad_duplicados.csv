@@ -1,0 +1,17 @@
+ruta,reduccion_total_pct,corr_diaria,cv_ratio_diario,corr_perfil_semanal,reduccion_min_mensual_pct,reduccion_max_mensual_pct
+Bogotá → Villavicencio,5.026,0.995,0.03,0.999,2.041,7.779
+Villavicencio → Bogotá,25.424,0.921,0.203,0.988,6.79,46.017
+Bogotá → Ibagué,3.514,0.998,0.021,1.0,2.174,6.046
+Ibagué → Bogotá,5.883,0.993,0.036,0.999,3.282,8.831
+Bogotá → Girardot,7.138,0.998,0.026,1.0,5.26,8.964
+Girardot → Bogotá,12.844,0.993,0.05,0.999,8.17,19.01
+Bogotá → Neiva,2.016,0.999,0.021,1.0,0.652,3.977
+Neiva → Bogotá,1.984,0.998,0.022,1.0,0.572,4.243
+Bogotá → Bucaramanga,4.144,0.996,0.035,1.0,1.619,5.926
+Bucaramanga → Bogotá,2.766,0.997,0.029,1.0,0.962,4.128
+Pereira → Armenia,28.955,0.862,0.113,0.972,21.318,38.459
+Armenia → Pereira,16.088,0.881,0.091,0.966,11.042,22.47
+Duitama → Sogamoso,51.133,0.693,0.277,0.995,29.279,67.157
+Sogamoso → Duitama,17.228,0.934,0.084,0.997,11.951,30.29
+Cartagena → Barranquilla,16.076,0.968,0.092,0.999,9.333,30.858
+Barranquilla → Cartagena,26.931,0.875,0.179,0.99,9.027,43.899

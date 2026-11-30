@@ -1,0 +1,7 @@
+validacion,resultado
+datos cortados en 2023-12-01 (prueba no cargada),OK
+último día pronosticado en validación <= 2023-12-01,OK
+faltantes reales nunca evaluados,OK
+misma muestra para todos los modelos y semillas,OK
+selección solo con orígenes de búsqueda,OK
+5 semillas evaluadas,OK

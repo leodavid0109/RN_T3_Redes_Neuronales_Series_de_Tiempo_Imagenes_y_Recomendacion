@@ -1,0 +1,60 @@
+{
+  "operacion": {
+    "salida_dir": "resultados/operacion",
+    "_tipos_de_valor": "VERIFICABLE = sale de los datos del repositorio; NORMATIVO = tomado de una norma citada; SUPUESTO = decisión de modelado razonada, editable; HIPOTETICO = valor ilustrativo para escenarios, no es dato de ninguna empresa.",
+
+    "pronostico_principal": "C_ridge_2021-07_con_tope",
+    "_nota_pronostico_principal": "Modelo principal fijado en validación (mejor MASE); no se elige con la prueba.",
+    "pronostico_red": "auto",
+    "_nota_pronostico_red": "auto = la red (MLP_ensamble_5 o GRU_ensamble_5) con menor MASE de VALIDACIÓN; nunca se elige con la prueba.",
+    "cuantil_alto": "MLP_P90",
+
+    "cuota_mercado": {"valor": 0.20, "tipo": "HIPOTETICO",
+                      "nota": "Fracción de la demanda de cada ruta que atiende la empresa ficticia. El dataset agrega todas las empresas de la terminal."},
+
+    "clases_vehiculo": {
+      "_tipo": "SUPUESTO (capacidades típicas por clase; no provienen del dataset ni de una norma)",
+      "bus": {"capacidad": 40},
+      "buseta": {"capacidad": 25},
+      "microbus": {"capacidad": 16}
+    },
+    "ocupacion_objetivo": {"valor": 0.85, "tipo": "SUPUESTO", "nota": "Fracción de sillas que se planea llenar; deja holgura para la variación dentro del día."},
+
+    "pares": {
+      "_tipo": "SUPUESTO: clase asignada y tiempos de recorrido por carretera aproximados (no verificados con fuente oficial; editar con datos reales de la empresa).",
+      "1": {"nombre": "Bogotá – Villavicencio", "clase": "bus", "horas_recorrido": 3.0},
+      "2": {"nombre": "Bogotá – Ibagué", "clase": "bus", "horas_recorrido": 4.0},
+      "3": {"nombre": "Bogotá – Girardot", "clase": "buseta", "horas_recorrido": 3.0},
+      "4": {"nombre": "Bogotá – Neiva", "clase": "bus", "horas_recorrido": 6.0},
+      "5": {"nombre": "Bogotá – Bucaramanga", "clase": "bus", "horas_recorrido": 8.5},
+      "6": {"nombre": "Pereira – Armenia", "clase": "microbus", "horas_recorrido": 1.0},
+      "7": {"nombre": "Duitama – Sogamoso", "clase": "microbus", "horas_recorrido": 0.5},
+      "8": {"nombre": "Cartagena – Barranquilla", "clase": "buseta", "horas_recorrido": 2.0}
+    },
+    "horas_alistamiento_por_tramo": {"valor": 0.5, "tipo": "SUPUESTO", "nota": "Ascenso, descenso, alistamiento en terminal."},
+    "horas_operacion_dia": {"valor": 18, "tipo": "SUPUESTO", "nota": "Ventana diaria de despachos (p. ej., 4:00 a 22:00)."},
+    "balance_flota": {"valor": "max", "tipo": "SUPUESTO",
+                      "nota": "max: cada vehículo hace ida y vuelta en el día, así que el par necesita 2 × max(despachos ida, despachos vuelta) tramos (los sobrantes del sentido menor van vacíos o con baja ocupación). suma: permite pernoctar en el destino (despachos ida + vuelta)."},
+
+    "conductores": {
+      "jornada_semanal_horas": {"valor": 47, "tipo": "NORMATIVO",
+                                "fuente": "Ley 2101 de 2021, art. 3 (47 h semanales desde el 15-jul-2023, aplicable a diciembre de 2023) y art. 2 (modifica el art. 161 del CST: distribución en 5 o 6 días con día de descanso garantizado)."},
+      "dias_laborables_semana": {"valor": 6, "tipo": "NORMATIVO", "fuente": "Art. 161 CST modificado por la Ley 2101 de 2021: 5 o 6 días con un día de descanso."},
+      "umbral_segundo_conductor_horas": {"valor": 8, "tipo": "NORMATIVO (verificado en fuente secundaria)",
+                                         "fuente": "Resolución 0315 de 2013 del Ministerio de Transporte, art. 6: segundo conductor en servicio de pasajeros cuando el recorrido origen-destino supera ocho horas. Texto primario no descargable en esta sesión; verificado en Ámbito Jurídico."},
+      "ausentismo": {"valor": 0.05, "tipo": "HIPOTETICO", "nota": "Incapacidades, vacaciones y permisos; ajustar con el histórico de la empresa."}
+    },
+
+    "costos": {
+      "_tipo": "HIPOTETICO (COP). Solo importa la razón entre ambos para la decisión.",
+      "pasajero_no_atendido": 60000,
+      "vehiculo_dia_sobrante": 450000
+    },
+
+    "sensibilidad": {"variacion": 0.10,
+                     "parametros": ["demanda", "capacidad", "ocupacion_objetivo", "horas_recorrido", "horas_operacion_dia", "horas_alistamiento_por_tramo"]},
+
+    "semana_normal": {"desde": "2023-11-20", "hasta": "2023-11-26", "tipo": "VERIFICABLE",
+                      "nota": "Última semana completa antes del origen sin festivos (13-nov-2023 fue festivo). Se usa la demanda OBSERVADA, conocida en el origen."}
+  }
+}

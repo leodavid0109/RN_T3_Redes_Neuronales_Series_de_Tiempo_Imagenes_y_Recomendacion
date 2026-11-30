@@ -1,0 +1,6 @@
+opcion,pares_dia_evaluados,pasajeros_sin_atender,pct_demanda_sin_atender,vehiculos_dia_sobrantes,vehiculos_dia_faltantes,vehiculos_dia_planeados,costo_total_cop
+Ridge puntual,240,8870.0,5.64,139.0,235.0,1613.0,594750000.0
+Ridge × 1.30 (colchón de validación),240,2520.8,1.6,415.0,75.0,2049.0,337998000.0
+MLP puntual (ensamble),240,2387.2,1.52,418.0,75.0,2052.0,331332000.0
+MLP P90,240,92.4,0.06,1318.0,2.0,3025.0,598644000.0
+GRU puntual (ensamble),240,3365.2,2.14,252.0,130.0,1831.0,315312000.0

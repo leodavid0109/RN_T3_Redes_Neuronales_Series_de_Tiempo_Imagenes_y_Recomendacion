@@ -1,0 +1,19 @@
+inicio,fin,dias,estados,filas
+2019-08-04,2020-12-31,516,"sin_registros:320, captura_muy_baja:196",14342
+2021-04-02,2021-04-02,1,atipico_bajo:1,11908
+2021-05-02,2021-05-02,1,atipico_bajo:1,6750
+2021-05-05,2021-05-06,2,atipico_bajo:2,11558
+2021-12-25,2021-12-25,1,atipico_bajo:1,17139
+2022-01-01,2022-01-01,1,atipico_bajo:1,11843
+2022-04-15,2022-04-15,1,atipico_bajo:1,14739
+2023-01-01,2023-01-01,1,atipico_bajo:1,13959
+2023-04-07,2023-04-07,1,atipico_bajo:1,15082
+2023-12-25,2023-12-25,1,atipico_bajo:1,17274
+2024-01-01,2024-12-31,366,"captura_muy_baja:318, sin_registros:48",106498
+2025-04-18,2025-04-18,1,atipico_bajo:1,16013
+2025-10-31,2025-10-31,1,atipico_bajo:1,13049
+2025-11-30,2025-12-31,32,captura_muy_baja:32,13547
+2026-01-31,2026-01-31,1,atipico_bajo:1,7514
+2026-02-28,2026-02-28,1,captura_muy_baja:1,2479
+2026-03-31,2026-04-05,6,"incompleto_captura:4, terminales_faltantes:2",73535
+2026-04-07,2026-04-07,1,incompleto_captura:1,3889

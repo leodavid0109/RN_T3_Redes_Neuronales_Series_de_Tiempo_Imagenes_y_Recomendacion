@@ -1,0 +1,32 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "tensorflow": "2.21.0"
+  },
+  "configuracion_elegida": {
+    "cfg": 1,
+    "unidades": 64,
+    "dropout": 0.1,
+    "densa": 64
+  },
+  "parametros_entrenables": 57566,
+  "n_evaluables": 5256,
+  "entrenamientos": {
+    "busqueda": 12,
+    "final_nuevos": 49
+  },
+  "rutas_gru_ens_mejor_que_ridge": 5,
+  "rutas_gru_ens_mejor_que_mlp_ens": 6,
+  "validaciones": {
+    "datos cortados en 2023-12-01 (prueba no cargada)": "OK",
+    "último día pronosticado en validación <= 2023-12-01": "OK",
+    "faltantes reales nunca evaluados": "OK",
+    "misma muestra para todos los modelos y semillas": "OK",
+    "selección solo con orígenes de búsqueda": "OK",
+    "5 semillas evaluadas": "OK"
+  },
+  "segundos": 4459.3
+}

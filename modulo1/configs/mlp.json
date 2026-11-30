@@ -1,0 +1,27 @@
+{
+  "mlp": {
+    "salida_dir": "resultados/mlp",
+    "modelos_dir": "models/mlp",
+    "variante": "principal",
+    "inicio_objetivos": "2021-07-01",
+    "ventana_dias": 56,
+    "nivel_dias": 28,
+    "min_obs_nivel": 14,
+    "min_obs_historia_entreno": 42,
+    "min_obs_objetivo_entreno": 28,
+    "parada_temprana": {"origenes_val_interna": 28, "paciencia": 15, "epocas_max": 200},
+    "batch": 256,
+    "embedding_ruta": 4,
+    "l2": 0.0001,
+    "lr": 0.001,
+    "_nota_busqueda": "Presupuesto fijo: 8 configuraciones × 6 orígenes de búsqueda × 1 semilla = 48 entrenamientos. Selección por MASE medio en los orígenes de búsqueda. Luego la mejor con 5 semillas en los 11 orígenes.",
+    "busqueda": {
+      "capas": [[64], [128, 64]],
+      "dropout": [0.1, 0.3],
+      "perdida": ["mse_log", "poisson"]
+    },
+    "origenes_busqueda": ["2022-12-31", "2023-01-31", "2023-02-28", "2023-03-31", "2023-04-30", "2023-05-31"],
+    "semillas": [0, 1, 2, 3, 4],
+    "p90": {"activar": true, "tau": 0.9, "semilla": 0}
+  }
+}

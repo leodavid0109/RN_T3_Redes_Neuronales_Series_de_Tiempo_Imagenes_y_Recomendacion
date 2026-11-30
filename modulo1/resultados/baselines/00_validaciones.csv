@@ -1,0 +1,7 @@
+validacion,resultado
+datos cortados en el origen de la prueba,OK
+último día pronosticado en validación <= 2023-12-01,OK
+faltantes reales nunca se evalúan,OK
+misma muestra para todos los modelos,OK
+predicciones no negativas,OK
+16 rutas evaluadas,OK

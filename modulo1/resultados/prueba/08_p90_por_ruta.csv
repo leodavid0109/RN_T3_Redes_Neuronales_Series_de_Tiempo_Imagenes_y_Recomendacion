@@ -1,0 +1,17 @@
+grupo,n,cobertura,perdida_cuantilica,p90_sobre_puntual,ruta_nombre
+08001-13001,30,1.0,164.8695,1.2062,Barranquilla → Cartagena
+11001-25307,30,1.0,278.3044,1.6078,Bogotá → Girardot
+11001-41001,30,1.0,122.2297,1.4802,Bogotá → Neiva
+11001-50001,30,1.0,154.9878,1.3472,Bogotá → Villavicencio
+11001-68001,30,0.9333,86.2952,1.3508,Bogotá → Bucaramanga
+11001-73001,30,1.0,92.3951,1.3662,Bogotá → Ibagué
+13001-08001,30,0.7,107.8808,1.4636,Cartagena → Barranquilla
+15238-15759,30,0.9333,91.4691,1.4009,Duitama → Sogamoso
+15759-15238,30,0.9667,56.8797,1.2613,Sogamoso → Duitama
+25307-11001,30,1.0,168.3809,1.6435,Girardot → Bogotá
+41001-11001,30,1.0,212.5746,1.909,Neiva → Bogotá
+50001-11001,30,1.0,413.8191,1.8559,Villavicencio → Bogotá
+63001-66001,30,0.9667,40.4559,1.1159,Armenia → Pereira
+66001-63001,30,0.9333,53.7209,1.107,Pereira → Armenia
+68001-11001,30,1.0,62.3304,1.4279,Bucaramanga → Bogotá
+73001-11001,30,1.0,138.104,1.5406,Ibagué → Bogotá

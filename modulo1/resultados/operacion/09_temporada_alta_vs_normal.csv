@@ -1,0 +1,5 @@
+semana,flota_pico,vehiculos_dia,despachos,conductores_turno_pico,plantilla_conductores,vehiculos_adicionales_vs_normal,conductores_adicionales_vs_normal
+semana_normal_observada (2023-11-20 a 2023-11-26),52.0,309.0,1445.0,124.0,142.0,0.0,0.0
+semana_alta_pronostico (2023-12-25 a 2023-12-31),79.0,418.0,1854.0,203.0,232.0,27.0,90.0
+semana_alta_P90,189.0,1046.0,4051.0,464.0,507.0,137.0,365.0
+semana_alta_real_ex_post,105.0,493.0,1978.0,255.0,293.0,53.0,151.0

@@ -1,0 +1,5 @@
+validacion,resultado
+último día usado < inicio de prueba,OK
+16 rutas presentes,OK
+sin imputación: faltantes del panel = NaN en las series,OK
+7 figuras generadas,OK

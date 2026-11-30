@@ -1,0 +1,37 @@
+{
+  "config": {
+    "datos": {
+      "csv_operacion": "data/raw/Operación_de_pasajeros_y_despacho_de_vehículos_en_la_modalidad_de_transporte_de_pasajeros_por_carretera_20261126.csv",
+      "csv_divipola": "data/raw/DIVIPOLA-_Códigos_municipios_20261126.csv",
+      "interim_dir": "data/interim",
+      "chunksize": 2000000
+    },
+    "auditoria": {
+      "salida_dir": "resultados/auditoria",
+      "fecha_descarga": "2026-11-26",
+      "fecha_min_plausible": "2019-01-01",
+      "ventana_principal": [
+        "2021-01-01",
+        "2023-12-31"
+      ],
+      "ventana_secundaria": [
+        "2025-01-01",
+        "2026-04-07"
+      ],
+      "mediana_movil_dias": 29,
+      "umbral_dia_incompleto": 0.5,
+      "umbral_terminales_activas": 0.5,
+      "hueco_tramo_dias": 7,
+      "distancia_larga_km": 300,
+      "top_n": 20
+    }
+  },
+  "overrides": [],
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "segundos": 240.1
+}

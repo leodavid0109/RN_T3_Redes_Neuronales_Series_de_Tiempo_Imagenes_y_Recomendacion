@@ -1,0 +1,149 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "filas_dataset": 49202812,
+  "decisiones": "D1–D8 aprobadas (ver informe)",
+  "D2_fechas_excluidas": {
+    "textos": [
+      "2222 Sep 02 12:00:00 AM",
+      "6202 Apr 13 12:00:00 AM",
+      "2202 Feb 20 12:00:00 AM"
+    ],
+    "filas": 3,
+    "pasajeros": 26
+  },
+  "ventana": {
+    "inicio": "2021-01-01",
+    "fin": "2023-12-31",
+    "dias": 1095,
+    "estados_dia_etapa1": {
+      "normal": 1085,
+      "atipico_bajo": 10
+    }
+  },
+  "agregacion": {
+    "filas_en_ventana": 34285476,
+    "ruta_dias_origen": 1368750,
+    "ruta_dias_transito": 601193,
+    "pasajeros_origen": 227289969,
+    "pasajeros_transito": 50100279,
+    "despachos_origen": 28303555,
+    "despachos_transito": 7063550
+  },
+  "D3_referencia_rutas_largas_varias_terminales": {
+    "despachos_por_dia_max": 59.006554307116104,
+    "despachos_por_dia_p95": 23.167041002872786,
+    "pct_nocturnas_p5": 0.0,
+    "pct_nocturnas_mediana": 23.515148716053943,
+    "pas_por_despacho_mediana": 17.340425531914892,
+    "rutas_referencia": 167
+  },
+  "rutas": {
+    "rutas_origen_en_ventana": 1861,
+    "estado_candidata": {
+      "cobertura_insuficiente": 1220,
+      "candidata": 415,
+      "sospechosa_D3": 219,
+      "excluida_por_decision": 7
+    },
+    "candidatas_con_par_ida_vuelta_candidato": 57,
+    "cumplen_cobertura_incluyendo_marcadas": 419,
+    "contradiccion_fuerte_propuesta": 5,
+    "rutas_contradiccion_fuerte_propuesta": [
+      "76001->47570",
+      "76001->70713",
+      "76001->15518",
+      "76001->70110",
+      "76001->08141"
+    ],
+    "candidatas_con_alerta_filas_cero": 19,
+    "candidatas_sin_alerta_con_par_ida_vuelta": 55
+  },
+  "panel": {
+    "rutas": 419,
+    "filas": 458805,
+    "estados": {
+      "demanda_observada": 447907,
+      "cero_observado": 7700,
+      "sin_registro_terminal_activa": 3040,
+      "sin_cobertura_terminal": 158
+    }
+  },
+  "D1_sensibilidad": {
+    "pasajeros_origen": 227289969,
+    "pasajeros_origen_sin_dup": 191781055,
+    "pct_reduccion_total": 15.622736962932137,
+    "pct_reduccion_diaria_total": {
+      "count": 1095.0,
+      "mean": 15.128,
+      "std": 2.918,
+      "min": 5.976,
+      "5%": 10.874,
+      "50%": 14.749,
+      "95%": 20.65,
+      "max": 27.365
+    },
+    "corr_serie_total_con_vs_sin_dup": 0.9938190249318274,
+    "rutas_cobertura_pct_reduccion": {
+      "count": 419.0,
+      "mean": 8.45,
+      "std": 13.21,
+      "min": 0.0,
+      "5%": 0.01,
+      "25%": 0.46,
+      "50%": 2.1,
+      "75%": 10.51,
+      "95%": 39.19,
+      "max": 78.15
+    },
+    "rutas_cobertura_corr_diaria": {
+      "count": 419.0,
+      "mean": 0.9761,
+      "std": 0.0459,
+      "min": 0.6839,
+      "5%": 0.8739,
+      "25%": 0.9787,
+      "50%": 0.9949,
+      "max": 1.0
+    }
+  },
+  "D6_sibate": {
+    "filas_origen": 859958,
+    "dias_con_registro": 1533,
+    "dias_suma_cero": 256,
+    "primera_fecha": "2020-12-30",
+    "ultima_fecha": "2026-04-06",
+    "racha_cero_mas_larga": {
+      "inicio": "2022-04-23",
+      "fin": "2022-04-28",
+      "dias": "6"
+    },
+    "estado_dataset_en_dias_cero": {
+      "normal": 239,
+      "captura_muy_baja": 12,
+      "atipico_bajo": 5
+    },
+    "terminal_principal": "T.T. DE BOGOTÁ SALITRE",
+    "otras_rutas_misma_terminal_pas_medio_dias_cero": 19232.94921875,
+    "otras_rutas_misma_terminal_pas_medio_dias_con_pasajeros": 19905.670321064998,
+    "pct_filas_cero_total": 60.04479288523393
+  },
+  "D7_prueba": {
+    "inicio": "2023-12-02",
+    "fin": "2023-12-31",
+    "dias": 30,
+    "estados_dia": {
+      "normal": 29,
+      "atipico_bajo": 1
+    },
+    "terminales_activas_min": 46,
+    "dias_incompletos": 0,
+    "rutas_con_30_de_30_dias_observados": 713,
+    "origen_del_pronostico": "2023-12-01"
+  },
+  "segundos": 86.1
+}

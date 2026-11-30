@@ -1,0 +1,585 @@
+{
+  "config": {
+    "datos": {
+      "csv_operacion": "data/raw/Operación_de_pasajeros_y_despacho_de_vehículos_en_la_modalidad_de_transporte_de_pasajeros_por_carretera_20261126.csv",
+      "csv_divipola": "data/raw/DIVIPOLA-_Códigos_municipios_20261126.csv",
+      "interim_dir": "data/interim",
+      "chunksize": 2000000
+    },
+    "auditoria": {
+      "salida_dir": "resultados/auditoria",
+      "fecha_descarga": "2026-11-26",
+      "fecha_min_plausible": "2019-01-01",
+      "ventana_principal": [
+        "2021-01-01",
+        "2023-12-31"
+      ],
+      "ventana_secundaria": [
+        "2025-01-01",
+        "2026-04-07"
+      ],
+      "mediana_movil_dias": 29,
+      "umbral_dia_incompleto": 0.5,
+      "umbral_terminales_activas": 0.8,
+      "hueco_tramo_dias": 7,
+      "distancia_larga_km": 300,
+      "top_n": 20
+    },
+    "series": {
+      "salida_dir": "resultados/series",
+      "processed_dir": "data/processed",
+      "ventana": [
+        "2021-01-01",
+        "2023-12-31"
+      ],
+      "prueba_temporada_alta": [
+        "2023-12-02",
+        "2023-12-31"
+      ],
+      "criterios_cobertura": {
+        "pct_dias_observados_min": 95,
+        "hueco_faltante_max_dias": 7,
+        "dias_prueba_observados_min": 30,
+        "_nota_ceros": "N4: % de ceros y rachas de ceros son indicadores de revisión, no criterios de exclusión",
+        "pct_dias_cero_revision": 5,
+        "racha_ceros_revision_dias": 7
+      },
+      "horas_nocturnas": [
+        20,
+        21,
+        22,
+        23,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "alerta_mes_filas_cero": {
+        "pct_filas_cero_min": 80,
+        "filas_min_mes": 30
+      },
+      "km_homonimo_cercano": 100,
+      "ruta_caso_registro": {
+        "origen": "11001",
+        "destino": "25740"
+      },
+      "rutas_excluidas_por_decision": [
+        {
+          "origen": "76001",
+          "destino": "47570",
+          "motivo": "Etapa 0 punto 4 y N2: Cali -> 47570 Puebloviejo, anomalía geográfica y operativa"
+        },
+        {
+          "origen": "76001",
+          "destino": "70713",
+          "motivo": "N2: Cali -> San Onofre, contradicción fuerte (ruta larga, una terminal, frecuencia sobre el máximo de referencia)"
+        },
+        {
+          "origen": "76001",
+          "destino": "15518",
+          "motivo": "N2: Cali -> Pajarito, contradicción fuerte (ruta larga, una terminal, frecuencia sobre el máximo de referencia)"
+        },
+        {
+          "origen": "76001",
+          "destino": "70110",
+          "motivo": "N2: Cali -> Buenavista (Sucre), contradicción fuerte (ruta larga, una terminal, frecuencia sobre el máximo de referencia)"
+        },
+        {
+          "origen": "76001",
+          "destino": "08141",
+          "motivo": "N2: Cali -> Candelaria (Atlántico), contradicción fuerte (ruta larga, una terminal, frecuencia sobre el máximo de referencia)"
+        },
+        {
+          "origen": "11001",
+          "destino": "25740",
+          "motivo": "N1: Bogotá -> Sibaté, cambio anómalo de registro (≥ 89 % de filas en 0 hasta abril de 2023)"
+        },
+        {
+          "origen": "11001",
+          "destino": "25873",
+          "motivo": "N1: Bogotá -> Villapinzón, cambio anómalo de registro (18 meses con ≥ 80 % de filas en 0, 2021-01 a 2022-10)"
+        }
+      ],
+      "rutas_en_investigacion": []
+    },
+    "seleccion": {
+      "salida_dir": "resultados/seleccion",
+      "_nota": "Lista provisional N5. Los nombres esperados se verifican contra DIVIPOLA; si no coinciden, el script se detiene.",
+      "pares": [
+        {
+          "id": 1,
+          "a": "11001",
+          "b": "50001",
+          "nombre_a": "BOGOTÁ, D.C.",
+          "nombre_b": "VILLAVICENCIO"
+        },
+        {
+          "id": 2,
+          "a": "11001",
+          "b": "73001",
+          "nombre_a": "BOGOTÁ, D.C.",
+          "nombre_b": "IBAGUÉ"
+        },
+        {
+          "id": 3,
+          "a": "11001",
+          "b": "25307",
+          "nombre_a": "BOGOTÁ, D.C.",
+          "nombre_b": "GIRARDOT"
+        },
+        {
+          "id": 4,
+          "a": "11001",
+          "b": "41001",
+          "nombre_a": "BOGOTÁ, D.C.",
+          "nombre_b": "NEIVA"
+        },
+        {
+          "id": 5,
+          "a": "11001",
+          "b": "68001",
+          "nombre_a": "BOGOTÁ, D.C.",
+          "nombre_b": "BUCARAMANGA"
+        },
+        {
+          "id": 6,
+          "a": "66001",
+          "b": "63001",
+          "nombre_a": "PEREIRA",
+          "nombre_b": "ARMENIA"
+        },
+        {
+          "id": 7,
+          "a": "15238",
+          "b": "15759",
+          "nombre_a": "DUITAMA",
+          "nombre_b": "SOGAMOSO"
+        },
+        {
+          "id": 8,
+          "a": "13001",
+          "b": "08001",
+          "nombre_a": "CARTAGENA DE INDIAS",
+          "nombre_b": "BARRANQUILLA"
+        }
+      ],
+      "revision_registro": {
+        "_nota": "Indicadores de revisión (no criterios): meses con filas/día observado fuera de [min, max] × la mediana mensual previa al test",
+        "factor_min": 0.5,
+        "factor_max": 1.5,
+        "dias_min_mes": 20,
+        "terminal_dias_ventana_min": 1050
+      },
+      "reemplazos_por_par": 3
+    },
+    "eda": {
+      "salida_dir": "resultados/eda",
+      "rutas": "data/processed/rutas_seleccionadas_propuesta.csv",
+      "media_movil_dias": 28,
+      "lags_acf": [
+        1,
+        2,
+        7,
+        14,
+        21,
+        28,
+        91,
+        182,
+        364
+      ],
+      "lags_acf_figura": 60,
+      "anomalia_bajo": 0.4,
+      "anomalia_alto": 2.0,
+      "revision_villavicencio": {
+        "origen": "50001",
+        "destino": "11001",
+        "desde": "2023-06-01",
+        "hasta": "2023-10-31",
+        "mes": "2023-08"
+      },
+      "revision_bucaramanga": {
+        "origen": "68001",
+        "destino": "11001"
+      },
+      "revision_duitama": {
+        "origen": "15238",
+        "destino": "15759"
+      }
+    },
+    "calendario": {
+      "desde": "2020-12-01",
+      "hasta": "2024-01-31",
+      "archivo": "data/external/calendario_colombia.csv"
+    },
+    "baselines": {
+      "salida_dir": "resultados/baselines",
+      "rutas": "data/processed/rutas_seleccionadas_propuesta.csv",
+      "inicio_datos": "2021-01-01",
+      "horizonte": 30,
+      "origenes_validacion": [
+        "2022-12-31",
+        "2023-01-31",
+        "2023-02-28",
+        "2023-03-31",
+        "2023-04-30",
+        "2023-05-31",
+        "2023-06-30",
+        "2023-07-31",
+        "2023-08-31",
+        "2023-09-30",
+        "2023-10-31"
+      ],
+      "grupos_horizonte": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          15,
+          30
+        ]
+      ],
+      "variantes": {
+        "principal": "pasajeros",
+        "sin_dup": "pasajeros_sin_dup"
+      },
+      "naive_semanas_respaldo": 4,
+      "promedio_semanas": 4,
+      "regresion": {
+        "inicios_entrenamiento": [
+          "2021-01-01",
+          "2021-07-01"
+        ],
+        "alpha_ridge": 1.0,
+        "aplicar_tope": true,
+        "factor_tope_maximo_entrenamiento": 1.0,
+        "min_obs_nivel_28": 14,
+        "min_obs_nivel_7": 4,
+        "variables_calendario": [
+          "festivo",
+          "en_puente",
+          "ultimo_dia_puente",
+          "dia_previo_puente",
+          "dia_antes_festivo",
+          "dia_despues_festivo",
+          "semana_santa",
+          "jueves_viernes_santo",
+          "temporada_fin_anio",
+          "navidad",
+          "anio_nuevo"
+        ]
+      },
+      "_nota_choques": "Marcas retrospectivas (EDA). NO se usan como predictores; solo para análisis de sensibilidad de la evaluación.",
+      "choques": [
+        {
+          "rutas": [
+            "50001-11001",
+            "11001-50001"
+          ],
+          "desde": "2023-07-18",
+          "hasta": "2023-10-31",
+          "motivo": "Reducción de operación en el corredor Bogotá–Villavicencio (EDA 6.1); causa hipotética, sin fuente primaria"
+        },
+        {
+          "rutas": [
+            "50001-11001"
+          ],
+          "desde": "2021-12-19",
+          "hasta": "2021-12-22",
+          "motivo": "Días con registros y casi 0 pasajeros (EDA 5)"
+        },
+        {
+          "rutas": [
+            "50001-11001"
+          ],
+          "desde": "2022-03-13",
+          "hasta": "2022-03-28",
+          "motivo": "Días con registros y casi 0 pasajeros (EDA 5)"
+        },
+        {
+          "rutas": [
+            "todas"
+          ],
+          "desde": "2021-04-28",
+          "hasta": "2021-05-31",
+          "motivo": "Caída general de mayo de 2021 (Etapa 1, A05; hipótesis: Paro Nacional)"
+        }
+      ]
+    },
+    "mlp": {
+      "salida_dir": "resultados/mlp",
+      "modelos_dir": "models/mlp",
+      "variante": "principal",
+      "inicio_objetivos": "2021-07-01",
+      "ventana_dias": 56,
+      "nivel_dias": 28,
+      "min_obs_nivel": 14,
+      "min_obs_historia_entreno": 42,
+      "min_obs_objetivo_entreno": 28,
+      "parada_temprana": {
+        "origenes_val_interna": 28,
+        "paciencia": 15,
+        "epocas_max": 200
+      },
+      "batch": 256,
+      "embedding_ruta": 4,
+      "l2": 0.0001,
+      "lr": 0.001,
+      "_nota_busqueda": "Presupuesto fijo: 8 configuraciones × 6 orígenes de búsqueda × 1 semilla = 48 entrenamientos. Selección por MASE medio en los orígenes de búsqueda. Luego la mejor con 5 semillas en los 11 orígenes.",
+      "busqueda": {
+        "capas": [
+          [
+            64
+          ],
+          [
+            128,
+            64
+          ]
+        ],
+        "dropout": [
+          0.1,
+          0.3
+        ],
+        "perdida": [
+          "mse_log",
+          "poisson"
+        ]
+      },
+      "origenes_busqueda": [
+        "2022-12-31",
+        "2023-01-31",
+        "2023-02-28",
+        "2023-03-31",
+        "2023-04-30",
+        "2023-05-31"
+      ],
+      "semillas": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "p90": {
+        "activar": true,
+        "tau": 0.9,
+        "semilla": 0
+      }
+    },
+    "gru": {
+      "salida_dir": "resultados/gru",
+      "modelos_dir": "models/gru",
+      "modo": "completo",
+      "_nota": "Reutiliza de configs/mlp.json: ventana (56), nivel (28), filtros de ventanas, inicio_objetivos, L2, embedding, lr y orígenes de búsqueda. Pérdida Poisson heredada de la búsqueda del MLP (ganó en la misma muestra).",
+      "densa": 64,
+      "batch": 256,
+      "parada_temprana": {
+        "paciencia": 10,
+        "epocas_max": 100
+      },
+      "_nota_busqueda": "Presupuesto fijo: 2 configuraciones × 6 orígenes de búsqueda × 1 semilla = 12 entrenamientos. Criterio: MASE medio en la muestra común de esos orígenes.",
+      "busqueda": [
+        {
+          "unidades": 32,
+          "dropout": 0.1
+        },
+        {
+          "unidades": 64,
+          "dropout": 0.1
+        }
+      ],
+      "semillas": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "prueba": {
+      "salida_dir": "resultados/prueba",
+      "origen": "2023-12-01",
+      "_nota": "Evaluación ÚNICA del periodo reservado 2023-12-02..2023-12-31. Todas las configuraciones vienen congeladas de la validación (baselines.json, mlp.json, gru.json). Los modelos ven solo datos <= origen: la serie se enmascara (NaN) después del origen antes de construir cualquier entrada.",
+      "mlp_config_congelada": {
+        "capas": [
+          128,
+          64
+        ],
+        "dropout": 0.1,
+        "perdida": "poisson"
+      },
+      "mlp_semillas_ensamble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gru_semillas_ensamble": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gru_config_congelada": {
+        "unidades": 64,
+        "dropout": 0.1
+      },
+      "_nota_gru": "gcfg1, elegida por la búsqueda GRU (MASE 0,9993 frente a 1,1074 de gcfg0 en los 6 orígenes de búsqueda; resultados/gru/01_busqueda_hiperparametros.csv). Congelada antes de abrir la prueba.",
+      "semillas_extra_dispersion": 25,
+      "_nota_semillas_extra": "Semillas adicionales (5..29) solo para reportar media, desviación, mínimo y máximo con 30 semillas en la prueba (requisito del enunciado). No cambian el modelo congelado (ensamble de las semillas 0..4) ni se usan para decidir nada. 0 = desactivado.",
+      "p90_semilla": 0,
+      "tau": 0.9
+    },
+    "operacion": {
+      "salida_dir": "resultados/operacion",
+      "_tipos_de_valor": "VERIFICABLE = sale de los datos del repositorio; NORMATIVO = tomado de una norma citada; SUPUESTO = decisión de modelado razonada, editable; HIPOTETICO = valor ilustrativo para escenarios, no es dato de ninguna empresa.",
+      "pronostico_principal": "C_ridge_2021-07_con_tope",
+      "_nota_pronostico_principal": "Modelo principal fijado en validación (mejor MASE); no se elige con la prueba.",
+      "pronostico_red": "MLP_ensamble_5",
+      "_nota_pronostico_red": "auto = la red (MLP_ensamble_5 o GRU_ensamble_5) con menor MASE de VALIDACIÓN; nunca se elige con la prueba.",
+      "cuantil_alto": "MLP_P90",
+      "cuota_mercado": {
+        "valor": 0.2,
+        "tipo": "HIPOTETICO",
+        "nota": "Fracción de la demanda de cada ruta que atiende la empresa ficticia. El dataset agrega todas las empresas de la terminal."
+      },
+      "clases_vehiculo": {
+        "_tipo": "SUPUESTO (capacidades típicas por clase; no provienen del dataset ni de una norma)",
+        "bus": {
+          "capacidad": 40
+        },
+        "buseta": {
+          "capacidad": 25
+        },
+        "microbus": {
+          "capacidad": 16
+        }
+      },
+      "ocupacion_objetivo": {
+        "valor": 0.85,
+        "tipo": "SUPUESTO",
+        "nota": "Fracción de sillas que se planea llenar; deja holgura para la variación dentro del día."
+      },
+      "pares": {
+        "_tipo": "SUPUESTO: clase asignada y tiempos de recorrido por carretera aproximados (no verificados con fuente oficial; editar con datos reales de la empresa).",
+        "1": {
+          "nombre": "Bogotá – Villavicencio",
+          "clase": "bus",
+          "horas_recorrido": 3.0
+        },
+        "2": {
+          "nombre": "Bogotá – Ibagué",
+          "clase": "bus",
+          "horas_recorrido": 4.0
+        },
+        "3": {
+          "nombre": "Bogotá – Girardot",
+          "clase": "buseta",
+          "horas_recorrido": 3.0
+        },
+        "4": {
+          "nombre": "Bogotá – Neiva",
+          "clase": "bus",
+          "horas_recorrido": 6.0
+        },
+        "5": {
+          "nombre": "Bogotá – Bucaramanga",
+          "clase": "bus",
+          "horas_recorrido": 8.5
+        },
+        "6": {
+          "nombre": "Pereira – Armenia",
+          "clase": "microbus",
+          "horas_recorrido": 1.0
+        },
+        "7": {
+          "nombre": "Duitama – Sogamoso",
+          "clase": "microbus",
+          "horas_recorrido": 0.5
+        },
+        "8": {
+          "nombre": "Cartagena – Barranquilla",
+          "clase": "buseta",
+          "horas_recorrido": 2.0
+        }
+      },
+      "horas_alistamiento_por_tramo": {
+        "valor": 0.5,
+        "tipo": "SUPUESTO",
+        "nota": "Ascenso, descenso, alistamiento en terminal."
+      },
+      "horas_operacion_dia": {
+        "valor": 18,
+        "tipo": "SUPUESTO",
+        "nota": "Ventana diaria de despachos (p. ej., 4:00 a 22:00)."
+      },
+      "balance_flota": {
+        "valor": "max",
+        "tipo": "SUPUESTO",
+        "nota": "max: cada vehículo hace ida y vuelta en el día, así que el par necesita 2 × max(despachos ida, despachos vuelta) tramos (los sobrantes del sentido menor van vacíos o con baja ocupación). suma: permite pernoctar en el destino (despachos ida + vuelta)."
+      },
+      "conductores": {
+        "jornada_semanal_horas": {
+          "valor": 47,
+          "tipo": "NORMATIVO",
+          "fuente": "Ley 2101 de 2021, art. 3 (47 h semanales desde el 15-jul-2023, aplicable a diciembre de 2023) y art. 2 (modifica el art. 161 del CST: distribución en 5 o 6 días con día de descanso garantizado)."
+        },
+        "dias_laborables_semana": {
+          "valor": 6,
+          "tipo": "NORMATIVO",
+          "fuente": "Art. 161 CST modificado por la Ley 2101 de 2021: 5 o 6 días con un día de descanso."
+        },
+        "umbral_segundo_conductor_horas": {
+          "valor": 8,
+          "tipo": "NORMATIVO (verificado en fuente secundaria)",
+          "fuente": "Resolución 0315 de 2013 del Ministerio de Transporte, art. 6: segundo conductor en servicio de pasajeros cuando el recorrido origen-destino supera ocho horas. Texto primario no descargable en esta sesión; verificado en Ámbito Jurídico."
+        },
+        "ausentismo": {
+          "valor": 0.05,
+          "tipo": "HIPOTETICO",
+          "nota": "Incapacidades, vacaciones y permisos; ajustar con el histórico de la empresa."
+        }
+      },
+      "costos": {
+        "_tipo": "HIPOTETICO (COP). Solo importa la razón entre ambos para la decisión.",
+        "pasajero_no_atendido": 60000,
+        "vehiculo_dia_sobrante": 450000
+      },
+      "sensibilidad": {
+        "variacion": 0.1,
+        "parametros": [
+          "demanda",
+          "capacidad",
+          "ocupacion_objetivo",
+          "horas_recorrido",
+          "horas_operacion_dia",
+          "horas_alistamiento_por_tramo"
+        ]
+      },
+      "semana_normal": {
+        "desde": "2023-11-20",
+        "hasta": "2023-11-26",
+        "tipo": "VERIFICABLE",
+        "nota": "Última semana completa antes del origen sin festivos (13-nov-2023 fue festivo). Se usa la demanda OBSERVADA, conocida en el origen."
+      }
+    }
+  },
+  "overrides": [],
+  "pasos": [
+    "operacion"
+  ],
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "segundos": 5.2
+}

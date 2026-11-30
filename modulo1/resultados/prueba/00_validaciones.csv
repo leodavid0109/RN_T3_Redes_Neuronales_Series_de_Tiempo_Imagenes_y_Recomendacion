@@ -1,0 +1,5 @@
+validacion,resultado
+modelos sin datos posteriores al origen,OK
+horizonte 2023-12-02..2023-12-31,OK
+misma muestra para todos los modelos,OK
+faltantes reales no evaluados,OK

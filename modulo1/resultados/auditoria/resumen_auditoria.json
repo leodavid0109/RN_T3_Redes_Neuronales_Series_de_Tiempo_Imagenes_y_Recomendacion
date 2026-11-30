@@ -1,0 +1,187 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "filas": 49202812,
+  "inspeccion": {
+    "columnas": 10,
+    "saltos_de_linea": 49202813,
+    "filas_leidas": 49202812,
+    "lineas_malformadas": 0,
+    "no_enteros": {
+      "DESPACHOS": {},
+      "PASAJEROS": {}
+    },
+    "memoria_gb_texto": 28.305716777625,
+    "memoria_gb_tipos_recomendados": 0.838923910912494,
+    "memoria_gb_arreglos_codificados": 0.98405624
+  },
+  "numericas": {
+    "DESPACHOS": {
+      "n": 49202812,
+      "min": 1,
+      "max": 20,
+      "media": 1.0332559854505876,
+      "desv_estandar": 0.22909001896462214,
+      "mediana": 1,
+      "p1": 1,
+      "p5": 1,
+      "p10": 1,
+      "p25": 1,
+      "p50": 1,
+      "p75": 1,
+      "p90": 1,
+      "p95": 1,
+      "p99": 2,
+      "p99.9": 4,
+      "p99.99": 6,
+      "ceros": 0,
+      "negativos": 0,
+      "valla_iqr_1.5": 1.0,
+      "valla_iqr_3": 1,
+      "sobre_valla_1.5": 1341950,
+      "sobre_valla_3": 1341950
+    },
+    "PASAJEROS": {
+      "n": 49202812,
+      "min": 0,
+      "max": 640,
+      "media": 8.546153398712253,
+      "desv_estandar": 8.500875143220721,
+      "mediana": 7,
+      "p1": 0,
+      "p5": 0,
+      "p10": 0,
+      "p25": 3,
+      "p50": 7,
+      "p75": 12,
+      "p90": 19,
+      "p95": 25,
+      "p99": 39,
+      "p99.9": 56,
+      "p99.99": 108,
+      "ceros": 6576784,
+      "negativos": 0,
+      "valla_iqr_1.5": 25.5,
+      "valla_iqr_3": 39,
+      "sobre_valla_1.5": 2198117,
+      "sobre_valla_3": 476277
+    }
+  },
+  "duplicados": {
+    "filas_unicas": 39750724,
+    "filas_excedentes": 9452088,
+    "pct_excedentes": 19.210463011748192,
+    "grupos_con_repeticion": 5229454,
+    "filas_en_grupos_repetidos": 14681542,
+    "max_repeticiones": 79,
+    "pasajeros_en_filas_excedentes": 58317646,
+    "pasajeros_totales": 420494779,
+    "despachos_en_filas_excedentes": 9584710,
+    "despachos_totales": 50839100,
+    "pct_excedentes_si_pasajeros_0": 35.03978540271355,
+    "pct_excedentes_si_pasajeros_mayor_0": 16.76815160915298,
+    "subconjuntos": {
+      "sin_despachos_ni_pasajeros": {
+        "grupos": 26551235,
+        "grupos_con_2_o_mas_filas": 9163569,
+        "filas_en_esos_grupos": 31815146,
+        "grupos_multi_todas_identicas": 1812941,
+        "grupos_multi_con_pasajeros_distintos": 7350628,
+        "grupos_duplicados_que_conviven_con_filas_distintas": 3416513,
+        "grupos_duplicados_totales": 5229454
+      },
+      "terminal_ruta_fecha_hora": {
+        "grupos": 21228294,
+        "filas_excedentes": 27974518,
+        "max_filas_en_un_grupo": 417
+      }
+    },
+    "prueba_carga_repetida": {
+      "terminal_dias_con_20_o_mas_filas": 74696,
+      "terminal_dias_con_todas_las_filas_duplicadas_en_pares": 0,
+      "terminal_dias_con_50pct_o_mas_excedentes": 476,
+      "percentiles_pct_excedentes_por_terminal_dia": {
+        "p5": 2.040123114463176,
+        "p25": 7.000000000000001,
+        "p50": 13.778093434343436,
+        "p75": 23.636363636363637,
+        "p95": 38.82352941176471,
+        "p99": 47.42772328342801
+      }
+    }
+  },
+  "fechas": {
+    "estados": [
+      {
+        "estado": "posterior_a_descarga",
+        "textos_distintos": 3,
+        "filas": 3
+      },
+      {
+        "estado": "valida",
+        "textos_distintos": 2071,
+        "filas": 49202809
+      }
+    ],
+    "primera_fecha_valida": "2019-08-04",
+    "ultima_fecha_valida": "2026-04-07",
+    "dias_calendario": 2439,
+    "dias_con_registros": 2071,
+    "dias_por_estado": {
+      "normal": 1504,
+      "captura_muy_baja": 547,
+      "sin_registros": 368,
+      "atipico_bajo": 13,
+      "incompleto_captura": 5,
+      "terminales_faltantes": 2
+    },
+    "horas_invalidas": 0,
+    "faltantes_fecha": 0,
+    "faltantes_hora": 0,
+    "formato_fecha_unico": true
+  },
+  "divipola": {
+    "filas": 1122,
+    "departamentos": 33,
+    "codigos_mun_unicos": 1122,
+    "longitudes_cod_mun": {
+      "5": 1122
+    },
+    "tipos": {
+      "Municipio": 1103,
+      "Área no municipalizada": 18,
+      "Isla": 1
+    },
+    "prefijo_igual_a_departamento": true,
+    "nombres_repetidos_en_varios_departamentos": 66,
+    "coordenadas_faltantes": 0
+  },
+  "rutas": {
+    "od_todas": 3614,
+    "od_solo_origen": 1995,
+    "terminal_od": 5869,
+    "od_tipo": 4534,
+    "od_con_origen_y_transito": 920,
+    "od_con_codigo_desconocido": 6,
+    "rutas_50_80_90_pct_pasajeros_origen": [
+      112,
+      355,
+      562
+    ],
+    "rutas_origen_con_sentido_inverso": 851,
+    "rutas_v1_95pct_dias": 853,
+    "rutas_v1_365_o_mas_y_mas_de_un_tramo": 729,
+    "rutas_largas_sin_rastro_intermedio": 96,
+    "pasajeros_origen_rutas_largas_sin_rastro": 11174128,
+    "largas_mas_de_km": 300,
+    "rutas_largas": 278,
+    "rutas_largas_con_homonimo_a_menos_de_100km": 8,
+    "pasajeros_origen_rutas_largas_con_homonimo_cercano": 1122521,
+    "rutas_origen_con_inverso_origen": 572
+  },
+  "segundos": 92.7
+}

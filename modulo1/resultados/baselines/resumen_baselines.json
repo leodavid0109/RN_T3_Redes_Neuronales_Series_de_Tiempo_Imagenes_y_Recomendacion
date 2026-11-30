@@ -1,0 +1,47 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "corte_datos": "2023-12-01",
+  "origenes": [
+    "2022-12-31",
+    "2023-01-31",
+    "2023-02-28",
+    "2023-03-31",
+    "2023-04-30",
+    "2023-05-31",
+    "2023-06-30",
+    "2023-07-31",
+    "2023-08-31",
+    "2023-09-30",
+    "2023-10-31"
+  ],
+  "horizonte": 30,
+  "evaluables_por_variante": {
+    "principal": 5256,
+    "sin_dup": 5256
+  },
+  "regresion_elegida_en_validacion": "C_regresion_desde_2021-07",
+  "mase_global_principal": {
+    "A_naive_estacional": 1.3452,
+    "B_promedio_4_semanas": 1.2056,
+    "C_regresion_desde_2021-01": 0.957,
+    "C_regresion_desde_2021-07": 0.9073
+  },
+  "mejor_modelo_por_ruta_principal": {
+    "C_regresion_desde_2021-07": 14,
+    "C_regresion_desde_2021-01": 2
+  },
+  "validaciones": {
+    "datos cortados en el origen de la prueba": "OK",
+    "último día pronosticado en validación <= 2023-12-01": "OK",
+    "faltantes reales nunca se evalúan": "OK",
+    "misma muestra para todos los modelos": "OK",
+    "predicciones no negativas": "OK",
+    "16 rutas evaluadas": "OK"
+  },
+  "segundos": 10.3
+}

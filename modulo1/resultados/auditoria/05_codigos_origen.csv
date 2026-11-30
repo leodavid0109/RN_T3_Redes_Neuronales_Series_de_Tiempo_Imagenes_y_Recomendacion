@@ -1,0 +1,370 @@
+codigo,filas,pasajeros,formato_5_digitos,en_divipola,prefijo_departamento_existe,parece_codigo_departamento,municipio,departamento,clasificacion
+11001,9378461,72120318,True,True,True,False,"BOGOTÁ, D.C.","BOGOTÁ, D.C.",municipio_valido
+76001,4932897,46078610,True,True,True,False,SANTIAGO DE CALI,VALLE DEL CAUCA,municipio_valido
+05001,4000161,46489519,True,True,True,False,MEDELLÍN,ANTIOQUIA,municipio_valido
+63001,2545979,17869886,True,True,True,False,ARMENIA,QUINDÍO,municipio_valido
+66001,2167119,18802165,True,True,True,False,PEREIRA,RISARALDA,municipio_valido
+41001,1252847,11967240,True,True,True,False,NEIVA,HUILA,municipio_valido
+73001,1204724,13040198,True,True,True,False,IBAGUÉ,TOLIMA,municipio_valido
+13001,1176050,10865263,True,True,True,False,CARTAGENA DE INDIAS,BOLÍVAR,municipio_valido
+05045,1166492,5250603,True,True,True,False,APARTADÓ,ANTIOQUIA,municipio_valido
+15759,1135633,9938102,True,True,True,False,SOGAMOSO,BOYACÁ,municipio_valido
+17001,1124586,10446312,True,True,True,False,MANIZALES,CALDAS,municipio_valido
+15001,1112068,7293119,True,True,True,False,TUNJA,BOYACÁ,municipio_valido
+52001,1071258,10271744,True,True,True,False,PASTO,NARIÑO,municipio_valido
+15238,1001285,9441945,True,True,True,False,DUITAMA,BOYACÁ,municipio_valido
+54001,984137,7687787,True,True,True,False,SAN JOSÉ DE CÚCUTA,NORTE DE SANTANDER,municipio_valido
+50001,949112,7441785,True,True,True,False,VILLAVICENCIO,META,municipio_valido
+08001,898860,6930783,True,True,True,False,BARRANQUILLA,ATLÁNTICO,municipio_valido
+23001,866914,7670794,True,True,True,False,MONTERÍA,CÓRDOBA,municipio_valido
+68001,850137,8224188,True,True,True,False,BUCARAMANGA,SANTANDER,municipio_valido
+52356,767946,8040106,True,True,True,False,IPIALES,NARIÑO,municipio_valido
+25307,719232,6874124,True,True,True,False,GIRARDOT,CUNDINAMARCA,municipio_valido
+47001,706147,5229235,True,True,True,False,SANTA MARTA,MAGDALENA,municipio_valido
+76111,672969,6042683,True,True,True,False,GUADALAJARA DE BUGA,VALLE DEL CAUCA,municipio_valido
+18001,659915,4463488,True,True,True,False,FLORENCIA,CAQUETÁ,municipio_valido
+41551,641100,4781108,True,True,True,False,PITALITO,HUILA,municipio_valido
+19001,620628,8150007,True,True,True,False,POPAYÁN,CAUCA,municipio_valido
+15176,584722,3644469,True,True,True,False,CHIQUINQUIRÁ,BOYACÁ,municipio_valido
+25290,568594,1731327,True,True,True,False,FUSAGASUGÁ,CUNDINAMARCA,municipio_valido
+76834,492349,4611359,True,True,True,False,TULUÁ,VALLE DEL CAUCA,municipio_valido
+20001,395975,4040057,True,True,True,False,VALLEDUPAR,CESAR,municipio_valido
+73349,267158,1205762,True,True,True,False,HONDA,TOLIMA,municipio_valido
+44430,263166,2997460,True,True,True,False,MAICAO,LA GUAJIRA,municipio_valido
+73449,263073,1057348,True,True,True,False,MELGAR,TOLIMA,municipio_valido
+85001,254473,2527995,True,True,True,False,YOPAL,CASANARE,municipio_valido
+76109,175181,1497814,True,True,True,False,BUENAVENTURA,VALLE DEL CAUCA,municipio_valido
+76147,158343,1077715,True,True,True,False,CARTAGO,VALLE DEL CAUCA,municipio_valido
+68679,155393,558020,True,True,True,False,SAN GIL,SANTANDER,municipio_valido
+17380,152423,783802,True,True,True,False,LA DORADA,CALDAS,municipio_valido
+54498,152083,1151031,True,True,True,False,OCAÑA,NORTE DE SANTANDER,municipio_valido
+86001,149043,1201094,True,True,True,False,MOCOA,PUTUMAYO,municipio_valido
+73268,144118,884708,True,True,True,False,ESPINAL,TOLIMA,municipio_valido
+05154,137033,875055,True,True,True,False,CAUCASIA,ANTIOQUIA,municipio_valido
+08433,127384,1817154,True,True,True,False,MALAMBO,ATLÁNTICO,municipio_valido
+20011,123639,347480,True,True,True,False,AGUACHICA,CESAR,municipio_valido
+68755,123612,654566,True,True,True,False,SOCORRO,SANTANDER,municipio_valido
+41298,123091,762477,True,True,True,False,GARZÓN,HUILA,municipio_valido
+41396,115855,1117132,True,True,True,False,LA PLATA,HUILA,municipio_valido
+05887,109973,916453,True,True,True,False,YARUMAL,ANTIOQUIA,municipio_valido
+54518,102393,559164,True,True,True,False,PAMPLONA,NORTE DE SANTANDER,municipio_valido
+86568,96555,1001463,True,True,True,False,PUERTO ASÍS,PUTUMAYO,municipio_valido
+86885,95439,835965,True,True,True,False,VILLAGARZÓN,PUTUMAYO,municipio_valido
+13430,81653,1213489,True,True,True,False,MAGANGUÉ,BOLÍVAR,municipio_valido
+76736,77252,723386,True,True,True,False,SEVILLA,VALLE DEL CAUCA,municipio_valido
+85010,73593,518694,True,True,True,False,AGUAZUL,CASANARE,municipio_valido
+73275,72777,553991,True,True,True,False,FLANDES,TOLIMA,municipio_valido
+23555,62496,1002657,True,True,True,False,PLANETA RICA,CÓRDOBA,municipio_valido
+85139,42368,196562,True,True,True,False,MANÍ,CASANARE,municipio_valido
+73585,42085,315248,True,True,True,False,PURIFICACIÓN,TOLIMA,municipio_valido
+86865,38195,268777,True,True,True,False,VALLE DEL GUAMUEZ,PUTUMAYO,municipio_valido
+73168,37518,171477,True,True,True,False,CHAPARRAL,TOLIMA,municipio_valido
+86571,37161,228698,True,True,True,False,PUERTO GUZMÁN,PUTUMAYO,municipio_valido
+86320,33269,410706,True,True,True,False,ORITO,PUTUMAYO,municipio_valido
+85410,32918,147211,True,True,True,False,TAURAMENA,CASANARE,municipio_valido
+76828,31276,169473,True,True,True,False,TRUJILLO,VALLE DEL CAUCA,municipio_valido
+25001,23453,314009,True,True,True,False,AGUA DE DIOS,CUNDINAMARCA,municipio_valido
+73504,22861,206248,True,True,True,False,ORTEGA,TOLIMA,municipio_valido
+73319,22168,122568,True,True,True,False,GUAMO,TOLIMA,municipio_valido
+15572,21627,132513,True,True,True,False,PUERTO BOYACÁ,BOYACÁ,municipio_valido
+05380,20906,296885,True,True,True,False,LA ESTRELLA,ANTIOQUIA,municipio_valido
+25535,19801,11928,True,True,True,False,PASCA,CUNDINAMARCA,municipio_valido
+25649,19364,69897,True,True,True,False,SAN BERNARDO,CUNDINAMARCA,municipio_valido
+41006,17250,228007,True,True,True,False,ACEVEDO,HUILA,municipio_valido
+76113,16995,186955,True,True,True,False,BUGALAGRANDE,VALLE DEL CAUCA,municipio_valido
+19256,16889,217364,True,True,True,False,EL TAMBO,CAUCA,municipio_valido
+76400,16587,131822,True,True,True,False,LA UNIÓN,VALLE DEL CAUCA,municipio_valido
+25120,15202,105184,True,True,True,False,CABRERA,CUNDINAMARCA,municipio_valido
+73616,14506,73150,True,True,True,False,RIOBLANCO,TOLIMA,municipio_valido
+70233,13697,215370,True,True,True,False,EL ROBLE,SUCRE,municipio_valido
+73226,13179,147251,True,True,True,False,CUNDAY,TOLIMA,municipio_valido
+73555,12775,115026,True,True,True,False,PLANADAS,TOLIMA,municipio_valido
+73352,12744,85894,True,True,True,False,ICONONZO,TOLIMA,municipio_valido
+99773,11897,183644,True,True,True,False,CUMARIBO,VICHADA,municipio_valido
+25875,10770,31654,True,True,True,False,VILLETA,CUNDINAMARCA,municipio_valido
+73563,10459,98587,True,True,True,False,PRADO,TOLIMA,municipio_valido
+17433,10274,35066,True,True,True,False,MANZANARES,CALDAS,municipio_valido
+23466,9677,48011,True,True,True,False,MONTELÍBANO,CÓRDOBA,municipio_valido
+17524,9658,187451,True,True,True,False,PALESTINA,CALDAS,municipio_valido
+25053,9499,95605,True,True,True,False,ARBELÁEZ,CUNDINAMARCA,municipio_valido
+52378,9280,114144,True,True,True,False,LA CRUZ,NARIÑO,municipio_valido
+68077,8217,26053,True,True,True,False,BARBOSA,SANTANDER,municipio_valido
+18205,7990,62711,True,True,True,False,CURILLO,CAQUETÁ,municipio_valido
+05051,7582,29427,True,True,True,False,ARBOLETES,ANTIOQUIA,municipio_valido
+81001,7265,76819,True,True,True,False,ARAUCA,ARAUCA,municipio_valido
+76403,6671,35330,True,True,True,False,LA VICTORIA,VALLE DEL CAUCA,municipio_valido
+52399,6313,80857,True,True,True,False,LA UNIÓN,NARIÑO,municipio_valido
+70823,6304,28163,True,True,True,False,SAN JOSÉ DE TOLUVIEJO,SUCRE,municipio_valido
+18592,6274,71667,True,True,True,False,PUERTO RICO,CAQUETÁ,municipio_valido
+73024,5763,54319,True,True,True,False,ALPUJARRA,TOLIMA,municipio_valido
+73236,5614,62749,True,True,True,False,DOLORES,TOLIMA,municipio_valido
+73873,5600,48461,True,True,True,False,VILLARRICA,TOLIMA,municipio_valido
+85440,5216,54703,True,True,True,False,VILLANUEVA,CASANARE,municipio_valido
+17541,5081,43638,True,True,True,False,PENSILVANIA,CALDAS,municipio_valido
+23464,4853,14481,True,True,True,False,MOMIL,CÓRDOBA,municipio_valido
+27001,4402,50834,True,True,True,False,QUIBDÓ,CHOCÓ,municipio_valido
+15047,4399,52091,True,True,True,False,AQUITANIA,BOYACÁ,municipio_valido
+73347,4341,20506,True,True,True,False,HERVEO,TOLIMA,municipio_valido
+15763,4209,88205,True,True,True,False,SOTAQUIRÁ,BOYACÁ,municipio_valido
+52835,4174,68346,True,True,True,False,SAN ANDRÉS DE TUMACO,NARIÑO,municipio_valido
+23068,4115,32240,True,True,True,False,AYAPEL,CÓRDOBA,municipio_valido
+18753,3863,47835,True,True,True,False,SAN VICENTE DEL CAGUÁN,CAQUETÁ,municipio_valido
+73148,3482,45487,True,True,True,False,CARMEN DE APICALÁ,TOLIMA,municipio_valido
+73411,3455,17468,True,True,True,False,LÍBANO,TOLIMA,municipio_valido
+15660,3450,32940,True,True,True,False,SAN EDUARDO,BOYACÁ,municipio_valido
+70001,3409,14531,True,True,True,False,SINCELEJO,SUCRE,municipio_valido
+05495,3194,17120,True,True,True,False,NECHÍ,ANTIOQUIA,municipio_valido
+86757,3149,85558,True,True,True,False,SAN MIGUEL,PUTUMAYO,municipio_valido
+23580,3064,23829,True,True,True,False,PUERTO LIBERTADOR,CÓRDOBA,municipio_valido
+68432,2716,18724,True,True,True,False,MÁLAGA,SANTANDER,municipio_valido
+15455,2593,20769,True,True,True,False,MIRAFLORES,BOYACÁ,municipio_valido
+68081,2563,21676,True,True,True,False,BARRANCABERMEJA,SANTANDER,municipio_valido
+18256,2252,9227,True,True,True,False,EL PAUJÍL,CAQUETÁ,municipio_valido
+18150,2227,14767,True,True,True,False,CARTAGENA DEL CHAIRÁ,CAQUETÁ,municipio_valido
+54206,2217,22519,True,True,True,False,CONVENCIÓN,NORTE DE SANTANDER,municipio_valido
+73067,2200,19624,True,True,True,False,ATACO,TOLIMA,municipio_valido
+73675,2133,6250,True,True,True,False,SAN ANTONIO,TOLIMA,municipio_valido
+54223,1993,5541,True,True,True,False,CUCUTILLA,NORTE DE SANTANDER,municipio_valido
+47245,1993,15840,True,True,True,False,EL BANCO,MAGDALENA,municipio_valido
+85015,1944,10296,True,True,True,False,CHÁMEZA,CASANARE,municipio_valido
+17653,1920,1928,True,True,True,False,SALAMINA,CALDAS,municipio_valido
+68167,1769,7671,True,True,True,False,CHARALÁ,SANTANDER,municipio_valido
+52215,1724,7452,True,True,True,False,CÓRDOBA,NARIÑO,municipio_valido
+15332,1668,12149,True,True,True,False,GÜICÁN DE LA SIERRA,BOYACÁ,municipio_valido
+81736,1668,7020,True,True,True,False,SARAVENA,ARAUCA,municipio_valido
+41359,1420,16313,True,True,True,False,ISNOS,HUILA,municipio_valido
+05120,1411,30185,True,True,True,False,CÁCERES,ANTIOQUIA,municipio_valido
+15299,1405,5599,True,True,True,False,GARAGOA,BOYACÁ,municipio_valido
+73483,1322,10569,True,True,True,False,NATAGAIMA,TOLIMA,municipio_valido
+17662,1301,12402,True,True,True,False,SAMANÁ,CALDAS,municipio_valido
+85300,1278,3932,True,True,True,False,SABANALARGA,CASANARE,municipio_valido
+15507,1244,3708,True,True,True,False,OTANCHE,BOYACÁ,municipio_valido
+81794,1173,5222,True,True,True,False,TAME,ARAUCA,municipio_valido
+70708,1113,5188,True,True,True,False,SAN MARCOS,SUCRE,municipio_valido
+68464,1109,2132,True,True,True,False,MOGOTES,SANTANDER,municipio_valido
+05837,1087,19976,True,True,True,False,TURBO,ANTIOQUIA,municipio_valido
+86749,1076,5431,True,True,True,False,SIBUNDOY,PUTUMAYO,municipio_valido
+41378,1050,3662,True,True,True,False,LA ARGENTINA,HUILA,municipio_valido
+41660,1028,11586,True,True,True,False,SALADOBLANCO,HUILA,municipio_valido
+05628,907,6021,True,True,True,False,SABANALARGA,ANTIOQUIA,municipio_valido
+76100,887,7708,True,True,True,False,BOLÍVAR,VALLE DEL CAUCA,municipio_valido
+68861,878,2208,True,True,True,False,VÉLEZ,SANTANDER,municipio_valido
+15696,864,3154,True,True,True,False,SANTA SOFÍA,BOYACÁ,municipio_valido
+68190,838,4388,True,True,True,False,CIMITARRA,SANTANDER,municipio_valido
+25524,829,6772,True,True,True,False,PANDI,CUNDINAMARCA,municipio_valido
+25488,821,6981,True,True,True,False,NILO,CUNDINAMARCA,municipio_valido
+25377,803,5590,True,True,True,False,LA CALERA,CUNDINAMARCA,municipio_valido
+25653,798,15510,True,True,True,False,SAN CAYETANO,CUNDINAMARCA,municipio_valido
+52683,789,8012,True,True,True,False,SANDONÁ,NARIÑO,municipio_valido
+68575,769,7508,True,True,True,False,PUERTO WILCHES,SANTANDER,municipio_valido
+44001,714,7554,True,True,True,False,RIOHACHA,LA GUAJIRA,municipio_valido
+68502,709,1694,True,True,True,False,ONZAGA,SANTANDER,municipio_valido
+25181,694,2500,True,True,True,False,CHOACHÍ,CUNDINAMARCA,municipio_valido
+15180,646,3489,True,True,True,False,CHISCAS,BOYACÁ,municipio_valido
+05059,607,7536,True,True,True,False,ARMENIA,ANTIOQUIA,municipio_valido
+66440,597,3177,True,True,True,False,MARSELLA,RISARALDA,municipio_valido
+23660,579,7906,True,True,True,False,SAHAGÚN,CÓRDOBA,municipio_valido
+41668,549,9278,True,True,True,False,SAN AGUSTÍN,HUILA,municipio_valido
+17867,543,1913,True,True,True,False,VICTORIA,CALDAS,municipio_valido
+44874,542,3656,True,True,True,False,VILLANUEVA,LA GUAJIRA,municipio_valido
+15322,542,989,True,True,True,False,GUATEQUE,BOYACÁ,municipio_valido
+25151,532,1121,True,True,True,False,CÁQUEZA,CUNDINAMARCA,municipio_valido
+15189,515,7402,True,True,True,False,CIÉNEGA,BOYACÁ,municipio_valido
+41791,490,5436,True,True,True,False,TARQUI,HUILA,municipio_valido
+19050,478,5389,True,True,True,False,ARGELIA,CAUCA,municipio_valido
+52418,444,3276,True,True,True,False,LOS ANDES,NARIÑO,municipio_valido
+68079,441,748,True,True,True,False,BARICHARA,SANTANDER,municipio_valido
+15407,438,1549,True,True,True,False,VILLA DE LEYVA,BOYACÁ,municipio_valido
+41518,423,7948,True,True,True,False,PAICOL,HUILA,municipio_valido
+15401,408,2778,True,True,True,False,LA VICTORIA,BOYACÁ,municipio_valido
+68444,371,4196,True,True,True,False,MATANZA,SANTANDER,municipio_valido
+73217,351,2920,True,True,True,False,COYAIMA,TOLIMA,municipio_valido
+76122,343,1166,True,True,True,False,CAICEDONIA,VALLE DEL CAUCA,municipio_valido
+08078,315,4147,True,True,True,False,BARANOA,ATLÁNTICO,municipio_valido
+86755,312,1535,True,True,True,False,SAN FRANCISCO,PUTUMAYO,municipio_valido
+85250,304,1825,True,True,True,False,PAZ DE ARIPORO,CASANARE,municipio_valido
+19693,302,4041,True,True,True,False,SAN SEBASTIÁN,CAUCA,municipio_valido
+68872,301,373,True,True,True,False,VILLANUEVA,SANTANDER,municipio_valido
+52540,299,2211,True,True,True,False,POLICARPA,NARIÑO,municipio_valido
+15667,272,1700,True,True,True,False,SAN LUIS DE GACENO,BOYACÁ,municipio_valido
+15183,265,1883,True,True,True,False,CHITA,BOYACÁ,municipio_valido
+70717,250,6588,True,True,True,False,SAN PEDRO,SUCRE,municipio_valido
+17088,249,2234,True,True,True,False,BELALCÁZAR,CALDAS,municipio_valido
+41319,244,1697,True,True,True,False,GUADALUPE,HUILA,municipio_valido
+15215,233,2834,True,True,True,False,CORRALES,BOYACÁ,municipio_valido
+15516,224,2176,True,True,True,False,PAIPA,BOYACÁ,municipio_valido
+15135,218,1868,True,True,True,False,CAMPOHERMOSO,BOYACÁ,municipio_valido
+73678,193,2004,True,True,True,False,SAN LUIS,TOLIMA,municipio_valido
+15673,186,1097,True,True,True,False,SAN MATEO,BOYACÁ,municipio_valido
+15051,185,1136,True,True,True,False,ARCABUCO,BOYACÁ,municipio_valido
+25612,182,1120,True,True,True,False,RICAURTE,CUNDINAMARCA,municipio_valido
+68101,181,419,True,True,True,False,BOLÍVAR,SANTANDER,municipio_valido
+68320,151,283,True,True,True,False,GUADALUPE,SANTANDER,municipio_valido
+68121,146,265,True,True,True,False,CABRERA,SANTANDER,municipio_valido
+47318,140,457,True,True,True,False,GUAMAL,MAGDALENA,municipio_valido
+15757,125,1155,True,True,True,False,SOCHA,BOYACÁ,municipio_valido
+41020,122,486,True,True,True,False,ALGECIRAS,HUILA,municipio_valido
+20228,117,885,True,True,True,False,CURUMANÍ,CESAR,municipio_valido
+17614,113,436,True,True,True,False,RIOSUCIO,CALDAS,municipio_valido
+76520,91,219,True,True,True,False,PALMIRA,VALLE DEL CAUCA,municipio_valido
+68770,90,375,True,True,True,False,SUAITA,SANTANDER,municipio_valido
+15814,88,2197,True,True,True,False,TOCA,BOYACÁ,municipio_valido
+15097,76,859,True,True,True,False,BOAVITA,BOYACÁ,municipio_valido
+05579,71,257,True,True,True,False,PUERTO BERRÍO,ANTIOQUIA,municipio_valido
+15531,68,117,True,True,True,False,PAUNA,BOYACÁ,municipio_valido
+47189,59,532,True,True,True,False,CIÉNAGA,MAGDALENA,municipio_valido
+15185,59,323,True,True,True,False,CHITARAQUE,BOYACÁ,municipio_valido
+70400,59,345,True,True,True,False,LA UNIÓN,SUCRE,municipio_valido
+50006,58,577,True,True,True,False,ACACÍAS,META,municipio_valido
+25506,51,353,True,True,True,False,VENECIA,CUNDINAMARCA,municipio_valido
+66682,50,104,True,True,True,False,SANTA ROSA DE CABAL,RISARALDA,municipio_valido
+68572,42,119,True,True,True,False,PUENTE NACIONAL,SANTANDER,municipio_valido
+15466,41,269,True,True,True,False,MONGUÍ,BOYACÁ,municipio_valido
+50711,40,473,True,True,True,False,VISTAHERMOSA,META,municipio_valido
+73124,38,515,True,True,True,False,CAJAMARCA,TOLIMA,municipio_valido
+50686,36,257,True,True,True,False,SAN JUANITO,META,municipio_valido
+13458,36,341,True,True,True,False,MONTECRISTO,BOLÍVAR,municipio_valido
+17388,35,137,True,True,True,False,LA MERCED,CALDAS,municipio_valido
+41548,33,198,True,True,True,False,PITAL,HUILA,municipio_valido
+15090,32,290,True,True,True,False,BERBEO,BOYACÁ,municipio_valido
+15693,32,306,True,True,True,False,SANTA ROSA DE VITERBO,BOYACÁ,municipio_valido
+15491,32,338,True,True,True,False,NOBSA,BOYACÁ,municipio_valido
+44078,31,249,True,True,True,False,BARRANCAS,LA GUAJIRA,municipio_valido
+47707,29,124,True,True,True,False,SANTA ANA,MAGDALENA,municipio_valido
+66088,27,60,True,True,True,False,BELÉN DE UMBRÍA,RISARALDA,municipio_valido
+15753,25,225,True,True,True,False,SOATÁ,BOYACÁ,municipio_valido
+15087,24,162,True,True,True,False,BELÉN,BOYACÁ,municipio_valido
+23417,23,106,True,True,True,False,LORICA,CÓRDOBA,municipio_valido
+66456,21,55,True,True,True,False,MISTRATÓ,RISARALDA,municipio_valido
+73283,20,18,True,True,True,False,FRESNO,TOLIMA,municipio_valido
+25805,19,23,True,True,True,False,TIBACUY,CUNDINAMARCA,municipio_valido
+15276,19,183,True,True,True,False,FLORESTA,BOYACÁ,municipio_valido
+41483,19,47,True,True,True,False,NÁTAGA,HUILA,municipio_valido
+41676,18,27,True,True,True,False,SANTA MARÍA,HUILA,municipio_valido
+15804,18,105,True,True,True,False,TIBANÁ,BOYACÁ,municipio_valido
+17042,17,124,True,True,True,False,ANSERMA,CALDAS,municipio_valido
+50683,17,202,True,True,True,False,SAN JUAN DE ARAMA,META,municipio_valido
+68686,16,24,True,True,True,False,SAN MIGUEL,SANTANDER,municipio_valido
+15600,15,130,True,True,True,False,RÁQUIRA,BOYACÁ,municipio_valido
+44279,15,36,True,True,True,False,FONSECA,LA GUAJIRA,municipio_valido
+41770,15,73,True,True,True,False,SUAZA,HUILA,municipio_valido
+15646,14,158,True,True,True,False,SAMACÁ,BOYACÁ,municipio_valido
+70221,14,94,True,True,True,False,COVEÑAS,SUCRE,municipio_valido
+15816,14,59,True,True,True,False,TOGÜÍ,BOYACÁ,municipio_valido
+15686,14,53,True,True,True,False,SANTANA,BOYACÁ,municipio_valido
+25530,14,140,True,True,True,False,PARATEBUENO,CUNDINAMARCA,municipio_valido
+66318,14,55,True,True,True,False,GUÁTICA,RISARALDA,municipio_valido
+15162,14,160,True,True,True,False,CERINZA,BOYACÁ,municipio_valido
+15542,13,219,True,True,True,False,PESCA,BOYACÁ,municipio_valido
+15469,13,146,True,True,True,False,MONIQUIRÁ,BOYACÁ,municipio_valido
+66400,13,43,True,True,True,False,LA VIRGINIA,RISARALDA,municipio_valido
+15109,12,18,True,True,True,False,BUENAVISTA,BOYACÁ,municipio_valido
+76243,12,34,True,True,True,False,EL ÁGUILA,VALLE DEL CAUCA,municipio_valido
+15537,12,150,True,True,True,False,PAZ DE RÍO,BOYACÁ,municipio_valido
+66045,11,56,True,True,True,False,APÍA,RISARALDA,municipio_valido
+15740,11,105,True,True,True,False,SIACHOQUE,BOYACÁ,municipio_valido
+27361,11,16,True,True,True,False,ISTMINA,CHOCÓ,municipio_valido
+66572,11,55,True,True,True,False,PUEBLO RICO,RISARALDA,municipio_valido
+15377,10,167,True,True,True,False,LABRANZAGRANDE,BOYACÁ,municipio_valido
+50226,10,110,True,True,True,False,CUMARAL,META,municipio_valido
+17877,10,13,True,True,True,False,VITERBO,CALDAS,municipio_valido
+50251,10,111,True,True,True,False,EL CASTILLO,META,municipio_valido
+68524,10,108,True,True,True,False,PALMAS DEL SOCORRO,SANTANDER,municipio_valido
+15518,10,28,True,True,True,False,PAJARITO,BOYACÁ,municipio_valido
+15244,10,102,True,True,True,False,EL COCUY,BOYACÁ,municipio_valido
+73870,9,55,True,True,True,False,VILLAHERMOSA,TOLIMA,municipio_valido
+50150,8,121,True,True,True,False,CASTILLA LA NUEVA,META,municipio_valido
+15368,8,74,True,True,True,False,JERICÓ,BOYACÁ,municipio_valido
+15232,8,50,True,True,True,False,CHÍQUIZA,BOYACÁ,municipio_valido
+15236,8,64,True,True,True,False,CHIVOR,BOYACÁ,municipio_valido
+63690,7,40,True,True,True,False,SALENTO,QUINDÍO,municipio_valido
+15514,7,97,True,True,True,False,PÁEZ,BOYACÁ,municipio_valido
+68397,7,26,True,True,True,False,LA PAZ,SANTANDER,municipio_valido
+23807,7,53,True,True,True,False,TIERRALTA,CÓRDOBA,municipio_valido
+15403,7,52,True,True,True,False,LA UVITA,BOYACÁ,municipio_valido
+23162,7,43,True,True,True,False,CERETÉ,CÓRDOBA,municipio_valido
+27787,7,11,True,True,True,False,TADÓ,CHOCÓ,municipio_valido
+50568,7,71,True,True,True,False,PUERTO GAITÁN,META,municipio_valido
+15632,6,5,True,True,True,False,SABOYÁ,BOYACÁ,municipio_valido
+15599,6,68,True,True,True,False,RAMIRIQUÍ,BOYACÁ,municipio_valido
+15839,6,79,True,True,True,False,TUTAZÁ,BOYACÁ,municipio_valido
+52110,6,49,True,True,True,False,BUESACO,NARIÑO,municipio_valido
+66383,6,9,True,True,True,False,LA CELIA,RISARALDA,municipio_valido
+66594,6,34,True,True,True,False,QUINCHÍA,RISARALDA,municipio_valido
+50110,6,72,True,True,True,False,BARRANCA DE UPÍA,META,municipio_valido
+73055,6,42,True,True,True,False,ARMERO,TOLIMA,municipio_valido
+25743,6,39,True,True,True,False,SILVANIA,CUNDINAMARCA,municipio_valido
+19100,6,81,True,True,True,False,BOLÍVAR,CAUCA,municipio_valido
+15476,5,70,True,True,True,False,MOTAVITA,BOYACÁ,municipio_valido
+15755,5,67,True,True,True,False,SOCOTÁ,BOYACÁ,municipio_valido
+85162,5,26,True,True,True,False,MONTERREY,CASANARE,municipio_valido
+15480,4,10,True,True,True,False,MUZO,BOYACÁ,municipio_valido
+25878,4,55,True,True,True,False,VIOTÁ,CUNDINAMARCA,municipio_valido
+68368,4,23,True,True,True,False,JESÚS MARÍA,SANTANDER,municipio_valido
+15723,4,49,True,True,True,False,SATIVASUR,BOYACÁ,municipio_valido
+25843,4,5,True,True,True,False,VILLA DE SAN DIEGO DE UBATÉ,CUNDINAMARCA,municipio_valido
+73030,4,9,True,True,True,False,AMBALEMA,TOLIMA,municipio_valido
+41797,3,8,True,True,True,False,TESALIA,HUILA,municipio_valido
+50223,3,23,True,True,True,False,CUBARRAL,META,municipio_valido
+47555,3,38,True,True,True,False,PLATO,MAGDALENA,municipio_valido
+19517,3,86,True,True,True,False,PÁEZ,CAUCA,municipio_valido
+54099,3,12,True,True,True,False,BOCHALEMA,NORTE DE SANTANDER,municipio_valido
+66687,3,4,True,True,True,False,SANTUARIO,RISARALDA,municipio_valido
+25572,3,9,True,True,True,False,PUERTO SALGAR,CUNDINAMARCA,municipio_valido
+15464,3,50,True,True,True,False,MONGUA,BOYACÁ,municipio_valido
+15367,3,14,True,True,True,False,JENESANO,BOYACÁ,municipio_valido
+25745,3,19,True,True,True,False,SIMIJACA,CUNDINAMARCA,municipio_valido
+47030,3,29,True,True,True,False,ALGARROBO,MAGDALENA,municipio_valido
+15296,3,24,True,True,True,False,GÁMEZA,BOYACÁ,municipio_valido
+17050,3,105,True,True,True,False,ARANZAZU,CALDAS,municipio_valido
+63272,3,15,True,True,True,False,FILANDIA,QUINDÍO,municipio_valido
+15762,3,62,True,True,True,False,SORA,BOYACÁ,municipio_valido
+76126,2,3,True,True,True,False,CALIMA,VALLE DEL CAUCA,municipio_valido
+47980,2,8,True,True,True,False,ZONA BANANERA,MAGDALENA,municipio_valido
+54125,2,8,True,True,True,False,CÁCOTA,NORTE DE SANTANDER,municipio_valido
+68211,2,2,True,True,True,False,CONTRATACIÓN,SANTANDER,municipio_valido
+17272,2,32,True,True,True,False,FILADELFIA,CALDAS,municipio_valido
+63594,2,6,True,True,True,False,QUIMBAYA,QUINDÍO,municipio_valido
+15835,2,0,True,True,True,False,TURMEQUÉ,BOYACÁ,municipio_valido
+20060,2,0,True,True,True,False,BOSCONIA,CESAR,municipio_valido
+15861,2,57,True,True,True,False,VENTAQUEMADA,BOYACÁ,municipio_valido
+15533,2,27,True,True,True,False,PAYA,BOYACÁ,municipio_valido
+50313,2,3,True,True,True,False,GRANADA,META,municipio_valido
+54820,2,8,True,True,True,False,TOLEDO,NORTE DE SANTANDER,municipio_valido
+44090,1,10,True,True,True,False,DIBULLA,LA GUAJIRA,municipio_valido
+20238,1,0,True,True,True,False,EL COPEY,CESAR,municipio_valido
+68324,1,14,True,True,True,False,GUAVATÁ,SANTANDER,municipio_valido
+05679,1,0,True,True,True,False,SANTA BÁRBARA,ANTIOQUIA,municipio_valido
+95001,1,35,True,True,True,False,SAN JOSÉ DEL GUAVIARE,GUAVIARE,municipio_valido
+50330,1,44,True,True,True,False,MESETAS,META,municipio_valido
+20175,1,10,True,True,True,False,CHIMICHAGUA,CESAR,municipio_valido
+68773,1,0,True,True,True,False,SUCRE,SANTANDER,municipio_valido
+68217,1,0,True,True,True,False,COROMORO,SANTANDER,municipio_valido
+15293,1,6,True,True,True,False,GACHANTIVÁ,BOYACÁ,municipio_valido
+25312,1,0,True,True,True,False,GRANADA,CUNDINAMARCA,municipio_valido
+86569,1,0,True,True,True,False,PUERTO CAICEDO,PUTUMAYO,municipio_valido
+15837,1,0,True,True,True,False,TUTA,BOYACÁ,municipio_valido
+73671,1,12,True,True,True,False,SALDAÑA,TOLIMA,municipio_valido
+15212,1,6,True,True,True,False,COPER,BOYACÁ,municipio_valido
+18029,1,3,True,True,True,False,ALBANIA,CAQUETÁ,municipio_valido
+15790,1,0,True,True,True,False,TASCO,BOYACÁ,municipio_valido
+15500,1,0,True,True,True,False,OICATÁ,BOYACÁ,municipio_valido
+23182,1,8,True,True,True,False,CHINÚ,CÓRDOBA,municipio_valido
+76890,1,8,True,True,True,False,YOTOCO,VALLE DEL CAUCA,municipio_valido
+15494,1,0,True,True,True,False,NUEVO COLÓN,BOYACÁ,municipio_valido
+68271,1,0,True,True,True,False,FLORIÁN,SANTANDER,municipio_valido
+47675,1,12,True,True,True,False,SALAMINA,MAGDALENA,municipio_valido
+17873,1,33,True,True,True,False,VILLAMARÍA,CALDAS,municipio_valido
+15362,1,4,True,True,True,False,IZA,BOYACÁ,municipio_valido
+68377,1,0,True,True,True,False,LA BELLEZA,SANTANDER,municipio_valido
+15822,1,20,True,True,True,False,TOTA,BOYACÁ,municipio_valido
+50573,1,1,True,True,True,False,PUERTO LÓPEZ,META,municipio_valido
+54174,1,4,True,True,True,False,CHITAGÁ,NORTE DE SANTANDER,municipio_valido
+47288,1,9,True,True,True,False,FUNDACIÓN,MAGDALENA,municipio_valido
+15425,1,9,True,True,True,False,MACANAL,BOYACÁ,municipio_valido
+68298,1,5,True,True,True,False,GÁMBITA,SANTANDER,municipio_valido
+41801,1,4,True,True,True,False,TERUEL,HUILA,municipio_valido
+41026,1,0,True,True,True,False,ALTAMIRA,HUILA,municipio_valido
+73624,1,9,True,True,True,False,ROVIRA,TOLIMA,municipio_valido
+68051,1,0,True,True,True,False,ARATOCA,SANTANDER,municipio_valido
+20032,1,0,True,True,True,False,ASTREA,CESAR,municipio_valido

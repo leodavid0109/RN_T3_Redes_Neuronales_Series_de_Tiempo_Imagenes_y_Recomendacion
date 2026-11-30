@@ -1,0 +1,14 @@
+{
+  "eda": {
+    "salida_dir": "resultados/eda",
+    "rutas": "data/processed/rutas_seleccionadas_propuesta.csv",
+    "media_movil_dias": 28,
+    "lags_acf": [1, 2, 7, 14, 21, 28, 91, 182, 364],
+    "lags_acf_figura": 60,
+    "anomalia_bajo": 0.4,
+    "anomalia_alto": 2.0,
+    "revision_villavicencio": {"origen": "50001", "destino": "11001", "desde": "2023-06-01", "hasta": "2023-10-31", "mes": "2023-08"},
+    "revision_bucaramanga": {"origen": "68001", "destino": "11001"},
+    "revision_duitama": {"origen": "15238", "destino": "15759"}
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "config": {
+    "datos": {
+      "csv_operacion": "data/raw/Operación_de_pasajeros_y_despacho_de_vehículos_en_la_modalidad_de_transporte_de_pasajeros_por_carretera_20261126.csv",
+      "csv_divipola": "data/raw/DIVIPOLA-_Códigos_municipios_20261126.csv",
+      "interim_dir": "data/interim",
+      "chunksize": 2000000
+    },
+    "auditoria": {
+      "salida_dir": "resultados/auditoria",
+      "fecha_descarga": "2026-11-26",
+      "fecha_min_plausible": "2019-01-01",
+      "ventana_principal": [
+        "2021-01-01",
+        "2023-12-31"
+      ],
+      "ventana_secundaria": [
+        "2025-01-01",
+        "2026-04-07"
+      ],
+      "mediana_movil_dias": 29,
+      "umbral_dia_incompleto": 0.5,
+      "umbral_terminales_activas": 0.8,
+      "hueco_tramo_dias": 7,
+      "distancia_larga_km": 300,
+      "top_n": 20
+    },
+    "series": {
+      "salida_dir": "resultados/series",
+      "processed_dir": "data/processed",
+      "ventana": [
+        "2021-01-01",
+        "2023-12-31"
+      ],
+      "prueba_temporada_alta": [
+        "2023-12-02",
+        "2023-12-31"
+      ],
+      "criterios_cobertura": {
+        "pct_dias_observados_min": 95,
+        "hueco_faltante_max_dias": 7,
+        "dias_prueba_observados_min": 30,
+        "pct_dias_cero_max": 5,
+        "racha_ceros_max_dias": 7
+      },
+      "horas_nocturnas": [
+        20,
+        21,
+        22,
+        23,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "km_homonimo_cercano": 100,
+      "rutas_excluidas_por_decision": [
+        {
+          "origen": "76001",
+          "destino": "47570",
+          "motivo": "Decisión aprobada (Etapa 0, punto 4): anomalía geográfica Cali -> 47570 pendiente de investigación"
+        }
+      ],
+      "rutas_en_investigacion": [
+        {
+          "origen": "11001",
+          "destino": "25740",
+          "motivo": "D6: ceros observados prolongados (Bogotá -> Sibaté)"
+        }
+      ]
+    }
+  },
+  "overrides": [],
+  "pasos": [
+    "auditoria"
+  ],
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0"
+  },
+  "segundos": 93.1
+}

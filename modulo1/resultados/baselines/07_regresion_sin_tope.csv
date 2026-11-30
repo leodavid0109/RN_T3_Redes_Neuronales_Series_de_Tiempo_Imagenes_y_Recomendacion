@@ -1,0 +1,5 @@
+variante,modelo,n,MAE,RMSE,MASE,sesgo_medio,predicciones_con_tope_activo
+principal,C_regresion_desde_2021-01,5256.0,283.5895,492.6471,0.9641,-94.1099,9
+principal,C_regresion_desde_2021-07,5256.0,279.8134,617.5248,0.9238,-47.1083,12
+sin_dup,C_regresion_desde_2021-01,5256.0,224.1002,379.9693,0.9557,-57.1725,12
+sin_dup,C_regresion_desde_2021-07,5256.0,218.7627,400.2632,0.9181,-27.7286,14

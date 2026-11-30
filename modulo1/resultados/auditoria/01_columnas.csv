@@ -1,0 +1,11 @@
+columna,tipo_inferido_por_pandas,tipo_recomendado,faltantes,espacios_extremos,valores_unicos,ejemplo
+TERMINAL,str,category (52 valores de texto),0,0,52,T.T. DE CALI
+CLASE_VEHICULO,str,category,0,0,6,BUSETA
+NIVEL_SERVICIO,str,category,0,0,3,BASICO
+MUNICIPIO_ORIGEN_RUTA,int64,str de 5 caracteres o category (conserva ceros iniciales),0,0,369,76001
+MUNICIPIO_DESTINO_RUTA,int64,str de 5 caracteres o category (conserva ceros iniciales),0,0,839,76306
+FECHA_DESPACHO,str,datetime64 (fecha) tras validar el formato,0,0,2074,2022 Jun 14 12:00:00 AM
+HORA_DESPACHO,int64,int8 (0–23) tras validar,0,0,24,13
+TIPO_DESPACHO,str,category,0,0,2,ORIGEN
+DESPACHOS,int64,int16,0,0,20,1
+PASAJEROS,int64,int16,0,0,264,4

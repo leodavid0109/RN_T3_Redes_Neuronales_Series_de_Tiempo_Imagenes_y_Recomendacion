@@ -1,0 +1,9 @@
+variante,modelo,n,MAE,RMSE,MASE,sesgo_medio
+principal,A_naive_estacional,5256.0,378.71,642.4619,1.3452,-50.535
+principal,B_promedio_4_semanas,5256.0,351.7215,565.0026,1.2056,17.2813
+principal,C_regresion_desde_2021-01,5256.0,281.4999,482.9252,0.957,-96.1996
+principal,C_regresion_desde_2021-07,5256.0,271.2355,484.8014,0.9073,-55.6861
+sin_dup,A_naive_estacional,5256.0,308.4524,523.5085,1.3452,-23.2458
+sin_dup,B_promedio_4_semanas,5256.0,287.0664,452.395,1.2043,22.1972
+sin_dup,C_regresion_desde_2021-01,5256.0,222.7446,375.3718,0.9492,-58.5282
+sin_dup,C_regresion_desde_2021-07,5256.0,214.9258,369.5989,0.9068,-31.5655

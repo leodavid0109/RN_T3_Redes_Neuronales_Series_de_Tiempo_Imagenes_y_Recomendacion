@@ -1,0 +1,24 @@
+{
+  "seleccion": {
+    "salida_dir": "resultados/seleccion",
+    "_nota": "Lista provisional N5. Los nombres esperados se verifican contra DIVIPOLA; si no coinciden, el script se detiene.",
+    "pares": [
+      {"id": 1, "a": "11001", "b": "50001", "nombre_a": "BOGOTÁ, D.C.", "nombre_b": "VILLAVICENCIO"},
+      {"id": 2, "a": "11001", "b": "73001", "nombre_a": "BOGOTÁ, D.C.", "nombre_b": "IBAGUÉ"},
+      {"id": 3, "a": "11001", "b": "25307", "nombre_a": "BOGOTÁ, D.C.", "nombre_b": "GIRARDOT"},
+      {"id": 4, "a": "11001", "b": "41001", "nombre_a": "BOGOTÁ, D.C.", "nombre_b": "NEIVA"},
+      {"id": 5, "a": "11001", "b": "68001", "nombre_a": "BOGOTÁ, D.C.", "nombre_b": "BUCARAMANGA"},
+      {"id": 6, "a": "66001", "b": "63001", "nombre_a": "PEREIRA", "nombre_b": "ARMENIA"},
+      {"id": 7, "a": "15238", "b": "15759", "nombre_a": "DUITAMA", "nombre_b": "SOGAMOSO"},
+      {"id": 8, "a": "13001", "b": "08001", "nombre_a": "CARTAGENA DE INDIAS", "nombre_b": "BARRANQUILLA"}
+    ],
+    "revision_registro": {
+      "_nota": "Indicadores de revisión (no criterios): meses con filas/día observado fuera de [min, max] × la mediana mensual previa al test",
+      "factor_min": 0.5,
+      "factor_max": 1.5,
+      "dias_min_mes": 20,
+      "terminal_dias_ventana_min": 1050
+    },
+    "reemplazos_por_par": 3
+  }
+}

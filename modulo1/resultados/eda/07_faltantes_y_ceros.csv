@@ -1,0 +1,17 @@
+ruta,cero_observado,sin_cobertura_terminal,sin_registro_terminal_activa
+Bogotá → Villavicencio,0,0,0
+Villavicencio → Bogotá,4,3,1
+Bogotá → Ibagué,0,0,0
+Ibagué → Bogotá,3,0,0
+Bogotá → Girardot,0,0,0
+Girardot → Bogotá,2,0,0
+Bogotá → Neiva,0,0,0
+Neiva → Bogotá,1,0,6
+Bogotá → Bucaramanga,0,0,1
+Bucaramanga → Bogotá,3,0,40
+Pereira → Armenia,0,0,0
+Armenia → Pereira,0,0,0
+Duitama → Sogamoso,7,0,1
+Sogamoso → Duitama,2,1,1
+Cartagena → Barranquilla,2,0,0
+Barranquilla → Cartagena,0,0,0

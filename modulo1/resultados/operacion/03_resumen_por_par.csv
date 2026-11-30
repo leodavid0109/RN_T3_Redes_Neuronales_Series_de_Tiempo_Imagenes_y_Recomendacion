@@ -1,0 +1,9 @@
+par,par_nombre,despachos_dia_medio,vehiculos_pico,vehiculos_medio,conductores_turno_pico,tramos_por_vehiculo,conductores_por_tramo,plantilla_conductores
+1,Bogotá – Villavicencio,10.37,13.0,6.57,29.0,5,1,31.0
+2,Bogotá – Ibagué,7.67,10.0,6.47,23.0,4,1,25.0
+3,Bogotá – Girardot,15.73,16.0,9.3,35.0,5,1,37.0
+4,Bogotá – Neiva,6.3,19.0,8.93,32.0,2,1,34.0
+5,Bogotá – Bucaramanga,6.97,15.0,7.37,69.0,2,2,73.0
+6,Pereira – Armenia,40.17,9.0,6.93,21.0,12,1,23.0
+7,Duitama – Sogamoso,27.13,4.0,3.5,10.0,18,1,11.0
+8,Cartagena – Barranquilla,14.73,7.0,4.7,15.0,7,1,16.0

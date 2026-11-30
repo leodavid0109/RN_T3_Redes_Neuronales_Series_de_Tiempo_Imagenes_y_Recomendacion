@@ -1,0 +1,81 @@
+{
+  "entorno": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "tensorflow": "2.21.0"
+  },
+  "origen": "2023-12-01",
+  "n_evaluables": 480,
+  "mlp_config": {
+    "capas": [
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "perdida": "poisson"
+  },
+  "gru_config": {
+    "unidades": 64,
+    "dropout": 0.1
+  },
+  "p90_total": {
+    "grupo": "total",
+    "n": 480,
+    "cobertura": 0.9645833333333333,
+    "perdida_cuantilica": 140.29357344709246,
+    "p90_sobre_puntual": 1.4646895129679602
+  },
+  "p90_validacion": {
+    "n": 5256.0,
+    "cobertura": 0.8912,
+    "perdida_cuantilica": 77.3738,
+    "p90_sobre_puntual": 1.2986
+  },
+  "metricas_globales": {
+    "A_naive_estacional": {
+      "MAE": 454.4562,
+      "RMSE": 763.7845,
+      "MASE": 1.6323,
+      "sesgo_pct": -13.5796
+    },
+    "B_promedio_4_semanas": {
+      "MAE": 467.3698,
+      "RMSE": 739.2401,
+      "MASE": 1.6918,
+      "sesgo_pct": -17.2901
+    },
+    "C_ridge_2021-07_con_tope": {
+      "MAE": 376.3185,
+      "RMSE": 546.254,
+      "MASE": 1.3213,
+      "sesgo_pct": -4.4522
+    },
+    "C_ridge_2021-07_sin_tope": {
+      "MAE": 378.0723,
+      "RMSE": 549.0459,
+      "MASE": 1.3305,
+      "sesgo_pct": -4.3451
+    },
+    "GRU_ensamble_5": {
+      "MAE": 430.5285,
+      "RMSE": 701.7978,
+      "MASE": 1.3865,
+      "sesgo_pct": 11.9404
+    },
+    "MLP_ensamble_5": {
+      "MAE": 565.4898,
+      "RMSE": 876.7076,
+      "MASE": 1.9748,
+      "sesgo_pct": 23.9608
+    }
+  },
+  "validaciones": {
+    "modelos sin datos posteriores al origen": "OK",
+    "horizonte 2023-12-02..2023-12-31": "OK",
+    "misma muestra para todos los modelos": "OK",
+    "faltantes reales no evaluados": "OK"
+  },
+  "segundos_principal": 1100.8
+}

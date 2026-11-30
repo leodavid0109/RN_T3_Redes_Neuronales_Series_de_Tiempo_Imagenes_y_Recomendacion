@@ -1,0 +1,5 @@
+grupo,n,cobertura,perdida_cuantilica,p90_sobre_puntual
+diciembre_normal,160,0.9438,77.3552,1.4145
+festivo_o_puente,80,0.9875,149.8236,1.5197
+navidad_y_31dic,48,1.0,301.1935,1.7861
+temporada_fin_anio_otros,192,0.9635,148.5464,1.3889

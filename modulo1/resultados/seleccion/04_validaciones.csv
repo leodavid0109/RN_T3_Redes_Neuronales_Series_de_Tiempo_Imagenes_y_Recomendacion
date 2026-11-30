@@ -1,0 +1,11 @@
+validacion,resultado,detalle
+códigos DIVIPOLA de 5 dígitos y nombre esperado,OK,
+cada par seleccionado tiene sus dos sentidos,OK,
+cobertura ≥ 95 %,OK,
+racha de faltantes ≤ 7,OK,
+periodo de prueba 30/30,OK,
+"ninguna ruta excluida por decisión (N1, N2, Etapa 0)",OK,
+sin marcas geográficas,OK,
+"alerta de régimen de ceros (80 %) registrada como revisión, no exclusión",OK,sentidos seleccionados con alerta: 0
+estadísticas de demanda sin días del periodo de prueba,OK,último día usado: 2023-12-01; inicio de prueba: 2023-12-02
+días de prueba sin captura incompleta (Etapa 1),OK,normal: 29; atipico_bajo: 1

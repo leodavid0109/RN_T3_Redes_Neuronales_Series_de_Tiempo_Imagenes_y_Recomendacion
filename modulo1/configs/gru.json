@@ -1,0 +1,17 @@
+{
+  "gru": {
+    "salida_dir": "resultados/gru",
+    "modelos_dir": "models/gru",
+    "modo": "completo",
+    "_nota": "Reutiliza de configs/mlp.json: ventana (56), nivel (28), filtros de ventanas, inicio_objetivos, L2, embedding, lr y orígenes de búsqueda. Pérdida Poisson heredada de la búsqueda del MLP (ganó en la misma muestra).",
+    "densa": 64,
+    "batch": 256,
+    "parada_temprana": {"paciencia": 10, "epocas_max": 100},
+    "_nota_busqueda": "Presupuesto fijo: 2 configuraciones × 6 orígenes de búsqueda × 1 semilla = 12 entrenamientos. Criterio: MASE medio en la muestra común de esos orígenes.",
+    "busqueda": [
+      {"unidades": 32, "dropout": 0.1},
+      {"unidades": 64, "dropout": 0.1}
+    ],
+    "semillas": [0, 1, 2, 3, 4]
+  }
+}
