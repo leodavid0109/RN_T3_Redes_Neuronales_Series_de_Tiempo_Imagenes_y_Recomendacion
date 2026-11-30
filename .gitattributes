@@ -1,0 +1,6 @@
+# Las huellas congeladas M3 identifican bytes exactos, incluidos saltos de línea.
+# No aplicar autocrlf ni otros cambios de texto al hacer checkout de estas rutas.
+/modulo3/configs/*.json -text
+/modulo3/src/m3/*.py -text
+/modulo3/tools/*.py -text
+/modulo3/serving/manifiesto.json -text

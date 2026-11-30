@@ -1,0 +1,15 @@
+-c constraints-app-cpu.txt
+# Las builds CPU se instalan primero desde el índice oficial, sin dependencias.
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+streamlit==1.67.0
+# Versiones declaradas por B: conservar compatibilidad de sus artefactos.
+numpy==2.5.3
+pandas==3.0.5
+pillow==12.3.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+PyYAML==6.0.3
+tqdm==4.70.1
+# Joblib no estaba fijado por B: se registrará la resolución y la limitación.
+joblib==1.6.0

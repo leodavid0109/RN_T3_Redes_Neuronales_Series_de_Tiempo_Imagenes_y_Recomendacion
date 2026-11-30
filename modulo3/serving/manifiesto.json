@@ -1,0 +1,50 @@
+{
+  "archivos_sha256": {
+    "data/processed/protocolo_v1/catalogo.csv": "c210c819f93e09e33a84f2a6749dd987b88c708b140cc25e689dbc2fff25af9d",
+    "data/processed/protocolo_v1/train.csv": "afe8bb46819b60a8e94b0d67214c8f6873f99220635c5fcfadcb449cdb15bba0",
+    "models/neuronal_v1/entradas.json": "11843544af9c04058ce10d9f029cbad06e7684aa575d6c030c6aa29ac98c64f3",
+    "models/neuronal_v1/seleccion_final.json": "36fbb7983c84724f4280920383e8843045ac99ecd88ea5022b49f9fd1577b9b6",
+    "models/neuronal_v1/semillas/s00.pt": "533ff468e2a1e4bb5226d1e361f71ea2181f38f3c61abb12ab879539154caad4",
+    "models/referencias_v1/item_knn.json": "177cb1293068a963229cd9b03790fc06a91f37563aec68d2fc69f3addae700eb",
+    "models/referencias_v1/popularidad.json": "072dfdf56a8c7357693bb28efa22e805dc62f926e55e0a70c7de6f3293ce8afb",
+    "serving/usuarios.json": "4020c70e5897d2817323646fdc69a38552b39321e969567b13cc446eb64776f0"
+  },
+  "datos": {
+    "catalogo": "data/processed/protocolo_v1/catalogo.csv",
+    "registro_ids": "serving/usuarios.json",
+    "train": "data/processed/protocolo_v1/train.csv"
+  },
+  "modelo_academico_inicial": "red",
+  "modelos": {
+    "knn": {
+      "archivo": "models/referencias_v1/item_knn.json",
+      "familia": "item_knn"
+    },
+    "popularidad": {
+      "archivo": "models/referencias_v1/popularidad.json",
+      "familia": "popularidad"
+    },
+    "red": {
+      "archivo": "models/neuronal_v1/semillas/s00.pt",
+      "entradas": "models/neuronal_v1/entradas.json",
+      "epoca": 1,
+      "identidad": "b8964de2dc074e58b513dbf058816c21a7377f48aec0ebbd9a6fa2bdb4fedcab",
+      "seleccion": "models/neuronal_v1/seleccion_final.json",
+      "semilla": 0
+    }
+  },
+  "plan_origen_sha256": "b21518a7cdd8c5d520aa5131d804ab7a8ad7751a618cafe0216e97be54eea441",
+  "preferencias": "Type_OR_popularidad_train_sin_relleno",
+  "protocolo_sha256": "02f7318fde7dbcb5231dbb665c11e48d5a084f623ad1029126b9ebc79eb61435",
+  "registro_ids_origen": {
+    "archivo": "data/processed/protocolo_v1/usuarios.csv",
+    "columnas_utilizadas": [
+      "UserID"
+    ],
+    "roles_o_tamanos_verdad_utilizados": false,
+    "sha256": "b97677f414223aa865dc34a08cc1e8b9e0f35b4ded483a6ba900470616df6e26"
+  },
+  "representante_neuronal": 0,
+  "usuarios_registrados": 999,
+  "version": "m3-servicio-v1"
+}
