@@ -54,4 +54,9 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--origen',required=True,help='Carpeta modulo3 local con recursos autorizados para uso local.')
     p.add_argument('--destino',help='Carpeta modulo3 de una instalación local; por defecto la de este checkout.')
-    print(json.dumps(recibir(**vars(p.parse_args())),ensure_ascii=False,indent=2))
+    args=p.parse_args()
+    try:
+        print(json.dumps(recibir(**vars(args)),ensure_ascii=False,indent=2))
+    except (OSError,ValueError) as exc:
+        p.exit(2,f'No se pudieron recibir los recursos M3: {exc}\n'
+                 'Conserva los archivos; solicita la copia exacta. No regeneres modelos o huellas.\n')

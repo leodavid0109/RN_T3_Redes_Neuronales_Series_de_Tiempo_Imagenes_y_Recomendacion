@@ -171,3 +171,23 @@ eso no certifica sus permisos. Continúa la consulta documentada sobre State Far
 Ver [guía y comprobaciones de la revisión](revision_envio.md). No se publicaron
 servicios, reportes o videos. Los estados de recepción funcional siguen separados
 de la mera existencia de APIs y de cualquier decisión futura de publicación.
+
+## 9. Recepción funcional local posterior, sin cambios científicos
+
+2026-11-30. Evidencia de C; no confirma aceptación/revisión de A/B ni prueba externa.
+
+| Entrega / responsable / IDs | Evidencia actual | Estado / pendiente |
+|---|---|---|
+| M1 / A / C-08, C-14 | Pronósticos7.680 filas, P90480 filas,16 rutas; configuración y funciones operativas presentes | Adaptador forecast/size_fleet, página y compatibilidad de imports/dependencias por A pendientes. No se crean por C |
+| M2 / B entrega, C integra / C-03/C-09/C-30 | API/página real conectadas, CPU, EXIF, probabilidades, alerta0,82 guardada y mapa alineado comprobados con fixture geométrico | Recepción técnica aprobada en ese alcance. Subida completa manual en navegador y validación con imágenes reales permitidas pendientes |
+| M3 / C / C-06/C-07/C-12 | Ocho recursos exactos recibidos localmente, API y ambos flujos pasan, sin ajuste o evaluación final | Revisión de A y aclaración documental de redistribución; no se presume que compañeros recibieron recursos |
+| Instalación / C y receptor / C-02/C-10/C-29 | Rueda aislada en el mismo equipo,34 tests sin omisiones, error de recurso ausente y cachés frías | No acredita otra máquina. Solicitar a compañeros evidencia de instalación, versión/commit, comandos, resultados/omisiones y revisión manual |
+
+Incidencias conservadas: construcción previa con manifiesto obsoleto rechazada por
+el receptor; corregida mediante fuente de construcción nueva, sin alterar esperados.
+El selector automatizado de archivos del navegador falló; no se declara superado
+por los tests AppTest. No se detectó en estos controles una causa científica para
+cambiar modelos/políticas. No se enviaron mensajes o archivos a integrantes.
+
+Solicitudes concretas, recursos y pregunta de derechos:
+[informe](recepcion_funcional.md), [guía](guia_companeros.md), [recursos M3](recursos_m3.md).

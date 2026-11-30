@@ -1,5 +1,11 @@
 # Entrega de revisión: código, recursos locales y límites
 
+**Actualización posterior de recepción:** consultar la [guía para compañeros](guia_companeros.md)
+y el [informe funcional](recepcion_funcional.md). M2 ya está conectado y comprobado
+técnicamente; sus estados de conexión pendiente descritos abajo conservan la
+historia del primer envío, no el estado vigente. La incertidumbre de redistribución
+M3 se detalla sin prejuzgar autorización/prohibición en [recursos_m3.md](recursos_m3.md).
+
 Fecha: 2026-11-30. Persona C. La entrega completa académica y la redistribución
 de sus artefactos **no se dan por resueltas** al compartir esta rama.
 
@@ -132,7 +138,7 @@ Ahora espera API M3 localizada, API M2 entregada y M1 pública pendiente. Distin
 el modo sin recursos del modo con recepción local; no elimina errores para pasar.
 
 Las evidencias sanitizadas de esta revisión se registran en
-revision_envio.json (local no distribuido: `../../outputs/integracion/revision_envio.json`), sin datos
+[revision_envio.json](../../outputs/integracion/revision_envio.json), sin datos
 por usuario, rutas privadas imprescindibles o resultados nuevos de prueba.
 
 ## Pendientes separados por dueño

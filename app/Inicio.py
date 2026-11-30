@@ -6,8 +6,8 @@ preparar_pagina('Redes neuronales para decisiones', '🏠')
 st.write('Proyecto académico de pronóstico de demanda, clasificación de conducción y recomendación de destinos.')
 st.info('M3 dispone de API y página para artefactos guardados y preferencias declaradas. '
         'Las consultas requieren recibir los recursos locales verificados: esta rama no distribuye datos ni pesos de M3. '
-        'M1 entregó su módulo, sin API pública forecast/size_fleet; M2 entregó API y página, '
-        'cuya conexión al cascarón sigue pendiente de recepción funcional.')
+        'M1 entregó su módulo, sin API pública forecast/size_fleet. M2 tiene API y página conectadas; '
+        'las comprobaciones con imágenes técnicas no certifican desempeño con conductores reales.')
 columnas = st.columns(3)
 for columna, titulo, texto, ruta in [
     (columnas[0], 'Demanda y operación', 'Pronóstico y dimensionamiento de flota y conductores.', 'pages/1_demanda.py'),

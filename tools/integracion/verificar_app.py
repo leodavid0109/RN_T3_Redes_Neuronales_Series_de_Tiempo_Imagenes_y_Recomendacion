@@ -41,13 +41,18 @@ class CascaronTest(unittest.TestCase):
             if numero == 1:
                 self.assertTrue(any('Pendiente de entrega de API' in m.value for m in app.info))
             elif numero == 2:
-                self.assertTrue(any('API localizada' in m.value for m in app.warning))
+                self.assertFalse(app.error)
+                self.assertTrue(any('Esperando una imagen' in m.value for m in app.info))
             elif CON_RECURSOS:
                 self.assertFalse(app.error)
                 self.assertEqual(app.selectbox(key='m3_modelo').value,'red')
             else:
                 self.assertTrue(any('ARTEFACTO_AUSENTE' in m.value for m in app.error))
-        self.assertNotIn('torch', sys.modules, 'La navegación no debe cargar todos los modelos.')
+        # La API de B importa torch; importar la biblioteca no equivale a cargar pesos.
+        # La ausencia de carga al navegar se comprueba con torch.load en el test
+        # de recepción; no exigir artificialmente que desaparezca la importación.
+        from modulo2 import api as api_m2
+        self.assertEqual(api_m2._modelo.cache_info().currsize,0,'Navegar no debe cargar pesos M2.')
 
     def test_api_ausente_o_dependencia_rota_no_rompe_la_pagina(self):
         self.assertEqual([estado_api(n) for n in (1, 2, 3)], ['pendiente', 'localizada', 'localizada'])
@@ -78,7 +83,7 @@ if __name__ == '__main__':
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     out = {'metodo': 'Streamlit AppTest; ejecución del motor, sin navegador manual',
            'con_recursos_locales': CON_RECURSOS, 'pruebas': result.testsRun, 'errores': len(result.errors), 'fallos': len(result.failures),
-           'paginas': {'Inicio': 'cascarón', 'M1': 'Módulo recibido; API pública pendiente', 'M2': 'API localizada; página sin conectar', 'M3': 'API y página; recursos locales separados'},
+           'paginas': {'Inicio': 'cascarón', 'M1': 'Módulo recibido; API pública pendiente', 'M2': 'API y página conectadas; imagen de entrada requerida', 'M3': 'API y página; recursos locales separados'},
            'carga_modelos_durante_navegacion': False, 'exito': result.wasSuccessful()}
     (ROOT / '.runtime-integracion' / ('app_revision_con_recursos.json' if CON_RECURSOS else 'app_revision_sin_recursos.json')).write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     sys.exit(not result.wasSuccessful())

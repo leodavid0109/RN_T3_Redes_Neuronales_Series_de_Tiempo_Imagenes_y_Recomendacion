@@ -57,7 +57,7 @@ class PaginaM3Test(unittest.TestCase):
             at=AppTest.from_file(ROOT/'app/Inicio.py',default_timeout=40).run()
             self.assertTrue(any('M3 dispone de API' in m.value for m in at.info))
             for ruta,estado in [('pages/1_demanda.py','Pendiente de entrega de API'),
-                                ('pages/2_conduccion.py','API localizada')]:
+                                ('pages/2_conduccion.py','Esperando una imagen')]:
                 at.switch_page(ruta).run();self.assertFalse(at.exception)
                 self.assertTrue(any(estado in m.value for m in [*at.info,*at.warning]))
 

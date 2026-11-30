@@ -342,3 +342,22 @@ eso no certifica sus permisos. Continúa la consulta documentada sobre State Far
 Ver [guía y comprobaciones de la revisión](revision_envio.md). No se publicaron
 servicios, reportes o videos. Los estados de recepción funcional siguen separados
 de la mera existencia de APIs y de cualquier decisión futura de publicación.
+
+## 9. Recepción técnica posterior de la rama compartida
+
+2026-11-30, C. M2 se conecta reutilizando la página de B, con ajuste mínimo de
+preparar_pagina(titulo, icono); no cambian modelos, etiquetas, umbral o política.
+La API real y página pasan controles técnicos con una imagen geométrica propia.
+La subida manual completa en navegador sigue pendiente; no se acredita desempeño
+con conductores por esa imagen. M1 conserva API/página pendientes, con pronósticos,
+P90, catálogo y configuración ya recibidos. C no implementó el adaptador de A.
+
+M3 se verifica con ocho recursos locales exactos, en instalación aislada del mismo
+equipo, sin entrenar o repetir evaluación final. La aclaración de redistribución
+es una pregunta documental pendiente, no una prohibición/autorización deducida ni
+un permiso que conceda la orientación del profesor sobre derechos de terceros.
+
+Alcances C-03/C-06/C-07/C-08/C-09/C-10/C-12/C-29/C-30:
+[recepción y límites](recepcion_funcional.md), [guía](guia_companeros.md),
+[función de los ocho recursos](recursos_m3.md). La prueba en otra máquina aún no
+se recibió. Se conservan los estados históricos de las secciones anteriores.

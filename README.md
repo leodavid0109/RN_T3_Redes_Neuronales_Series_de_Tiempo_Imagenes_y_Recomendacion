@@ -14,6 +14,7 @@ La rueda también excluye datos y pesos. No basta este checkout para reproducir
 los entrenamientos o la evaluación académica completa.
 
 - [Instalación, recepción local y verificaciones](docs/integracion/revision_envio.md).
+- [Guía breve para compañeros](docs/integracion/guia_companeros.md) y [recepción funcional actual](docs/integracion/recepcion_funcional.md).
 - [Contrato](docs/integracion/contratos.md) y [recepción actualizada](docs/integracion/entregas.md).
 - [API M3](modulo3/docs/api.md), [estado y pendientes M3](modulo3/README.md).
 - [Matriz original de planificación](outputs/matrices_trabajo3/Matrices_cumplimiento_Trabajo3_PersonaC.xlsx), sin modificar ni marcar cumplimiento.
@@ -27,7 +28,7 @@ python -m streamlit run app/Inicio.py
 ```
 
 M1: módulo y handoff recibidos, API pública/página por integrar. M2: API y página
-entregadas en remoto, página todavía no conectada al cascarón. M3: API y página
+conectadas y comprobadas técnicamente con imagen geométrica; subida manual en navegador pendiente. M3: API y página
 implementadas y comprobadas con los recursos locales; sin ellos muestra un error
 explicado. No se declara completo el proyecto. No se desplegó app/blog ni se hizo merge.
 

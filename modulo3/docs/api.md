@@ -6,6 +6,11 @@ incluye datos ni pesos. Véase la [guía de recepción](../../docs/integracion/r
 Las evidencias enlazadas de fases anteriores permanecen locales, fuera de esta
 rama; los resultados allí descritos no son comprobaciones nuevas de este envío.
 
+Recepción posterior: [guía para compañeros](../../docs/integracion/guia_companeros.md)
+y [recepción funcional](../../docs/integracion/recepcion_funcional.md), con M2
+conectado técnicamente y M3 probado en una instalación aislada del mismo equipo.
+Las menciones anteriores de conexión M2 pendiente se conservan como historia.
+
 Implementación de C, 2026-11-30, usando artefactos guardados. API independiente de Streamlit: `from modulo3.api import ...`. No entrena, descarga archivos, selecciona nuevas configuraciones o escribe resultados experimentales al consultar. La red inicial sigue siendo la **representante 0**, prefijada antes de evaluar; no se cambia de modelo por los resultados de prueba.
 
 ## Contrato definitivo de esta integración
