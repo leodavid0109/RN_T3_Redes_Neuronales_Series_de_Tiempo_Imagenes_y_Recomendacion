@@ -19,7 +19,7 @@
     "--output=reporte.html"
   ],
   "salida": "reporte.html",
-  "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+  "html_sha256": "c37816a97d843dd974086df1d47effdc39fab44f71dfe400ad57efbe14e4fc77",
   "celdas_ejecutadas": false,
   "citas": "citeproc",
   "matematicas": "MathML nativo, sin CDN",

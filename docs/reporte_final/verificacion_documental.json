@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-01",
+  "estado": "controles_editoriales_aprobados",
+  "imagenes": 48,
+  "tablas": 81,
+  "MathML": 214,
+  "referencias": 38,
+  "enlaces_rotos": [],
+  "anchors_duplicados": [],
+  "cinco_fichas_locales": true,
+  "matematica_etica_comunes_una_vez": true,
+  "HTML_sha256": "e5751989399ae0d62fbcc093a709fecb902e29aff04fbc35b5fe3590400ce054",
+  "cientificamente_aprobado": false,
+  "publicado": false,
+  "entrenamiento": false,
+  "evaluacion": false
+}

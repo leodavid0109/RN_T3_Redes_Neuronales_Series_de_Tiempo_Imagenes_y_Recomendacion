@@ -8,22 +8,22 @@
   },
   "fuentes": [
     {
-      "origen": "entrega_AB_main_b421fe2",
+      "origen": "entregas_AB_main_1589543",
       "ruta": "docs/reporte/modulo_2.md",
-      "sha256": "fdeef0383c9f1794a641a2ac28ddabaef4bc446bbea2dd0f51ca0ba787da5c30"
+      "sha256": "c5b98ae7cbf753b77523e85f4658531f5442356078135db995b9f85234e4cb1c"
     },
     {
-      "origen": "entrega_AB_main_b421fe2",
+      "origen": "entregas_AB_main_1589543",
       "ruta": "modulo2/resultados/comparacion_modelos.csv",
       "sha256": "883e4c5d33b864a62530e1928422f60a6d7a6af951bd12e3b8a337322e3971bb"
     },
     {
-      "origen": "entrega_AB_main_b421fe2",
+      "origen": "entregas_AB_main_1589543",
       "ruta": "modulo1/informe_cierre_modulo1.md",
       "sha256": "f4acb52a154ad8d3f8477decb3f98ec51f0cf27d517c2f552773651cc7f5f65f"
     },
     {
-      "origen": "entrega_AB_main_b421fe2",
+      "origen": "entregas_AB_main_1589543",
       "ruta": "modulo1/resultados/prueba/14_resumen_30_semillas.csv",
       "sha256": "f6f2de371a6d31f31821cb372bcee2a0d731daea905df95b536cffe375e019e6"
     },
@@ -33,9 +33,14 @@
       "sha256": "0b9970d2990fbb89420c0e583c6d53047a94e58124827ab82bc073424d504e43"
     },
     {
-      "origen": "ensamblaje_C_6ac93f2",
-      "ruta": "secciones/01_matematica_comun.md",
-      "sha256": "4dcb4b6eb22db6284fb3b020c76e66d2283c29d6f86a64d66015f13f233c22f6"
+      "origen": "entregas_AB_main_1589543",
+      "ruta": "docs/reporte/matematica_comun.md",
+      "sha256": "87d8fc5f171ab0f7eaa484695c561cca3bd52fb7676a187b21db15556ab7c109"
+    },
+    {
+      "origen": "entregas_AB_main_1589543",
+      "ruta": "docs/reporte/etica.md",
+      "sha256": "9a029ebf4385acc050a932c34d27190460a34be19cd7e1b79bc985ba43a3697c"
     },
     {
       "origen": "ensamblaje_C_6ac93f2",

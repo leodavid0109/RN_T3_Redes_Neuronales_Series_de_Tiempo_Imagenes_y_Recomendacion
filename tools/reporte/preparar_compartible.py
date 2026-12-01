@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse, hashlib, json, os, re, shutil
 from ampliar_modulos import ampliar
+from fuentes_actuales import comun_actual, etica_actual
 
 ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'docs/reporte_compartible'
@@ -27,7 +28,7 @@ def main():
     sources=[]
     def read(rel,base=ROOT):
         p=base/rel
-        sources.append({'origen':'ensamblaje_C_6ac93f2' if base==previous else 'entrega_AB_main_b421fe2',
+        sources.append({'origen':'ensamblaje_C_6ac93f2' if base==previous else 'entregas_AB_main_1589543',
                         'ruta':rel,'sha256':sha(p)})
         return p.read_text(encoding='utf-8-sig')
     def write_stage(rel,text):
@@ -52,14 +53,24 @@ def main():
 La Tabla M3-T08 conserva el requisito M3-15 en el control de entrega. Esta copia excluye identificadores, contexto exacto, scores y objetivos por perfil: sustituir IDs por letras no demuestra anonimización. Las cinco fichas completas permanecen en el árbol de reporte y respaldo científico locales, con trazabilidad original. Antes de una publicación hay que revisar su distribución o acordar una recepción académica restringida; esta tabla agregada no sustituye las fichas exigidas.
 
 '''+m3[b:]
-    common=read('secciones/01_matematica_comun.md',previous).replace('borrador A','informe A').replace('borrador de A','informe de A')
+    read('docs/reporte/matematica_comun.md')
+    read('docs/reporte/etica.md')
+    common=comun_actual(ROOT)
     ethics=read('secciones/03_etica.md',previous)
     a=ethics.index('## Ética específica M1');b=ethics.index('## Aplicación específica a M3')
-    ethics=ethics[:a]+e1+'\n'+e2+'\n'+ethics[b:]
+    ethics=etica_actual(ROOT,e1,e2,ethics)
     ia=read('secciones/04_ia.md',previous).replace('[inventario completo](#inventario-ia)','[alcance y exclusiones de esta copia](#alcance-compartible)')
+    ia=ia.replace('modulo1/docs1/_borrador_ia.md','modulo1/informe_cierre_modulo1.md, sección 10')
+    ia=ia.replace('Documentar dos candidatos; falta prompt/respuesta literal y evidencia completa enlazada',
+                  'Tres candidatos incompletos y una verificación sin hallazgo; faltan literales/contexto y evidencia completa enlazada')
+    assert 'modulo1/docs1/_borrador_ia.md' not in ia
     caceria=read('secciones/05_caceria.md',previous)
     caceria=caceria.replace('borrador IA de A','informe de cierre A, sección10').replace('borrador IA de A','informe de cierre A, sección10')
     caceria+='\n\nAlcance compartible: los ocho estados respaldados se refieren a la auditoría local de evidencia. Los prompts literales, extractos completos y salidas individuales no se adjuntan a esta copia; no se presentan como un paquete público autónomo de acreditación. M1 conserva tres candidatos incompletos y una verificación sin hallazgo en su informe de cierre actual. Sigue faltando cobertura M1.\n'
+    caceria=caceria.replace('pese al pendiente histórico en el hallazgo','y B ya retiró el pendiente en su entrega Final (1589543)').replace('El pendiente histórico se contrasta con bitácora sección17/API actual','B actualizó la corrección en 1589543; se contrasta con bitácora sección17/API actual')
+    caceria=caceria.replace('Cita prompt/respuesta y seis campos, pero registro menciona torch2.15.0 frente a instalación2.11.0; falta salida fechada completa para resolverlo. No se certifica la versión vigente de aquella sesión',
+        'Cita prompt/respuesta y seis campos. El hallazgo describe2.15 en el entorno IA y2.11 en la GPU de B: son entornos distintos, no una contradicción demostrada. Falta salida original fechada y consulta histórica completa; no se certifica la versión vigente de aquella sesión')
+    caceria+='\nB mantiene seis campos en sus diez candidatos; su registro de prompts declara edición para claridad, por lo que no se convierte en un literal original por estar dentro de Word. Las categorías del enunciado son Matemáticas, Código, Datos del mundo real, Bibliografía y Conceptos: se exigen al menos tres. No se inventan hallazgos para cubrir M1.\n'
     trace=read('secciones/10_hallazgos_m3.md',previous)
     trace+='\n\nEsta versión de presentación omite los prompts literales, cuyos originales y huellas conserva C. Las descripciones del campo prompt son resúmenes de relación, no sustitutos literales. La acreditación completa requiere acceso permitido al anexo local; la cacería no se declara cerrada para esta copia.\n'
     # Copia de presentación: ninguna dependencia a archivos privados navegable.
@@ -112,7 +123,7 @@ No se ejecutaron entrenamientos, ajustes, inferencias de prueba o una nueva eval
 
 **A:** revisar M3 y esta copia de su informe, cifras/derivadas y bibliografía/normativa. Su informe de cierre ya resuelve GRU/presupuesto; declara cinco semillas de validación frente a treinta de prueba como desviación. Aportar prompt literal, respuesta generada y salida histórica del ensayo en seco para A-1/A-2, sin reabrir prueba. Entregar forecast/size_fleet y página o adaptador de su handoff.
 
-**B:** revisar sección M2, matemática/ética adaptadas, citas y los cinco hallazgos respaldados. Conciliar H2-5/H2-7 históricos con correcciones posteriores. Aclarar condiciones de imágenes/pesos y fuentes editoriales pendientes, sin confundir orientación docente con permiso de terceros.
+**B:** revisar sección M2, matemática/ética adaptadas, citas y los cinco hallazgos respaldados. Su entrega Final ya actualizó las correcciones de H2-5/H2-7; no se siguen solicitando como ausentes. Aclarar literales/contexto restantes, condiciones de imágenes/pesos y fuentes editoriales pendientes, sin confundir orientación docente con permiso de terceros.
 
 **C:** revisar trazabilidad de M3, inventario explícito de esta copia y condiciones de figuras/derivados. Preparar recepción restringida de fichas y literales cuando proceda, videos y evidencia de otro equipo. No anunciar cierre de cacería mientras M1 no tenga un hallazgo respaldado.
 
@@ -137,6 +148,8 @@ No se envían mensajes, recursos o solicitudes desde esta herramienta. La public
     write('README.md','''# Copia preparada para revisión del equipo
 
 Esta carpeta contiene fuentes seleccionadas; no es publicación ni aprobación de autores. El manifiesto enumera inclusiones/exclusiones y dependencias. M1 usa su informe de cierre, sin los trece marcadores antiguos.
+
+El informe académico completo local vigente está en ../reporte_final/reporte_final.html. La guía raíz GUIA_ENTREGABLES.md distingue ambas versiones. Los insumos C recibidos tienen ubicación canónica en docs/reporte_final/insumos_locales/base_c; usar esa carpeta en --ensamblaje-local para no depender del worktree anterior.
 
 Desde la raíz:
 

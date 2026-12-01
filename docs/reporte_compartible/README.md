@@ -2,6 +2,8 @@
 
 Esta carpeta contiene fuentes seleccionadas; no es publicación ni aprobación de autores. El manifiesto enumera inclusiones/exclusiones y dependencias. M1 usa su informe de cierre, sin los trece marcadores antiguos.
 
+El informe académico completo local vigente está en ../reporte_final/reporte_final.html. La guía raíz GUIA_ENTREGABLES.md distingue ambas versiones. Los insumos C recibidos tienen ubicación canónica en docs/reporte_final/insumos_locales/base_c; usar esa carpeta en --ensamblaje-local para no depender del worktree anterior.
+
 Desde la raíz:
 
     python -B tools/reporte/preparar_compartible.py --ensamblaje-local "CARPETA_LOCAL_DOCS_REPORTE_INTEGRADO"

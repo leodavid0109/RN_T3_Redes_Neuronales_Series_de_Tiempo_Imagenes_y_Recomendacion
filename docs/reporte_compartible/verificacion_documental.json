@@ -6,7 +6,7 @@
   "figuras_excluidas": 7,
   "captions_figuras": 48,
   "tablas": 41,
-  "MathML": 194,
+  "MathML": 214,
   "enlaces_rotos": [],
   "rutas_personales_o_IDs_casos_detectados": false,
   "M1_marcadores_antiguos": 0,
@@ -35,6 +35,6 @@
   },
   "revision_visual": "registro separado; no validación científica",
   "permiso_publicacion": "pendiente",
-  "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+  "html_sha256": "c37816a97d843dd974086df1d47effdc39fab44f71dfe400ad57efbe14e4fc77",
   "entrenamiento_evaluacion": false
 }

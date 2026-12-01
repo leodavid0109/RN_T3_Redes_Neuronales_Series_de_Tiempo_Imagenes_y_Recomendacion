@@ -1,12 +1,23 @@
-# Ética integrada {#etica-integrada}
+# Ética común y análisis por módulo {#etica-integrada}
 
-**Marco común: B. Aplicación M3 e integración editorial: C.** Adaptación explícita de `docs/reporte/etica.md`; no sustituye ni modifica el original. Los datos turísticos no permiten confirmar que cada fila represente a una persona física. Por ello se reemplaza aquí la afirmación general de que los tres modelos toman datos personales confirmados por una evaluación del riesgo según cada fuente.
+El sistema integra tres modelos que toman datos de personas (pasajeros, conductores y clientes) y orientan decisiones que las afectan. Esta sección fija un marco común de cuatro ejes, que cada módulo aplica en su sección, y se aplica aquí a los tres módulos.
 
-## Marco transversal
+## Marco común
 
-Se conservan los cuatro ejes propuestos por B: procedencia y condiciones de uso; privacidad y retención; sesgos y validez de la variable observada; riesgos y supervisión de decisiones. Las medidas comunes son documentar las fuentes, reportar subgrupos cuando exista soporte, distinguir hechos de simulaciones y reservar decisiones que afecten personas para revisión humana.
+1. **Manejo y procedencia de los datos.** ¿De dónde vienen los datos, con qué licencia y con qué fin se recolectaron? ¿El uso que se les da es compatible con ese fin? ¿Lo que dice la documentación coincide con lo que contienen los datos?
+2. **Privacidad.** ¿Los datos permiten identificar a personas? ¿Qué se almacena, durante cuánto tiempo y quién accede? ¿Hay consentimiento?
+3. **Sesgos.** ¿Qué poblaciones, lugares o condiciones están sub- o sobrerrepresentados? ¿Cómo cambia el desempeño entre grupos? ¿La variable observada mide lo que se cree?
+4. **Riesgos de implementación.** ¿Qué pasa cuando el modelo se equivoca, y a quién afecta? ¿Quién supervisa las decisiones? ¿El sistema puede usarse para fines distintos de los previstos?
 
-La supervisión humana no corrige por sí sola un dataset no representativo, una licencia incierta o una interpretación errónea del objetivo. La autorización académica y los permisos de terceros son cuestiones distintas.
+Principios transversales del equipo:
+
+- reportar el desempeño por subgrupos y no solo en promedio;
+- documentar la procedencia real de los datos;
+- mantener una supervisión humana en las decisiones que afectan a personas;
+- no presentar como real lo que es sintético o montado.
+
+
+Autoría del marco: B (1589543); aplicaciones atribuidas a A/B/C. La precaución académica no constituye autorización de terceros para distribuir datos o pesos.
 
 ## Ética específica M1 — autoría A
 
@@ -28,7 +39,7 @@ Nota de C: son supuestos y riesgos documentados por A; no se certifica cumplimie
 
 ## Ética específica M2 — autoría B
 
-- **Procedencia y licencia de los datos:** el conjunto se publica con licencia CC BY 4.0 [@afridi2024dataset], pero el 91 % de sus imágenes proviene de una competencia cuyas reglas limitan el uso de los datos a la competencia [@statefarm2016]. Afridi et al. no lo declaran. Se informó al equipo y se consultó al profesor el alcance permitido para los datos y los pesos [pendiente: respuesta]. La aplicación local no muestra imágenes de ejemplo del conjunto, y el uso del modelo se limita a fines académicos.
+- **Procedencia y licencia de los datos:** el conjunto se publica con licencia CC BY 4.0 [@afridi2024dataset], pero el 91 % de sus imágenes proviene de una competencia cuyas reglas limitan el uso de los datos a la competencia [@statefarm2016]. Afridi et al. no lo declaran. Como medida de precaución: el modelo y los resultados se usan solo con fines académicos; la aplicación publicada no muestra imágenes del conjunto; y la procedencia real se declara en este informe.
 - **Privacidad de los conductores:**
   - las imágenes son rostros identificables tomadas en el lugar de trabajo;
   - en una implementación real se requiere consentimiento informado, procesamiento a bordo sin almacenar imágenes por defecto y retención mínima solo de los eventos de alerta, con acceso restringido;

@@ -134,3 +134,13 @@ main local parte de b421fe2; recursos completos de C e historiales divergentes r
 M1 sigue requiriendo forecast/size_fleet y página o adaptador entregado por A; el handoff de CSV es utilizable como diseño sin TensorFlow, pero C no implementó su lógica pendiente. Hay diferencia de versiones numpy/pandas entre handoff A y entorno común B; no se cambiaron silenciosamente. M2 conserva su umbral y política; no se incorporaron nuevas imágenes. Revisión de derechos/procedencia y prueba externa permanecen separadas de recepción técnica.
 
 La analítica secundaria M3 ya existe localmente; quedan revisión, ensamblaje compartible y evidencias de entrega. [Consolidación y respaldos](consolidacion_main.md), [reporte para revisión](../reporte_compartible/README.md) y [preparación de alojamiento](../../deploy/streamlit/README.md) detallan alcances. No se publicó ni envió esta continuación; no se declaran satisfechos despliegue o cierre académico.
+
+## Recepción documental Final de B y guía vigente — 1 de diciembre de 2026
+
+Se incorporó 1589543 mediante merge normal d68c8b2, conservando f7ff4e9/f3b7bea. Los dos Word recibidos son M2; el de Sebastián coincide byte a byte con el incorporado por B. La entrega actualiza comunes, ética, registros y correcciones H2-5/H2-7; estas correcciones no se siguen describiendo como pendientes. No cambió el servicio científico.
+
+La [guía raíz](../../GUIA_ENTREGABLES.md) enlaza el [informe académico local canónico](../reporte_final/README.md), su [comparación de fuentes](../reporte_final/comparacion_fuentes.md), la versión compartible y comprobaciones manuales pendientes del usuario. Se conservan ocho recursos M3 adicionales, sin publicar. El reporte completo reúne doce partes y anexos locales; Git solo no incluye esos insumos.
+
+M1 sigue pendiente de forecast/size_fleet y página/adaptador de A; no se transfirió esa implementación a C. La evidencia IA M1 no se da por recibida por existir el informe; se conserva la brecha concreta. B revisará adaptaciones y literales/contexto pendientes; C debe completar revisión y evidencias sin inventar hallazgos. C-08, C-27/C-28/C-29 y publicación siguen sin acreditarse. Avance documental parcial en C-16 a C-26 y C-30; no se modifica matriz.
+
+Windows CPU y los 34 controles funcionales previos siguen siendo evidencia válida del mismo equipo. Se comprobó el arranque HTTP loopback en 127.0.0.1:8501; no es prueba en Linux, otra máquina, desempeño ni publicación. Los nuevos materiales se conservan en commits locales; no se hizo push ni despliegue.

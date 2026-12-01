@@ -7,7 +7,7 @@ No es una entrega académica completa ni una aplicación desplegada.
 
 ## 1. Obtener la rama en una carpeta nueva
 
-No ejecutar estos pasos encima de la main local divergente del autor.
+Clonar en una carpeta nueva; no sobrescribir árboles existentes. La antigua main divergente del autor ya está preservada bajo una referencia de respaldo, no es la main vigente.
 
 ```powershell
 git clone --single-branch --branch main https://github.com/leodavid0109/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion.git

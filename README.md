@@ -1,6 +1,8 @@
 # RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion
 
-## Integración vigente en main local — 1 de diciembre de 2026
+**Para consultar y revisar ahora:** [Guía de entregables](GUIA_ENTREGABLES.md), [informe académico local](docs/reporte_final/README.md) y [comparación de los Word de M2](docs/reporte_final/comparacion_fuentes.md). La entrega Final de B (`1589543`) se incorporó mediante merge normal, conservando los commits de C. Los HTML se generan localmente; los nuevos commits aún no se enviaron ni publicaron.
+
+## Integración de la fase anterior — registro conservado
 
 Carpeta principal en **main**, basada en el main remoto b421fe2 (PR1 ya integrado). Se conservan los aportes de A/B. Los nueve commits locales divergentes y el análisis secundario no se fusionaron: sus referencias y recursos se preservan por separado. Los nuevos commits de esta fase son locales, **sin push ni despliegue**; el remoto todavía no contiene este cierre documental.
 
