@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==81.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rn-t3-integracion"
+version = "0.0.0"
+description = "Paquete local de integración académica; sin publicación"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.setuptools]
+packages = ["app", "app.pages", "modulo2", "modulo2.src", "modulo2.src.m2", "modulo3", "modulo3.src", "modulo3.src.m3", "modulo3.tools"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+app = ["enlaces.toml"]
+# Metadatos de integridad propios; datos y pesos requieren recepción local separada.
+modulo3 = ["serving/manifiesto.json"]

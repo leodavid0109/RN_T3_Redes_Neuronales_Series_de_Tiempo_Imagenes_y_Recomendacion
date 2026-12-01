@@ -1,0 +1,18 @@
+{
+  "estado": "escenarios_exploratorios_sin_particiones",
+  "config_inventario": "configs/inventario.json",
+  "umbrales_exploratorios": [3, 4, 5],
+  "K_por_unidad": {
+    "id_original": [1, 3, 5, 10],
+    "grupo_descriptivo": [1, 2, 3, 5]
+  },
+  "clave_grupo": "gd_ + SHA256(JSON UTF-8 de [Name,State,Type,BestTimeToVisit], ensure_ascii=False, separators=(',',':')); sin normalizar cadenas",
+  "propuesta_principal_no_aprobada": {
+    "unidad": "grupo_descriptivo",
+    "fuente": "historial",
+    "relevancia": "presencia",
+    "K": [1, 2],
+    "minimo_candidatos_para_comparacion_comun": 3,
+    "reserva_estructural": "Un grupo relevante completo por usuario potencialmente evaluable; ningún split se genera aquí."
+  }
+}

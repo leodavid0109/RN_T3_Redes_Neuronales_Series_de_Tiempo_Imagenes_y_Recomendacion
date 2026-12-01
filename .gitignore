@@ -1,0 +1,26 @@
+# Temporales de herramientas: renderizados, vistas previas y auxiliares.
+# No almacenar entregables finales dentro de esta carpeta.
+/tmp/
+
+# Inspección auxiliar de la matriz; el archivo .xlsx permanece visible.
+/outputs/matrices_trabajo3/Matrices_cumplimiento_Trabajo3_PersonaC.xlsx.inspect.ndjson
+
+# Cachés y bytecode de Python; no excluyen código fuente ni modelos.
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Entornos locales y dependencias instaladas; conservar sus manifiestos.
+/.venv/
+/venv/
+node_modules/
+
+# Integración CPU: entorno y temporales locales; conservar evidencias.
+/.venv-app-cpu/
+/.runtime-integracion/
+/rn_t3_integracion.egg-info/
+/build/

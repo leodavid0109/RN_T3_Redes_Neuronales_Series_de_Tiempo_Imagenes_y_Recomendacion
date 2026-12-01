@@ -9,10 +9,10 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from app.comun import preparar_pagina  # PENDIENTE (C): confirmar la firma de preparar_pagina
+from app.comun import preparar_pagina
 from modulo2.api import CLASES, NOMBRES, predict, umbral_por_defecto
 
-preparar_pagina("Conducción distractiva")
+preparar_pagina("Conducción", "🚦")
 
 
 def mapa_calor(cam: np.ndarray) -> np.ndarray:

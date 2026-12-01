@@ -1,0 +1,337 @@
+{
+  "fecha_America_Bogota": "2026-11-30",
+  "rama": "codex/integracion-m3-revision",
+  "base_compartida": "93ea248a44faf866f3b6e7fc0ac990dca45319c9",
+  "estado": "completo_en_alcance_tecnico_local",
+  "metodo": "Mismo equipo, rueda instalada fuera de raíz y dependencias CPU existentes",
+  "versiones": {
+    "Python": "3.14.7",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "streamlit": "1.67.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  },
+  "pruebas": [
+    {
+      "nombre": "pip_check",
+      "codigo_salida": 0,
+      "duracion_s": 0.762062199995853,
+      "omitidas": 0
+    },
+    {
+      "nombre": "rueda",
+      "codigo_salida": 0,
+      "duracion_s": 2.7940982000145596,
+      "omitidas": 0
+    },
+    {
+      "nombre": "instalacion",
+      "codigo_salida": 0,
+      "duracion_s": 1.3608982999867294,
+      "omitidas": 0
+    },
+    {
+      "nombre": "importacion_y_ausencia_real_M3",
+      "codigo_salida": 0,
+      "duracion_s": 0.9771313999954145,
+      "omitidas": 0
+    },
+    {
+      "nombre": "cascaron_sin_M3",
+      "codigo_salida": 0,
+      "duracion_s": 8.328383000014583,
+      "pruebas": 4,
+      "omitidas": 0
+    },
+    {
+      "nombre": "recepcion_M3",
+      "codigo_salida": 0,
+      "duracion_s": 0.18840409998665564,
+      "omitidas": 0
+    },
+    {
+      "nombre": "recepcion_integridad",
+      "codigo_salida": 0,
+      "duracion_s": 0.2976580000249669,
+      "pruebas": 3,
+      "omitidas": 0
+    },
+    {
+      "nombre": "API_M3",
+      "codigo_salida": 0,
+      "duracion_s": 4.790038599981926,
+      "pruebas": 11,
+      "omitidas": 0
+    },
+    {
+      "nombre": "pagina_M3",
+      "codigo_salida": 0,
+      "duracion_s": 8.570203600014793,
+      "pruebas": 6,
+      "omitidas": 0
+    },
+    {
+      "nombre": "M2_y_navegacion",
+      "codigo_salida": 0,
+      "duracion_s": 9.935004600003595,
+      "pruebas": 6,
+      "omitidas": 0
+    },
+    {
+      "nombre": "cascaron_con_M3",
+      "codigo_salida": 0,
+      "duracion_s": 8.650095299992245,
+      "pruebas": 4,
+      "omitidas": 0
+    }
+  ],
+  "tests_aprobados": 34,
+  "tests_omitidos": 0,
+  "rueda": {
+    "bytes": 146991,
+    "sha256": "3f445d2a114d5924d21d8ed14719338bec985ac8b9ee86c23b79df7079dbd341",
+    "miembros": 70,
+    "recursos_M3_incluidos": false
+  },
+  "M1": {
+    "api_publica_presente": false,
+    "pagina_propia_localizada": false,
+    "logica_operativa": "src/m1/operacion.py: parametros, dimensionar, resumen, plantilla",
+    "flujo_completo_en_app": false,
+    "archivos": {
+      "pronosticos": {
+        "archivo": "resultados/prueba/predicciones_prueba.csv.gz",
+        "presente": true,
+        "bytes": 94155,
+        "sha256": "72ad58a078c0e82113dd1cf87e82fcba9605b95975617f32459b68079cf333f3",
+        "columnas": [
+          "modelo",
+          "semilla",
+          "fecha",
+          "h",
+          "ruta",
+          "pred",
+          "real",
+          "escala",
+          "evaluable"
+        ],
+        "filas": 7680,
+        "rutas_distintas": 16,
+        "fechas": [
+          "2023-12-02",
+          "2023-12-31"
+        ],
+        "filas_por_modelo": {
+          "A_naive_estacional": 480,
+          "B_promedio_4_semanas": 480,
+          "C_ridge_2021-07_con_tope": 480,
+          "C_ridge_2021-07_sin_tope": 480,
+          "MLP_semilla": 2400,
+          "MLP_ensamble_5": 480,
+          "GRU_semilla": 2400,
+          "GRU_ensamble_5": 480
+        }
+      },
+      "banda": {
+        "archivo": "resultados/prueba/predicciones_p90_prueba.csv.gz",
+        "presente": true,
+        "bytes": 11296,
+        "sha256": "493d1f11f6fbdedf933746d9cdbfa9b28bf1c8600334a6ecb33f688988d95ec6",
+        "columnas": [
+          "modelo",
+          "semilla",
+          "fecha",
+          "h",
+          "ruta",
+          "pred",
+          "real",
+          "escala",
+          "pred_puntual",
+          "grupo_h",
+          "tipo_dia",
+          "pinball",
+          "cubre"
+        ],
+        "filas": 480,
+        "rutas_distintas": 16,
+        "fechas": [
+          "2023-12-02",
+          "2023-12-31"
+        ],
+        "filas_por_modelo": {
+          "MLP_P90": 480
+        }
+      },
+      "catalogo": {
+        "archivo": "data/processed/rutas_seleccionadas_propuesta.csv",
+        "presente": true,
+        "bytes": 981,
+        "sha256": "b8e507447aab6c7a9db21cc8c48b3c89c315c64d4a0a01639ac6680503848992",
+        "columnas": [
+          "par",
+          "origen",
+          "destino",
+          "ruta",
+          "municipio_origen",
+          "municipio_destino",
+          "distancia_km"
+        ],
+        "filas": 16,
+        "rutas_distintas": 16
+      },
+      "operacion": {
+        "archivo": "configs/operacion.json",
+        "presente": true,
+        "bytes": 4584,
+        "sha256": "935da08d8fba220faf04f52134dd6b3895d2c9ecc16cd11935b93794c04459bc",
+        "claves_operacion": [
+          "salida_dir",
+          "_tipos_de_valor",
+          "pronostico_principal",
+          "_nota_pronostico_principal",
+          "pronostico_red",
+          "_nota_pronostico_red",
+          "cuantil_alto",
+          "cuota_mercado",
+          "clases_vehiculo",
+          "ocupacion_objetivo",
+          "pares",
+          "horas_alistamiento_por_tramo",
+          "horas_operacion_dia",
+          "balance_flota",
+          "conductores",
+          "costos",
+          "sensibilidad",
+          "semana_normal"
+        ]
+      },
+      "handoff": {
+        "archivo": "HANDOFF_APP_M1.md",
+        "presente": true,
+        "bytes": 7119,
+        "sha256": "4f525f5f74a2671c1cd9325480fb4edaf76530e42ad6cb25a7597b15ee0b0280"
+      }
+    }
+  },
+  "M2": {
+    "recursos_del_checkout": {
+      "models/transfer_final.pt": {
+        "bytes": 16357553,
+        "sha256": "dcd471875f89fe643be811eb59a4f677c6a67947f67ca320db114791673a9357"
+      },
+      "resultados/evaluacion.json": {
+        "bytes": 8452,
+        "sha256": "3b57930a035fb2748acb9f37197529e81d41b740e6eb7776445d25af68e1933e"
+      }
+    },
+    "entrada": "JPEG geométrico propio con EXIF6; no foto de conductor",
+    "prueba": "Contrato/preprocesamiento/alerta/Grad-CAM/API real y página con bytes en memoria",
+    "desempeno_predictivo_comprobado": false,
+    "alineacion": "Dimensiones y equivalencia con imagen orientada; no validación semántica de atención"
+  },
+  "M3": {
+    "recursos_verificados": 8,
+    "manifiesto_sha256": "89c01e456aa826814c36985182e7224f480ca14f446032cebba4f9513f8994d4",
+    "plan_sha256": "b21518a7cdd8c5d520aa5131d804ab7a8ad7751a618cafe0216e97be54eea441",
+    "protocolo_sha256": "02f7318fde7dbcb5231dbb665c11e48d5a084f623ad1029126b9ebc79eb61435",
+    "representante": 0,
+    "recursos_publicados": false
+  },
+  "visual": {
+    "metodo": "Navegador in-app sobre servidor 127.0.0.1 con instalación aislada del mismo equipo",
+    "M1": "Cascarón pendiente revisado; mensaje actualizado a artefactos ya recibidos",
+    "M2": "Formulario y controles revisados; subida completa no confirmada por fallo del selector automatizado",
+    "M3": "Existente/red0/K2 y perfil nuevo/Beach/K2 efectivo1 comprobados; sin datos personales o etiquetas reservadas",
+    "capturas": "Mostradas en sesión; sin archivos de capturas publicados",
+    "servidor_detenido": true,
+    "otra_maquina": false
+  },
+  "incidencias": [
+    {
+      "intento": 1,
+      "fase": "recepcion_M3",
+      "conservado_localmente": true,
+      "causa": "Build previo incorporó una representación antigua del manifiesto; receptor rechazó antes de recibir recursos M3.",
+      "correccion": "Construir desde copia nueva acotada, comparar manifiesto de rueda; sin cambiar esperados.",
+      "tests_M3_ejecutados": false
+    },
+    {
+      "intento": 2,
+      "estado": "completo",
+      "tests": 34,
+      "omitidos": 0
+    },
+    {
+      "intento": 3,
+      "estado": "completo",
+      "tests": 34,
+      "omitidos": 0,
+      "motivo": "Verificar último mensaje M1 y conservación de pesos tras todas las interacciones M2"
+    },
+    {
+      "tipo": "navegador",
+      "causa": "Falló el control de selección de archivos y se perdió la sesión de automatización; página recuperada aún esperaba imagen.",
+      "alcance_pendiente": "Subida y resultado M2 en navegador manual; no equivale a fallo de API comprobada por AppTest"
+    }
+  ],
+  "conservacion": {
+    "original_archivos_comparados": 163,
+    "original_diferencias": [],
+    "original_cambios_previos_identicos": true,
+    "original_indice_sin_cambios": true,
+    "protocolo_modelos_resultados_originales": true,
+    "plan_y_manifiesto_revision_intactos": true,
+    "M2_artefactos_del_checkout_intactos": true,
+    "unica_edicion_en_modulo2": "pagina_conduccion.py: firma de presentación y comentario asociado"
+  },
+  "archivos_afectados": [
+    "README.md",
+    "app/Inicio.py",
+    "app/pages/1_demanda.py",
+    "app/pages/2_conduccion.py",
+    "docs/integracion/contratos.md",
+    "docs/integracion/entregas.md",
+    "docs/integracion/guia_companeros.md",
+    "docs/integracion/recepcion_funcional.md",
+    "docs/integracion/recursos_m3.md",
+    "docs/integracion/revision_envio.md",
+    "modulo2/pagina_conduccion.py",
+    "modulo3/docs/api.md",
+    "modulo3/tests/test_pagina_m3.py",
+    "outputs/integracion/recepcion_funcional_v1.json",
+    "tools/integracion/comprobar_recepcion.py",
+    "tools/integracion/recibir_recursos_m3.py",
+    "tools/integracion/test_recepcion.py",
+    "tools/integracion/verificar_app.py"
+  ],
+  "enlaces_revisados_sin_faltantes": true,
+  "entrenamiento": false,
+  "seleccion_nueva": false,
+  "evaluacion_final_repetida": false,
+  "recursos_M3_redistribuidos": false,
+  "despliegue": false,
+  "mensajes_enviados": false,
+  "otra_maquina_comprobada": false,
+  "instalacion_entorno_completo_desde_cero": false,
+  "IDs_avance_parcial": [
+    "C-02",
+    "C-03",
+    "C-06",
+    "C-07",
+    "C-09",
+    "C-10",
+    "C-12",
+    "C-29",
+    "C-30"
+  ],
+  "pendientes": [
+    "API/página de A y compatibilidad/imports M1",
+    "Subida M2 manual con imagen de uso permitido",
+    "Aclaración documental de redistribución M3, sin prejuzgar autorización/prohibición",
+    "Evidencia de otro equipo",
+    "Revisión de A sobre M3",
+    "Pendientes académicos M3 documentados"
+  ],
+  "registro_previo_al_push": true
+}

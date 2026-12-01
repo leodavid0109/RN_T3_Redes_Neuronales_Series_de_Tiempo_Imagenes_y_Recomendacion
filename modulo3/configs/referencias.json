@@ -1,0 +1,15 @@
+{
+  "version_procedimiento": "m3-referencias-v1",
+  "protocolo_sha256": "02f7318fde7dbcb5231dbb665c11e48d5a084f623ad1029126b9ebc79eb61435",
+  "esperados": {"pares_train": 552, "usuarios_train": 514, "grupos": 5, "usuarios_warm_dev": 86},
+  "cohorte_seleccion": "warm_dev",
+  "criterio": "NDCG@1",
+  "K": [1, 2],
+  "popularidad": {"estadistica": "usuarios_distintos_train", "configuraciones": 1},
+  "knn": {"vecinos": [1, 2, 3, 4], "contraccion": [0, 5, 10], "score": "suma_similitudes_vecinos_del_candidato"},
+  "desempate_seleccion": ["menos_vecinos", "menor_contraccion"],
+  "desempate_ranking": "score_descendente_id_ascendente_del_evaluador_congelado",
+  "respaldo": {"sin_contexto": "popularidad_train", "sin_senal_en_todos_los_candidatos": "popularidad_train", "ceros_parciales": "mantener_cero"},
+  "salida_resultados": "resultados/referencias_v1",
+  "salida_modelos": "models/referencias_v1"
+}

@@ -1,0 +1,335 @@
+{
+  "fecha_America_Bogota": "2026-11-30",
+  "rama": "codex/integracion-m3-revision",
+  "base_remota": "9423dc00b7fd00a021d33ad2f1df8d8f181a4c1b",
+  "origen_local_preservado": "014a42381d06082cdbe9fa946c03b7d6042256fd",
+  "alcance": "Código/documentación propios; ocho recursos M3 solo locales, no redistribuidos.",
+  "archivos_preparados": [
+    ".gitattributes",
+    ".gitignore",
+    ".streamlit/config.toml",
+    "README.md",
+    "app/Inicio.py",
+    "app/__init__.py",
+    "app/comun.py",
+    "app/enlaces.toml",
+    "app/pages/1_demanda.py",
+    "app/pages/2_conduccion.py",
+    "app/pages/3_recomendacion.py",
+    "constraints-app-cpu.txt",
+    "docs/integracion/contratos.md",
+    "docs/integracion/entregas.md",
+    "docs/integracion/revision_envio.md",
+    "modulo3/.gitignore",
+    "modulo3/README.md",
+    "modulo3/__init__.py",
+    "modulo3/api.py",
+    "modulo3/configs/cold.json",
+    "modulo3/configs/evaluacion_final.json",
+    "modulo3/configs/evaluacion_final_v2.json",
+    "modulo3/configs/inventario.json",
+    "modulo3/configs/neuronal.json",
+    "modulo3/configs/particiones.json",
+    "modulo3/configs/referencias.json",
+    "modulo3/configs/viabilidad.json",
+    "modulo3/docs/api.md",
+    "modulo3/docs/caso_uso.md",
+    "modulo3/docs/diccionario.md",
+    "modulo3/docs/ejemplo_bce.md",
+    "modulo3/docs/plan_neuronal.md",
+    "modulo3/docs/plan_referencias.md",
+    "modulo3/docs/preferencias_nuevos.md",
+    "modulo3/docs/procedencia.md",
+    "modulo3/docs/protocolo.md",
+    "modulo3/docs/revision_referencia.md",
+    "modulo3/notebooks/01_eda_protocolo.ipynb",
+    "modulo3/requirements-eda.txt",
+    "modulo3/servicio.py",
+    "modulo3/serving/manifiesto.json",
+    "modulo3/src/__init__.py",
+    "modulo3/src/m3/__init__.py",
+    "modulo3/src/m3/cold.py",
+    "modulo3/src/m3/datos.py",
+    "modulo3/src/m3/eda.py",
+    "modulo3/src/m3/evaluacion.py",
+    "modulo3/src/m3/evaluacion_final.py",
+    "modulo3/src/m3/experimento_cold.py",
+    "modulo3/src/m3/experimento_neuronal.py",
+    "modulo3/src/m3/experimento_referencias.py",
+    "modulo3/src/m3/figuras_neuronal.py",
+    "modulo3/src/m3/paquete.py",
+    "modulo3/src/m3/particiones.py",
+    "modulo3/src/m3/red.py",
+    "modulo3/src/m3/referencias.py",
+    "modulo3/tests/test_api.py",
+    "modulo3/tests/test_cold.py",
+    "modulo3/tests/test_evaluacion.py",
+    "modulo3/tests/test_inventario.py",
+    "modulo3/tests/test_neuronal.py",
+    "modulo3/tests/test_pagina_m3.py",
+    "modulo3/tests/test_plan_final.py",
+    "modulo3/tests/test_protocolo.py",
+    "modulo3/tests/test_referencias.py",
+    "modulo3/tests/test_verificacion_final.py",
+    "modulo3/tests/test_viabilidad.py",
+    "modulo3/tools/__init__.py",
+    "modulo3/tools/auditar_viabilidad.py",
+    "modulo3/tools/cold.py",
+    "modulo3/tools/comprobar_api.py",
+    "modulo3/tools/comprobar_referencias.py",
+    "modulo3/tools/ejecutar_notebook.py",
+    "modulo3/tools/evaluacion_final.py",
+    "modulo3/tools/figuras_evaluacion_final.py",
+    "modulo3/tools/generar_particiones.py",
+    "modulo3/tools/inventario.py",
+    "modulo3/tools/neuronal.py",
+    "modulo3/tools/preparar_servicio.py",
+    "modulo3/tools/referencias.py",
+    "modulo3/tools/verificar_cold.py",
+    "modulo3/tools/verificar_evaluacion_final.py",
+    "modulo3/tools/verificar_independiente.py",
+    "modulo3/tools/verificar_neuronal.py",
+    "modulo3/tools/verificar_paquete.py",
+    "outputs/integracion/revision_envio.json",
+    "outputs/matrices_trabajo3/Matrices_cumplimiento_Trabajo3_PersonaC.xlsx",
+    "pyproject.toml",
+    "requirements-app-cpu.lock.txt",
+    "requirements-app-cpu.txt",
+    "tools/integracion/preparar_entorno.py",
+    "tools/integracion/recibir_recursos_m3.py",
+    "tools/integracion/test_recursos_m3.py",
+    "tools/integracion/verificar_app.py",
+    "tools/integracion/verificar_servidor.py"
+  ],
+  "archivos_protegidos_comparados": 163,
+  "diferencias_protegidas": [],
+  "plan_sha256": "b21518a7cdd8c5d520aa5131d804ab7a8ad7751a618cafe0216e97be54eea441",
+  "verificacion_plan": {
+    "archivos": 117,
+    "apertura_prueba": false
+  },
+  "matriz_copia_identica": true,
+  "matriz_sha256": "61723dabe85b4c594ec79d53cd4aaf5f04e38dbc661374e2bd5cb4ad3c5de670",
+  "notebook": {
+    "version": "Código sin salidas; original ejecutado preservado localmente",
+    "celdas": 23,
+    "ejecutado_en_esta_tarea": false
+  },
+  "paquete": {
+    "sha256": "b5eb01309038a2ecec754ae5c6ea5a47d5526ab34eee36b2a38648c9372c6afc",
+    "bytes": 146477,
+    "miembros": 70,
+    "datos_o_pesos": false,
+    "fuente": "Copia exacta del índice revisado, más 23 fuentes B ya presentes en origin/main.",
+    "archivos_C_exportados": 94,
+    "todos_los_miembros_comparados_con_fuente_aprobada": true,
+    "pruebas_API_y_pagina_repetidas_con_esta_rueda": "11+6 correctas; fuera de raíz, sin omisiones."
+  },
+  "entorno": {
+    "Python": "3.14.7",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "streamlit": "1.67.0",
+    "pip_check": "correcto"
+  },
+  "pruebas": {
+    "recepcion_fixtures": 3,
+    "cascaron_sin_recursos": 4,
+    "cascaron_con_recursos": 4,
+    "API": 11,
+    "pagina_M3_AppTest": 6,
+    "resultado": "Todas pasan en las invocaciones corregidas; API comprobada desde rueda fuera de raíz, con recursos locales.",
+    "incidencia": "Primera invocación unittest desde raíz importó fuente sin recursos en lugar de rueda. Se conservó el error en la sesión y se corrigió solo cwd; no modelos, semillas o resultados.",
+    "concordancia": "Tres casos warm-dev guardados, tres modelos; no recalcula métricas.",
+    "navegador_manual_en_esta_tarea": false,
+    "otro_equipo": false,
+    "entorno_nuevo_instalado_con_red": false
+  },
+  "servidor": {
+    "interfaz": "127.0.0.1",
+    "HTTP": {
+      "/_stcore/health": 200,
+      "/": 200,
+      "/demanda": 200,
+      "/conduccion": 200,
+      "/recomendacion": 200
+    },
+    "detenido": true
+  },
+  "entrenamiento": false,
+  "evaluacion_final_repetida": false,
+  "seleccion_nueva": false,
+  "despliegue": false,
+  "merge": false,
+  "historial_reescrito": false,
+  "automatizacion_observable": {
+    "workflows_versionados": 0,
+    "GitHub_Pages_habilitado": false,
+    "rama_destino_nueva": true,
+    "servicios_externos_privados": "No auditables desde el repositorio; no se configuraron ni activaron servicios.",
+    "workflows_API_GitHub": 0,
+    "despliegues_visibles_API_GitHub": 0
+  },
+  "material_nuevo_excluido": [
+    "ZIP original M3",
+    "tablas derivadas por usuario y etiquetas",
+    "modelos y checkpoints M3",
+    "resultados por usuario",
+    "figuras y salidas EDA pendientes de recepción autorizada",
+    "entornos/cachés/auxiliares",
+    "cualquier aporte local A/B no presente ya en origin/main"
+  ],
+  "pendientes_locales_previos": [
+    "Nueve commits originales main no enviados por procedencia",
+    "README original modificado preservado",
+    "Notebook ejecutado y ocho figuras originales",
+    "Inventarios y resultados de viabilidad",
+    "Registros IA anteriores y evidencias CPU con rutas locales"
+  ],
+  "enlaces_historicos_convertidos_a_rutas_locales": [
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "docs/integracion/comprobacion_cpu.md"
+    },
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "docs/integracion/archivos_fase_cpu.md"
+    },
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "outputs/integracion/cpu.json"
+    },
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "outputs/integracion/entorno_cpu.json"
+    },
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "outputs/integracion/app_test.json"
+    },
+    {
+      "documento": "README.md",
+      "recurso_local_no_distribuido": "outputs/integracion/servidor_local.json"
+    },
+    {
+      "documento": "docs/integracion/contratos.md",
+      "recurso_local_no_distribuido": "comprobacion_cpu.md"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../outputs/integracion/entorno_cpu.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../outputs/integracion/cpu.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../outputs/integracion/app_test.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../outputs/integracion/servidor_local.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../modulo3/docs/entrega_eda.md"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../modulo3/resultados/integracion_api_v1/pruebas_funcionales.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../modulo3/resultados/integracion_api_v1/empaquetado.json"
+    },
+    {
+      "documento": "docs/integracion/entregas.md",
+      "recurso_local_no_distribuido": "../../modulo3/resultados/integracion_api_v1/navegador.json"
+    },
+    {
+      "documento": "docs/integracion/revision_envio.md",
+      "recurso_local_no_distribuido": "../../outputs/integracion/revision_envio.json"
+    },
+    {
+      "documento": "modulo3/docs/api.md",
+      "recurso_local_no_distribuido": "../serving/usuarios.json"
+    },
+    {
+      "documento": "modulo3/docs/api.md",
+      "recurso_local_no_distribuido": "../resultados/integracion_api_v1/pruebas_funcionales.json"
+    },
+    {
+      "documento": "modulo3/docs/api.md",
+      "recurso_local_no_distribuido": "../resultados/integracion_api_v1/empaquetado.json"
+    },
+    {
+      "documento": "modulo3/docs/api.md",
+      "recurso_local_no_distribuido": "../resultados/integracion_api_v1/navegador.json"
+    },
+    {
+      "documento": "modulo3/docs/caso_uso.md",
+      "recurso_local_no_distribuido": "viabilidad.md"
+    },
+    {
+      "documento": "modulo3/docs/caso_uso.md",
+      "recurso_local_no_distribuido": "viabilidad.md"
+    },
+    {
+      "documento": "modulo3/docs/diccionario.md",
+      "recurso_local_no_distribuido": "../resultados/inventario.json"
+    },
+    {
+      "documento": "modulo3/docs/procedencia.md",
+      "recurso_local_no_distribuido": "../data/raw/travel-recommendation-dataset-v1.zip"
+    },
+    {
+      "documento": "modulo3/docs/procedencia.md",
+      "recurso_local_no_distribuido": "../resultados/inventario.json"
+    },
+    {
+      "documento": "modulo3/docs/protocolo.md",
+      "recurso_local_no_distribuido": "viabilidad.md"
+    },
+    {
+      "documento": "modulo3/docs/protocolo.md",
+      "recurso_local_no_distribuido": "../data/processed/protocolo_v1/mapa_destinos.csv"
+    },
+    {
+      "documento": "modulo3/docs/protocolo.md",
+      "recurso_local_no_distribuido": "../data/processed/protocolo_v1/resumen.json"
+    },
+    {
+      "documento": "modulo3/docs/protocolo.md",
+      "recurso_local_no_distribuido": "../data/processed/protocolo_v1/"
+    },
+    {
+      "documento": "modulo3/docs/protocolo.md",
+      "recurso_local_no_distribuido": "../figuras/README.md"
+    }
+  ],
+  "IDs_avance_parcial": [
+    "C-01",
+    "C-02",
+    "C-03",
+    "C-04",
+    "C-06",
+    "C-07",
+    "C-10",
+    "C-12",
+    "C-23",
+    "C-29",
+    "C-31"
+  ],
+  "registro_previo_al_push": {
+    "estado": "Esta evidencia precede al envío. Su resultado debe confirmarse con Git y la referencia remota; no se deduce de este archivo."
+  },
+  "huellas_en_checkout": {
+    "gitattributes": "Sin conversión de texto en configuraciones, src/m3, tools y manifiesto servicio M3",
+    "plan_en_indice_sha256": "b21518a7cdd8c5d520aa5131d804ab7a8ad7751a618cafe0216e97be54eea441"
+  },
+  "control_credenciales": {
+    "patrones_de_tokens_y_claves_privadas_en_codigo_nuevo": "Sin coincidencias",
+    "matriz": "Sin macros, objetos incrustados o conexiones de libro externas; copia byte a byte."
+  }
+}

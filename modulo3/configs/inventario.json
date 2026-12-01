@@ -1,0 +1,60 @@
+{
+  "dataset": "amanmehra23/travel-recommendation-dataset",
+  "version": 1,
+  "procedencia": {
+    "publicador": "Aman Mehra (amanmehra23)",
+    "url": "https://www.kaggle.com/datasets/amanmehra23/travel-recommendation-dataset",
+    "fecha_consulta_America_Bogota": "2026-11-29",
+    "version_observada_en_data_explorer": 1,
+    "actualizacion_mostrada_por_kaggle": "2024-01-23",
+    "metodo_acceso": "Descarga ZIP desde la ficha oficial, tras inicio de sesión realizado por el usuario.",
+    "metodologia_recoleccion": "No especificada en los metadatos de procedencia consultados.",
+    "licencia": "Inconsistencia: campo de metadatos MIT, descripción CC0 y apartado Usage con restricción comercial. Pendiente aclaración."
+  },
+  "archivo_zip": "data/raw/travel-recommendation-dataset-v1.zip",
+  "sha256_zip_esperado": "117e3135b2fb8ff1ecb1e3a2d4b57315273f7954520567bbb5663af2912d004d",
+  "escala_documentada": null,
+  "naturaleza_documentada": "no determinado",
+  "tablas": [
+    {
+      "archivo": "Expanded_Destinations.csv",
+      "rol": "destinos",
+      "id": "DestinationID",
+      "columnas": ["DestinationID", "Name", "State", "Type", "Popularity", "BestTimeToVisit"],
+      "contenido_candidato": ["State", "Type", "BestTimeToVisit"],
+      "fechas": [],
+      "identidad_descriptiva": ["Name", "State", "Type", "BestTimeToVisit"]
+    },
+    {
+      "archivo": "Final_Updated_Expanded_Users.csv",
+      "rol": "usuarios",
+      "id": "UserID",
+      "columnas": ["UserID", "Name", "Email", "Preferences", "Gender", "NumberOfAdults", "NumberOfChildren"],
+      "contenido_candidato": ["Preferences", "NumberOfAdults", "NumberOfChildren"],
+      "atributos_a_revisar_por_sesgo": ["Gender"],
+      "fechas": []
+    },
+    {
+      "archivo": "Final_Updated_Expanded_Reviews.csv",
+      "rol": "resenas",
+      "id": "ReviewID",
+      "usuario": "UserID",
+      "destino": "DestinationID",
+      "calificacion": "Rating",
+      "columnas": ["ReviewID", "DestinationID", "UserID", "Rating", "ReviewText"],
+      "contenido_candidato": [],
+      "fechas": []
+    },
+    {
+      "archivo": "Final_Updated_Expanded_UserHistory.csv",
+      "rol": "historial",
+      "id": "HistoryID",
+      "usuario": "UserID",
+      "destino": "DestinationID",
+      "calificacion": "ExperienceRating",
+      "columnas": ["HistoryID", "UserID", "DestinationID", "VisitDate", "ExperienceRating"],
+      "contenido_candidato": [],
+      "fechas": ["VisitDate"]
+    }
+  ]
+}
