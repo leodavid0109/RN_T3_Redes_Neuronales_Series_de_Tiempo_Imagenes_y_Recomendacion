@@ -1,4 +1,4 @@
-"""Auditoría de calidad de datos del Módulo 1 (Etapa 1, paso 2).
+"""Auditoría de calidad de datos del Módulo 1 .
 
 Trabaja sobre los arreglos codificados que produce lectura.py (una posición por fila del CSV),
 así que NO vuelve a leer los 5 GB ni modifica el CSV original. Tampoco elimina, corrige ni

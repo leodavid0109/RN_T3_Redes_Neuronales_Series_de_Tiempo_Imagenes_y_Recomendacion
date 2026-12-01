@@ -1,4 +1,4 @@
-"""Calendario de Colombia para forecasting (Etapa 4).
+"""Calendario de Colombia para forecasting.
 
 Fuente primaria: Código Sustantivo del Trabajo, artículo 177, modificado por el artículo 1 de la Ley 51 de 1983
 ("por la cual se traslada el descanso remunerado de algunos días festivos"), texto vigente publicado por la

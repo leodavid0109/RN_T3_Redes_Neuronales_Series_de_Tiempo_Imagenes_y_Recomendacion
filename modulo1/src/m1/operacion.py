@@ -1,4 +1,4 @@
-"""Etapa 8 — Del pronóstico a la operación: despachos, flota y conductores (configs/operacion.json).
+""" Del pronóstico a la operación: despachos, flota y conductores (configs/operacion.json).
 
 Notación (par p con sentidos a y b, día d):
   demanda atendida    Q_{s,d} = cuota × y_{s,d}

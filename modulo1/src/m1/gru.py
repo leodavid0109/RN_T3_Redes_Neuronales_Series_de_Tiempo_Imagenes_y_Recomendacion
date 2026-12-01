@@ -1,4 +1,4 @@
-"""Etapa 6 — GRU global multi-salida (30 días): arquitectura secuencial exigida por el enunciado.
+"""  GRU global multi-salida (30 días): arquitectura secuencial exigida por el enunciado.
 
 Reutiliza sin cambios la preparación del MLP (src/m1/mlp.py): mismas 16 series, mismas ventanas de 56 días,
 mismo nivel de 28 días, misma máscara de faltantes, mismo calendario futuro, mismos filtros de ventanas, misma

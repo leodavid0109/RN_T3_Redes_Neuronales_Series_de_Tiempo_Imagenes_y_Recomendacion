@@ -1,4 +1,4 @@
-"""Etapa 7 — Evaluación ÚNICA del periodo de prueba reservado (origen 2023-12-01, días 2023-12-02..2023-12-31).
+"""Evaluación ÚNICA del periodo de prueba reservado (origen 2023-12-01, días 2023-12-02..2023-12-31).
 
 Modelos congelados en validación (no se cambia ningún hiperparámetro aquí):
   A naive estacional y B promedio de 4 semanas (baselines.json);

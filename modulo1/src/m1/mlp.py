@@ -1,4 +1,4 @@
-"""Etapa 5 — MLP global multi-salida (30 días) para las 16 series.
+""" MLP global multi-salida (30 días) para las 16 series.
 
 Diseño (ver docs1/informe_mlp_etapa5.md):
   Una sola red para las 16 rutas (parámetros compartidos) con un embedding del identificador de ruta.

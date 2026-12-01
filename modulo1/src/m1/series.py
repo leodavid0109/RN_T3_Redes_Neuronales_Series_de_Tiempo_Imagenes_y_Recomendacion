@@ -1,6 +1,6 @@
-"""Construcción y validación de series diarias por ruta (Etapa 2).
+"""Construcción y validación de series diarias por ruta .
 
-Reutiliza lo producido en la Etapa 1, sin releer el CSV de 5 GB:
+ sin releer el CSV de 5 GB:
   - data/interim/auditoria_codigos.npz           filas codificadas (lectura.py)
   - resultados/auditoria/08_cobertura_diaria.csv estado de captura de cada día (auditoria.py)
   - resultados/auditoria/07_rutas_*.csv,

@@ -1,4 +1,4 @@
-"""Lectura por bloques del CSV de operación y codificación compacta (Etapa 1, paso 1).
+"""Lectura por bloques del CSV de operación y codificación compacta.
 
 Por qué existe este paso
 ------------------------

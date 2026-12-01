@@ -1,4 +1,4 @@
-"""Funciones comunes a la auditoría (Etapa 1) y a la construcción de series (Etapa 2).
+"""Funciones comunes a la auditoría  y a la construcción de series .
 
 Se mantienen en un solo lugar para que ambas etapas interpreten las fechas, identifiquen
 filas idénticas y midan distancias exactamente de la misma forma.
