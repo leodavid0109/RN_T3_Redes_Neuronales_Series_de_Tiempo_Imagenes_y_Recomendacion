@@ -117,7 +117,7 @@ La IA tomó como cierta la descripción del artículo («7.286 imágenes JPEG»)
 
 **4. Evidencia (experimento con 200.000 pares aleatorios).** Coseno crudo: p1 = 0,704, mediana = 0,851, p99 = 0,933. Mínimo de las características: 0,0, porque salen de un *average pooling* después de una ReLU. Dos vectores con todas sus componentes ≥ 0 forman un ángulo de 90° como máximo, y en la práctica mucho menos, así que su coseno es alto aunque las imágenes no tengan relación. Al restar el vector promedio antes de normalizar (coseno centrado), la mediana entre pares aleatorios baja a 0,020 y el p99,9 a 0,827.
 
-**5. Corrección.** Usar el coseno centrado y elegir el umbral a partir de su distribución en pares aleatorios y de una revisión visual de pares por franja (registro, sección 7). Corrección en el código: [pendiente].
+**5. Corrección.** Usar el coseno centrado y elegir el umbral a partir de su distribución en pares aleatorios y de una revisión visual de pares por franja (registro, sección 7). Corrección en el código: `duplicados.py` usa el coseno centrado (registro, sección 10).
 
 **6. Lección.** Antes de fijar un umbral de similitud, hay que medir la distribución de la similitud entre pares no relacionados (la distribución nula). Los umbrales de coseno no se pueden trasladar de un espacio de características a otro, y las características no negativas, como las de las capas ReLU, deben centrarse.
 
@@ -149,7 +149,7 @@ La IA tomó como cierta la descripción del artículo («7.286 imágenes JPEG»)
 
 **4. Evidencia.** Con `driver_imgs_list.csv` de State Farm, 1.187 de las 1.339 imágenes de `turning` (88,6 %) corresponden a la clase c7 *reaching behind* (estirarse hacia el asiento trasero), que es una distracción, no una maniobra de conducción (registro, sección 9). La IA infirió el significado de la clase a partir de su nombre y de la descripción del artículo, sin mirar las imágenes.
 
-**5. Corrección.** La guía y la política de alertas se deben revisar: con el significado real, «giro» debe disparar alerta, o separarse en *reaching behind* frente a giro real si se quiere distinguir las 152 imágenes de otros orígenes. [pendiente: decisión en el registro]
+**5. Corrección.** Se corrigieron la guía y la política de alertas: con el significado real, «giro» dispara alerta. Se mantuvieron las 5 clases publicadas, sin separar *reaching behind* del giro real (registro, sección 10).
 
 **6. Lección.** El significado de una etiqueta no se deduce de su nombre ni de la descripción de los autores: hay que revisar una muestra de imágenes de cada clase (la Fig. M2-2 sirve para eso) antes de diseñar decisiones de negocio sobre ella.
 
@@ -189,7 +189,7 @@ La IA tomó como cierta la descripción del artículo («7.286 imágenes JPEG»)
 
 ## H2-10. Etiquetas cruzadas en la figura de la búsqueda
 
-**1. Prompt.** La Persona B pegó la salida de las 30 semillas de ambas familias; la IA generó las figuras de comparación.
+**1. Prompt.** Sebastian Estrada Villa pegó la salida de las 30 semillas de ambas familias; la IA generó las figuras de comparación.
 
 **2. Respuesta de la IA (parte relevante).** En `figuras_redes.py`, `fig_busqueda` creaba los dos paneles con `plt.subplots(1, 2, sharey=True)` y luego asignaba en cada panel sus propias etiquetas con `ax.set_yticks(t.index, etiquetas)`.
 

@@ -260,7 +260,7 @@ En entrenamiento se usan la media y la varianza del lote, y se actualizan promed
 
 $$\mathcal{L} = -\frac{1}{n}\sum_{i=1}^{n}\sum_{k=1}^{K} y_{ik} \log p_{ik}.$$
 
-Su gradiente respecto de los logits es $\partial \mathcal{L}_i / \partial z_{ik} = p_{ik} - y_{ik}$, el punto de partida de la retropropagación (ver «Fundamentación matemática común»).
+Su gradiente respecto de los logits es $\partial \mathcal{L}_i / \partial z_{ik} = p_{ik} - y_{ik}$, el punto de partida de la retropropagación.
 
 **Ajuste fino.** Con los parámetros de la base $\theta_B$ (inicializados en ImageNet) y los de la cabeza $\theta_H$ (nuevos):
 - **Etapa 1:** $\min_{\theta_H} \mathcal{L}(\theta_B^{\text{ImageNet}}, \theta_H)$.
@@ -308,7 +308,7 @@ El mapa se interpola bilinealmente al tamaño de la imagen y se normaliza a [0, 
 
 ## Ética del módulo
 
-- **Procedencia y licencia de los datos:** el conjunto se publica con licencia CC BY 4.0 [@afridi2024dataset], pero el 91 % de sus imágenes proviene de una competencia cuyas reglas limitan el uso de los datos a la competencia [@statefarm2016]. Afridi et al. no lo declaran. Se informó al equipo y se consultó al profesor el alcance permitido para los datos y los pesos [pendiente: respuesta]. La aplicación publicada no muestra imágenes de ejemplo del conjunto, y el uso del modelo se limita a fines académicos.
+- **Procedencia y licencia de los datos:** el conjunto se publica con licencia CC BY 4.0 [@afridi2024dataset], pero el 91 % de sus imágenes proviene de una competencia cuyas reglas limitan el uso de los datos a la competencia [@statefarm2016]. Afridi et al. no lo declaran. Como medida de precaución: el modelo y los resultados se usan solo con fines académicos; la aplicación publicada no muestra imágenes del conjunto; y la procedencia real se declara en este informe.
 - **Privacidad de los conductores:**
   - las imágenes son rostros identificables tomadas en el lugar de trabajo;
   - en una implementación real se requiere consentimiento informado, procesamiento a bordo sin almacenar imágenes por defecto y retención mínima solo de los eventos de alerta, con acceso restringido;
