@@ -1,0 +1,30 @@
+{
+  "motor": "pandoc 3.14",
+  "comando": [
+    "_salida/ensamblado.md",
+    "--from=markdown+tex_math_dollars+pipe_tables+fenced_divs+table_captions",
+    "--to=html5",
+    "--standalone",
+    "--toc",
+    "--toc-depth=2",
+    "--math-method=mathml",
+    "--embed-resources",
+    "--resource-path=.",
+    "--citeproc",
+    "--bibliography=referencias.bib",
+    "--csl=estilos/apa.csl",
+    "--metadata=lang:es-ES",
+    "--metadata=link-citations:true",
+    "--css=reporte.css",
+    "--output=reporte.html"
+  ],
+  "salida": "reporte.html",
+  "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+  "celdas_ejecutadas": false,
+  "citas": "citeproc",
+  "matematicas": "MathML nativo, sin CDN",
+  "locale": "es-ES",
+  "quarto_instalado_comprobado": false,
+  "revisión_visual": "pendiente; ver verificacion_visual.json tras inspección",
+  "publicado": false
+}

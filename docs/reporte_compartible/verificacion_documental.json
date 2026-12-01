@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-12-01",
+  "estado": "controles_documentales_aprobados",
+  "referencias": 38,
+  "figuras_incluidas": 41,
+  "figuras_excluidas": 7,
+  "captions_figuras": 48,
+  "tablas": 41,
+  "MathML": 194,
+  "enlaces_rotos": [],
+  "rutas_personales_o_IDs_casos_detectados": false,
+  "M1_marcadores_antiguos": 0,
+  "caceria": {
+    "respaldados": {
+      "M1": 0,
+      "M2": 5,
+      "M3": 3
+    },
+    "evidencia_incompleta": {
+      "M1": 3,
+      "M2": 5,
+      "M3": 2
+    },
+    "verificacion_sin_hallazgo": {
+      "M1": 1,
+      "M2": 0,
+      "M3": 0
+    },
+    "categorias": [
+      "Código",
+      "Conceptos",
+      "Datos del mundo real"
+    ],
+    "minimo_por_modulo": false
+  },
+  "revision_visual": "registro separado; no validación científica",
+  "permiso_publicacion": "pendiente",
+  "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+  "entrenamiento_evaluacion": false
+}

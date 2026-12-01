@@ -1,0 +1,477 @@
+{
+  "fecha": "2026-12-01",
+  "version": "compartible_revision_v1",
+  "autorias": {
+    "M1": "A",
+    "M2_comunes": "B",
+    "M3_integracion": "C"
+  },
+  "fuentes": [
+    {
+      "origen": "entrega_AB_main_b421fe2",
+      "ruta": "docs/reporte/modulo_2.md",
+      "sha256": "fdeef0383c9f1794a641a2ac28ddabaef4bc446bbea2dd0f51ca0ba787da5c30"
+    },
+    {
+      "origen": "entrega_AB_main_b421fe2",
+      "ruta": "modulo2/resultados/comparacion_modelos.csv",
+      "sha256": "883e4c5d33b864a62530e1928422f60a6d7a6af951bd12e3b8a337322e3971bb"
+    },
+    {
+      "origen": "entrega_AB_main_b421fe2",
+      "ruta": "modulo1/informe_cierre_modulo1.md",
+      "sha256": "f4acb52a154ad8d3f8477decb3f98ec51f0cf27d517c2f552773651cc7f5f65f"
+    },
+    {
+      "origen": "entrega_AB_main_b421fe2",
+      "ruta": "modulo1/resultados/prueba/14_resumen_30_semillas.csv",
+      "sha256": "f6f2de371a6d31f31821cb372bcee2a0d731daea905df95b536cffe375e019e6"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/02_m3.md",
+      "sha256": "0b9970d2990fbb89420c0e583c6d53047a94e58124827ab82bc073424d504e43"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/01_matematica_comun.md",
+      "sha256": "4dcb4b6eb22db6284fb3b020c76e66d2283c29d6f86a64d66015f13f233c22f6"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/03_etica.md",
+      "sha256": "e536a84666cd37a419e0b57e0d6f840381a93e1f97f6e138d0e450806f0b6f20"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/04_ia.md",
+      "sha256": "64e69d50f39d2b7bb5d406559a9539039af6e7e5d119dddb945cdf317c1bec56"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/05_caceria.md",
+      "sha256": "8246263a0a8fcc7e4ebbbbee9e2efd96c7c136ae7476f842d3cec1b6710f68a2"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "secciones/10_hallazgos_m3.md",
+      "sha256": "ce4a47d600fe9bec9d5cd5cb1064b1f503b68e6ae91778170136fe62903ea3e8"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "referencias.bib",
+      "sha256": "937a5a854c4bfe7892a6558cfe3fa4d3d5b47755b6952fe27159d34db4a3f0f4"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "reporte.css",
+      "sha256": "0fe5c5bffbb922667ba88475e530649ead485b3f60b6e4e4fe1c99a3c402c254"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "estilos/apa.csl",
+      "sha256": "3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "estilos/locales-es-ES.xml",
+      "sha256": "ae4a12f612be754e54843ba88ae6641eb708647cea164b5b922bb6bf9b21c91f"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "estilos/procedencia.json",
+      "sha256": "adee3b846f8fe247b1a870b8f34ba06e9b873f4a8c5044d7233791638a06d880"
+    },
+    {
+      "origen": "ensamblaje_C_6ac93f2",
+      "ruta": "renderizar.py",
+      "sha256": "c3bc399863576faa2c4012a29143f517f4144531afb509e89fb58362a9861cb0"
+    }
+  ],
+  "figuras": [
+    {
+      "id": "M1-F01",
+      "archivo": "M1_fig01_series_diarias_16_rutas.png",
+      "sha256": "56c3fa996ab48268412cda06b2569593d0383fb82225babdc8f134b60b507582",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F02",
+      "archivo": "M1_fig02_tendencia_mensual_indice.png",
+      "sha256": "57154483ac460650a1e3a562ef61a3db0b0fde6503d2f900135e7db3d31f503a",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F03",
+      "archivo": "M1_fig03_estacionalidad_semanal_mensual.png",
+      "sha256": "e9c1f06ce97be43246a69a5c3ce8ab69c5e9654586e36b60765ea57229f6474b",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F04",
+      "archivo": "M1_fig04_autocorrelacion.png",
+      "sha256": "08ed877cfd4345c6c51cdf98e7813b403c837ea021c437c0b4f18d504d91a7c5",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F05",
+      "archivo": "M1_figD1_descomposicion_ruta.png",
+      "sha256": "87290a1d112d692d9ce5dac49a56a4bd69be086e24e9a0ba224a25b80bb5372e",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F06",
+      "archivo": "M1_figM1_mase_por_horizonte.png",
+      "sha256": "1ed85546ba60ef810f1df9c2e510da870749fbb04d17d03a661826efff2a8a50",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F07",
+      "archivo": "M1_figG2_mase_por_horizonte.png",
+      "sha256": "67a92b88b4b9f3c6bc6c0e2cc67e658e02fe1d76a474c2240b695477f44c1619",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F08",
+      "archivo": "M1_figM2_mase_por_ruta.png",
+      "sha256": "8bc289d1c641faf6a7389d911431db5ad0022b6f9a4846c25b25d7dfa6205dfe",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F09",
+      "archivo": "M1_figM3_real_vs_pronostico.png",
+      "sha256": "33d997bd78cecfb44e54b85edf86e1fd5ebbb6952067ee645e2455a2c33cea93",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F10",
+      "archivo": "M1_figM4_curva_aprendizaje_y_busqueda.png",
+      "sha256": "987d1659681c99f8e836b287b17457e259a8d984339aa38258802504b5c46953",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F11",
+      "archivo": "M1_figG1_curva_aprendizaje_y_busqueda.png",
+      "sha256": "04f5aae26a5cd0c55708934898ef618f01997fc8d2c1965d0e3ac03431ccb004",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F12",
+      "archivo": "M1_figG3_semillas_mase.png",
+      "sha256": "fb3d5a39c5c1c0a0d0258e3ded4fd600981bec2a819477a4985bd029aaff64b2",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F13",
+      "archivo": "M1_figA1_arquitecturas.png",
+      "sha256": "b0259e4835f88120220ee11ad4d1cf7a50d7f47c221d9692f5ec237a64dc10aa",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F14",
+      "archivo": "M1_figT1_real_vs_pronostico_prueba.png",
+      "sha256": "9d4771cb835c8feae066b36cb4da5ec61f4d164fe06fa6ebaaec3f43e23eb6eb",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F15",
+      "archivo": "M1_figT2_error_por_horizonte_prueba.png",
+      "sha256": "15d7d4862ef1f2f84f7d130fd7b37cc52b084ddf4352982eb5179e0b26153e2e",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F16",
+      "archivo": "M1_figT3_comparacion_modelos.png",
+      "sha256": "fde61d22d7c2e6a9e33f96010303fb5a54ec33def25846027523eedd4fb2016c",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F17",
+      "archivo": "M1_figT4_30_semillas_prueba.png",
+      "sha256": "2da2ae3c249fb400574a6b5e6d2aed0664eef799862f04011848db497c2f84c1",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F18",
+      "archivo": "M1_figO1_flota_conductores_por_dia.png",
+      "sha256": "edcc0fc4e4bca7283d392d409124ba5da88222f79bc241751eee3e3bebd5a9f5",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F19",
+      "archivo": "M1_figO2_sensibilidad_flota.png",
+      "sha256": "b2763130fcff24e9a8ec6fce32adf6e1d21e45b08c1987d6bdf76c500e5f7ecb",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M1-F20",
+      "archivo": "M1_figO3_temporada_alta_y_costos.png",
+      "sha256": "ae407cd8fe5c227c789a745c92258cbc1c1777864b76ed849fff57b3d550b0f0",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F01",
+      "archivo": "M2_figM2-1_imagenes_por_clase.png",
+      "sha256": "df923a112b549c4e5feea3c285bf5947b6f9e9417202df1fc18e78b973e0bd99",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F02",
+      "archivo": "M2_figM2-2_ejemplos_por_clase.png",
+      "sha256": "d93a5f15329df2aeea1b32799a5c974af8dec103c3dad980eb3abe44f42a3914",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "fotografías de ejemplo con procedencia pendiente"
+    },
+    {
+      "id": "M2-F03",
+      "archivo": "M2_figM2-3_brillo_por_clase.png",
+      "sha256": "ea7ef505ebfac060502d91e12487bb49045c4ee018445f94ff2a445df23574a5",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F04",
+      "archivo": "M2_figM2-4_distribucion_similitud.png",
+      "sha256": "15287c8bbf7fe50134173775529e5c4fd93b8d825ca95ac7271688203f7723f6",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F05",
+      "archivo": "M2_figM2-5_calibracion_duplicados.png",
+      "sha256": "b967c2cb4b8c8a761a2351f39b98150018c18ab27c87bbe8a7c33d07ec593960",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "pares visuales de imágenes; distribución pendiente"
+    },
+    {
+      "id": "M2-F06",
+      "archivo": "M2_figM2-6_particion_por_clase.png",
+      "sha256": "75fdf2d488fb97c824cbe710f26346b55e51fafb53825ddbcc27f6bccd7d73c5",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F07",
+      "archivo": "M2_figM2-7_verificacion_fuga.png",
+      "sha256": "4d2d337f8804f9c71f2108bc450424dad2a088a8f4205231092ecbb9dcbfc48a",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F08",
+      "archivo": "M2_figM2-8_busqueda_baseline.png",
+      "sha256": "96237ddf861060528899a959ff30657e973bf5b63f481a2658c297c1299a9214",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F09",
+      "archivo": "M2_figM2-9_busqueda_hiperparametros.png",
+      "sha256": "aa2d258b1efe96da6379b0a25941d0fec709c2e934c186bdb590ee7aef6e3cb0",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F18",
+      "archivo": "M2_figM2-18_arquitecturas.png",
+      "sha256": "e99a6ad324a8474ec1fbeb2064adbf281cf4ee49dd9555e5d054f0ea25b805f0",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F10",
+      "archivo": "M2_figM2-10_curvas_aprendizaje.png",
+      "sha256": "fd48dd2d5ccbc8c9facda88c99a37b0180f0d0057ae4d43afb5e1b8d67fff4f0",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F11",
+      "archivo": "M2_figM2-11_comparacion_semillas.png",
+      "sha256": "88d5281f625168847251004450cae16932dc20b76ac00890481a005b8d964321",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F12",
+      "archivo": "M2_figM2-12_matriz_confusion.png",
+      "sha256": "5745279adf26eb72f52dfd971ebc372462f06b1354ce66066ffe16342b1dd0d9",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M2-F17",
+      "archivo": "M2_figM2-17_exactitud_por_grupo.png",
+      "sha256": "aba3701ff67bad9cb79f7823d232452b8590e69cbae9750ab9f20000bff246f4",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "resultados identificados por conductor"
+    },
+    {
+      "id": "M2-F13",
+      "archivo": "M2_figM2-13_gradcam_aciertos.png",
+      "sha256": "de1839b00d6fbbc9269a8e4c19fb5311a19104e63878a212242db15485204407",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "fotografías y Grad-CAM individuales"
+    },
+    {
+      "id": "M2-F14",
+      "archivo": "M2_figM2-14_gradcam_errores.png",
+      "sha256": "1723df2ada8d001b3ed26ee1f81ed64bf8921e65b1e902b6eb70504774526274",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "fotografías y Grad-CAM individuales"
+    },
+    {
+      "id": "M2-F15",
+      "archivo": "M2_figM2-15_gradcam_promedio.png",
+      "sha256": "2ac7e19c179b8051daa6433ddb7110f94148c7d9d70e37855b310bf50d6985ab",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "mapas derivados de imágenes, revisión de distribución pendiente"
+    },
+    {
+      "id": "M2-F16",
+      "archivo": "M2_figM2-16_alertas_umbral.png",
+      "sha256": "420e51f4cd8d0cb80c07385a6ece52962098baf1c2d0abbc4b8ea4acc49fe753",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-EDA-02",
+      "archivo": "figM3-EDA-02.png",
+      "sha256": "838fe0bdc33e1974dad57df35611dc1184ecbd1ba901d6f84b0d0cc1ff82dec5",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-NN-01",
+      "archivo": "figM3-NN-01_arquitectura.png",
+      "sha256": "e9a8c6b1f58336eab4e944c373ff7ee7d280edefc6538131810f2882546513e4",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-NN-02",
+      "archivo": "figM3-NN-02_curvas.png",
+      "sha256": "4d6fb3c9c3259b39c90df37953272ec05154f028c58028abfcf2b1bd3b688b81",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-NN-03",
+      "archivo": "figM3-NN-03_busqueda.png",
+      "sha256": "7c1dade162efa5f01c325ac3d702ddb5c41662ec4aee843872156b9faddb0841",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-FIN-01",
+      "archivo": "figM3-FIN-01_comparacion.png",
+      "sha256": "4681fd2853e422af8ec760edf5e19496826089085c80350cbe672c9e3f356853",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-FIN-02",
+      "archivo": "figM3-FIN-02_variabilidad.png",
+      "sha256": "6709988a2e448e1658aaa31963b55b83205d309e6b684ec3f4a9813b5156f089",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-AS-01",
+      "archivo": "figM3-AS-01_segmentos.png",
+      "sha256": "57cb4873ef32d798343c987e0596a0108f7270308f76ff7e572c40143bf4a4e0",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-AS-02",
+      "archivo": "figM3-AS-02_exposicion.png",
+      "sha256": "3bd959f1fe7cfd5333cdc77546272bbd3e5150f095588ce894045de034524266",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-AS-03",
+      "archivo": "figM3-AS-03_campana.png",
+      "sha256": "a2b3d216e7d56d6fa63b086abf1680deb1421751320177731c6572219a518e77",
+      "estado": "incluido_para_revision",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso"
+    },
+    {
+      "id": "M3-AS-04",
+      "archivo": "figM3-AS-04_embeddings.png",
+      "sha256": "69b01d0fb6880dda68dfaa49b42e9cde90f571a7349f20e2007c5a238344d99e",
+      "estado": "excluido",
+      "clasificacion": "recurso original no se modifica; copia derivada no implica permiso",
+      "motivo": "proyección de vectores aprendidos; distribución pendiente"
+    }
+  ],
+  "M1_marcadores_pendientes": [],
+  "caceria_local": {
+    "respaldados": {
+      "M1": 0,
+      "M2": 5,
+      "M3": 3
+    },
+    "evidencia_incompleta": {
+      "M1": 3,
+      "M2": 5,
+      "M3": 2
+    },
+    "verificacion_sin_hallazgo": {
+      "M1": 1,
+      "M2": 0,
+      "M3": 0
+    },
+    "categorias": [
+      "Código",
+      "Conceptos",
+      "Datos del mundo real"
+    ],
+    "minimo_por_modulo": false
+  },
+  "excluidos": [
+    "cinco fichas e IDs/objetivos/scores individuales",
+    "audiencia por perfil",
+    "vectores y proyección de embeddings",
+    "prompts literales y exportación histórica",
+    "fotografías y Grad-CAM por caso",
+    "rutas personales/credenciales",
+    "pesos/datos originales"
+  ],
+  "recepcion_academica_pendiente": [
+    "M3-15 fichas completas por canal permitido",
+    "M3-19 proyección local, revisión de distribución",
+    "literales IA y cobertura M1"
+  ],
+  "publicado": false,
+  "permiso_redistribucion_confirmado": false,
+  "codigo_cientifico_ejecutado": false
+}

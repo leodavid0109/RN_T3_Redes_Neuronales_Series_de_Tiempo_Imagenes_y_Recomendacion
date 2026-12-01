@@ -1,0 +1,35 @@
+---
+title: "Redes neuronales para demanda, conducción y recomendación"
+subtitle: "Copia del equipo para revisión; sin publicación"
+lang: es-ES
+bibliography: referencias.bib
+csl: estilos/apa.csl
+link-citations: true
+execute:
+  enabled: false
+---
+
+{{< include secciones/00_alcance.md >}}
+
+{{< include secciones/01_comun.md >}}
+
+{{< include secciones/02_m1.md >}}
+
+{{< include secciones/03_m2.md >}}
+
+{{< include secciones/04_m3.md >}}
+
+{{< include secciones/05_etica.md >}}
+
+{{< include secciones/06_ia.md >}}
+
+{{< include secciones/07_caceria.md >}}
+
+{{< include secciones/08_trazabilidad_m3.md >}}
+
+{{< include secciones/09_revision.md >}}
+
+# Referencias
+
+::: {#refs}
+:::

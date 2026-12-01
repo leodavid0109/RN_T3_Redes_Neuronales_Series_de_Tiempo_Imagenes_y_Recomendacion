@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-01",
+  "metodo": "Navegador local mediante interfaz, mismo equipo",
+  "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+  "viewport_ancho_px": 1280,
+  "imagenes_presentes": 41,
+  "imagenes_cargadas": 41,
+  "desbordamiento_horizontal": false,
+  "muestras_revisadas": [
+    "Portada e índice",
+    "Tabla M1-T05: GRU y presupuesto del informe final de A",
+    "Figura M2-F02: exclusión de fotografía explicada",
+    "M3: segmentos y límites de muestra",
+    "Bibliografía APA con sangría francesa y enlaces"
+  ],
+  "capturas": "Observadas en la sesión; no guardadas como archivos",
+  "limitaciones": [
+    "Muestreo visual, no revisión científica integral",
+    "Sin validación de permisos de distribución",
+    "No prueba en otra máquina"
+  ],
+  "publicado": false
+}
