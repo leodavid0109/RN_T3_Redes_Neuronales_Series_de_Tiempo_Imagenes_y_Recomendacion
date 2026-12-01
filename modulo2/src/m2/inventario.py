@@ -27,15 +27,7 @@ from tqdm import tqdm
 from .imagenes import EXTENSIONES, abrir_rgb, orientacion_exif
 from .utils import resolve
 
-# Orden fijo de clases (índice = etiqueta numérica en todo el módulo)
-CLASES = ["conduccion_segura", "giro", "escribir_telefono", "hablar_telefono", "otros"]
-NOMBRES = {
-    "conduccion_segura": "Conducción segura",
-    "giro": "Giro",
-    "escribir_telefono": "Escribir en el teléfono",
-    "hablar_telefono": "Hablar por teléfono",
-    "otros": "Otros riesgosos",
-}
+from .clases import CLASES, NOMBRES  # noqa: E402  (reexportadas)
 
 
 def clase_de_carpeta(ruta: Path, raiz: Path, alias: dict[str, str]) -> str | None:

@@ -1,0 +1,11 @@
+# Propuesta para Community Cloud Linux x86_64 / CPython 3.14, pendiente de instalación Linux.
+# Windows usa requirements-app-cpu.lock.txt; no sustituir ese lock por este archivo.
+-c constraints-app-cpu.txt
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl#sha256=f8481ea9088e4e5b81178a75aabdbb658bde8639bc1a15fd5d8f930abc966735
+torchvision @ https://download-r2.pytorch.org/whl/cpu/torchvision-0.26.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl#sha256=78e88d0a57bfadcd17042aa92fe4dd1059e48fcaa2e54a10ac7f438c2eca10d5
+streamlit==1.67.0
+numpy==2.5.3
+pandas==3.0.5
+pillow==12.3.0
+# Instala exclusivamente los paquetes declarados, sin incluir datos/pesos M3.
+-e .

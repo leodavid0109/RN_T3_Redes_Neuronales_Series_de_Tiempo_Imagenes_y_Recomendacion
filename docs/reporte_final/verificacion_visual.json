@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-01",
+  "metodo": "Muestras visuales en navegador local, mismo equipo",
+  "imagenes_cargadas": 48,
+  "desbordamiento_horizontal": false,
+  "partes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "muestras_adicionales": [
+    "BCE ponderada M3",
+    "GRU M1",
+    "interpretabilidad M2",
+    "PCA M3",
+    "tablas",
+    "APA",
+    "fichas"
+  ],
+  "cambios_finales": "Tres ajustes de texto (embedding sin sesgo, fuente IA M1 y entornos distintos H2-3) comprobados estáticamente; mismos recursos y estructura",
+  "capturas": "Observadas en sesión; no guardadas como imágenes para distribución",
+  "revision_usuario": "pendiente; checklist no marcado",
+  "aprobacion_cientifica": false,
+  "publicado": false,
+  "html_sha256_revisado_visualmente": "a3778d31243eb9335c25fffbe9d07ced42092b56d74721cbdd39dfb4416818eb",
+  "html_sha256_actual": "e5751989399ae0d62fbcc093a709fecb902e29aff04fbc35b5fe3590400ce054",
+  "limitacion": "Reapertura file: bloqueada por política del navegador. No se intentó eludirla. La revisión de doce partes fue sobre la versión servida localmente anterior a esos tres ajustes."
+}

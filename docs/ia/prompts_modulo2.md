@@ -1,6 +1,6 @@
 # Uso de inteligencia artificial — Módulo 2
 
-**Herramienta:** Claude (Anthropic), usado como asistente de programación y análisis desde la aplicación de escritorio, con acceso de lectura y escritura a la carpeta del repositorio y acceso de lectura a la carpeta de datos (`C:/datos`). La IA no ejecutó entrenamientos en la GPU: escribió y probó el código en su propio entorno (con datos sintéticos o con archivos derivados de los reales), y la Persona B lo ejecutó en su máquina y le devolvió las salidas.
+**Herramienta:** Claude (Anthropic), usado como asistente de programación y análisis desde la aplicación de escritorio, con acceso de lectura y escritura a la carpeta del repositorio y acceso de lectura a la carpeta de datos (`C:/datos`). La IA no ejecutó entrenamientos en la GPU: escribió y probó el código en su propio entorno (con datos sintéticos o con archivos derivados de los reales), y Sebastian Estrada Villa lo ejecutó en su máquina y le devolvió las salidas.
 
 Los prompts se presentan editados para mayor claridad, con fines educativos.
 
@@ -10,7 +10,7 @@ Los prompts se presentan editados para mayor claridad, con fines educativos.
 
 | # | Fecha | Prompt | Resultado de la IA | Impacto en el trabajo |
 |---|---|---|---|---|
-| 1 | 2026-11-25 | Con base en la distribución de trabajo aprobada (rol de Persona B: Módulo 2, fundamentación matemática común y marco de ética), elaborar una hoja de ruta técnica con las tareas, los métodos y los entregables de cada etapa. | Guía de trabajo por etapas (datos, partición sin fuga, modelos, evaluación, preguntas de negocio, matemática, ética). | Sirvió de plan. Una de sus recomendaciones («giro» sin alerta) resultó incorrecta (H2-7). |
+| 1 | 2026-11-25 | Con base en la distribución de trabajo aprobada (rol de Sebastian Estrada Villa: Módulo 2, fundamentación matemática común y marco de ética), elaborar una hoja de ruta técnica con las tareas, los métodos y los entregables de cada etapa. | Guía de trabajo por etapas (datos, partición sin fuga, modelos, evaluación, preguntas de negocio, matemática, ética). | Sirvió de plan. Una de sus recomendaciones («giro» sin alerta) resultó incorrecta (H2-7). |
 | 2 | 2026-11-25 | Configurar el proyecto para entrenar en la GPU local por reproducibilidad, conectar la carpeta del repositorio e implementar el primer bloque del flujo de datos (inventario, detección de duplicados y partición). | Código de `inventario.py`, `duplicados.py` y `particion.py`, con determinismo y semillas fijas; pruebas con datos sintéticos. | La verificación de fuga incluida en el código detectó un error del propio código (H2-1). |
 | 3 | 2026-11-25 | Mantener una bitácora técnica del Módulo 2, actualizada en cada paso, que se pueda anexar sin cambios a la documentación del equipo. | `docs/registro/registro_modulo2.md`. | Fuente principal para redactar `modulo_2.md`. |
 | 4 | 2026-11-25 | Indicar el comando de instalación de PyTorch compatible con la RTX 5060 (arquitectura Blackwell). | Comando con el índice CUDA 12.8; aviso de que la información consultada en la web podía estar desactualizada. | La consulta web devolvió una versión desactualizada (H2-3). |
@@ -50,7 +50,7 @@ Los prompts se presentan editados para mayor claridad, con fines educativos.
 - información técnica desactualizada (H2-3).
 Dos de ellos (H2-1 y H2-8) habrían producido fuga de información y métricas infladas sin que el programa fallara.
 
-**Qué verificó la Persona B.**
+**Qué verificó Sebastian Estrada Villa.**
 - Ejecutó todo el código en su máquina y comparó los resultados con los de la IA (la partición coincidió exactamente).
 - Tomó las decisiones de diseño con consecuencias (partición, tratamiento de «giro»).
 - Revisó las figuras.

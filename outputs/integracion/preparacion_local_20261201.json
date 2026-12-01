@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-01",
+  "python": "3.14.7",
+  "sistema": "Windows",
+  "arquitectura": "AMD64",
+  "versiones": {
+    "streamlit": "1.67.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pillow": "12.3.0",
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu"
+  },
+  "CPU": true,
+  "M1_API": false,
+  "M2_recursos": [
+    {
+      "archivo": "modulo2/models/transfer_final.pt",
+      "presente": true
+    },
+    {
+      "archivo": "modulo2/resultados/evaluacion.json",
+      "presente": true
+    }
+  ],
+  "M3_recursos": [
+    {
+      "archivo": "modulo3/data/processed/protocolo_v1/catalogo.csv",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/data/processed/protocolo_v1/train.csv",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/models/neuronal_v1/entradas.json",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/models/neuronal_v1/seleccion_final.json",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/models/neuronal_v1/semillas/s00.pt",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/models/referencias_v1/item_knn.json",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/models/referencias_v1/popularidad.json",
+      "estado": "verificado"
+    },
+    {
+      "archivo": "modulo3/serving/usuarios.json",
+      "estado": "verificado"
+    }
+  ],
+  "M3_recursos_completos": true,
+  "loopback_local": true,
+  "config_alojamiento_activada": false,
+  "Linux_instalacion_validada": false,
+  "Cloud_validado": false,
+  "entrenamiento": false,
+  "evaluacion_final": false,
+  "predicciones_calculadas": false,
+  "secreto_versionado": false,
+  "despliegue": false
+}

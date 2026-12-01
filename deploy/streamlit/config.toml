@@ -1,0 +1,20 @@
+# CONFIGURACIÓN PREPARADA PARA ALOJAMIENTO; NO ACTIVADA EN LOCAL.
+# Al autorizar despliegue: conciliar con .streamlit/config.toml o variables del servidor.
+[server]
+address = "0.0.0.0"
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#16756A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6F5"
+textColor = "#20332F"
+font = "sans serif"

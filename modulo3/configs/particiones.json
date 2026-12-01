@@ -1,0 +1,27 @@
+{
+  "version_protocolo": "m3-presencia-grupo-v1",
+  "adopcion": "Decisión experimental autorizada por el usuario para esta fase; no atribuye acuerdos a A/B.",
+  "unidad": "grupo_descriptivo_exacto",
+  "fuente": "historial",
+  "senal": "presencia",
+  "objetivo": "recuperacion_offline_antecedentes_retenidos",
+  "semilla": 42,
+  "seleccion": "orden SHA256 de [semilla,namespace,identificador]; estratos por destinos distintos; restos mayores con desempate por estrato ascendente",
+  "cold_fraccion_activos": 0.20,
+  "cold_dev_fraccion_cold": 0.50,
+  "warm_dev_fraccion_elegibles": 0.50,
+  "warm_min_destinos": 2,
+  "warm_min_candidatos": 3,
+  "K": [1, 2],
+  "criterio_seleccion": "NDCG@1 warm-dev; con un objetivo equivale a acierto@1",
+  "config_inventario": "configs/inventario.json",
+  "salida": "data/processed/protocolo_v1",
+  "sensibilidad": {
+    "habilitada": false,
+    "fuente": "historial",
+    "regla": "todas_ExperienceRating_ge_umbral",
+    "umbral": 4,
+    "minimo_grupos_relevantes": 2,
+    "nota": "Solo registrada, no ejecutada como otro experimento. Requiere cohortes y manifiesto propios, sin mezclar con el principal."
+  }
+}

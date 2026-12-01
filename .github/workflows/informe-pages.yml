@@ -1,0 +1,39 @@
+name: Publicar informe en GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: informe-pages
+  cancel-in-progress: false
+
+jobs:
+  verificar-y-preparar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener el repositorio
+        uses: actions/checkout@v7
+      - name: Verificar el informe compilado
+        run: python3 tools/reporte/revisar_editorial.py --solo-sitio
+      - name: Preparar GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Preparar únicamente el informe de lectura
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs/informe/sitio
+
+  publicar:
+    needs: verificar-y-preparar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacion.outputs.page_url }}
+    steps:
+      - name: Publicar el informe
+        id: publicacion
+        uses: actions/deploy-pages@v4

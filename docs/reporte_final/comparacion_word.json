@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-01",
+  "Word": [
+    {
+      "archivo": "Informe_Sebastian_Estrada_Villa.docx",
+      "bytes": 3186780,
+      "sha256": "5e699472540083c69046896823e3f4fa98ccf785b82604071187990a0e257c57",
+      "parrafos": 1590,
+      "ecuaciones_OMML": 112,
+      "tablas": 40,
+      "imagenes_paquete": 18,
+      "matematica_comun": true,
+      "marco_etico": true
+    },
+    {
+      "archivo": "Informe_Modulo2.docx",
+      "bytes": 3178035,
+      "sha256": "26942fe8ec82581082ccec80d9864cbef8f45384b159c4f09fe8d10be4282ca5",
+      "parrafos": 1487,
+      "ecuaciones_OMML": 33,
+      "tablas": 38,
+      "imagenes_paquete": 18,
+      "matematica_comun": false,
+      "marco_etico": false
+    }
+  ],
+  "ampliado_igual_commit_1589543": true,
+  "imagenes_mismas": true,
+  "ecuaciones_reducido_contenidas": true,
+  "fuentes_originales_modificadas": false,
+  "B_candidatos_seis_rotulos": {
+    "H2-1": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-2": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-3": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-4": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-5": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-6": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-7": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-8": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-9": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "H2-10": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "literalidad_B": "Prompts declarados editados; rótulos no prueban literalidad",
+  "M3_contraste": {
+    "arquitectura": "13→4→1",
+    "parametros": 2137,
+    "salida": "logit",
+    "dropout": 0,
+    "denominador_BCE": 1104,
+    "representante": 0,
+    "semillas": 30
+  },
+  "M3_config_sha256": "36fbb7983c84724f4280920383e8843045ac99ecd88ea5022b49f9fd1577b9b6",
+  "entrenamiento": false,
+  "evaluacion": false
+}

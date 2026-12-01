@@ -1,0 +1,16 @@
+{
+  "version": "m3-cold-v1",
+  "protocolo_sha256": "02f7318fde7dbcb5231dbb665c11e48d5a084f623ad1029126b9ebc79eb61435",
+  "cohorte": "cold_dev",
+  "K": [1, 2],
+  "estrategias": ["popularidad", "uniforme"],
+  "semilla_uniforme": 20261130,
+  "algoritmo_uniforme": "Random_SHA256_namespace_semilla_usuario_shuffle_candidatos_ordenados_v1",
+  "criterio": "NDCG@1 cold-dev",
+  "desempate": "popularidad",
+  "errores": "rechazar_evaluacion_completa_sin_descartar_usuarios_ni_rellenar_rankings",
+  "esperados": {"pares_train": 552, "usuarios_train": 514, "grupos": 5, "usuarios_cold_dev": 64},
+  "representante_neuronal": 0,
+  "resultados": "resultados/cold_v1",
+  "plan_final": "configs/evaluacion_final.json"
+}

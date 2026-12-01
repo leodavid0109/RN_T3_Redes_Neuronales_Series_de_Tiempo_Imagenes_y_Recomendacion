@@ -1,6 +1,6 @@
 # Módulo 2 — Clasificación de conducción distractiva
 
-Responsable: Persona B. Registro detallado de decisiones: [`docs/registro/registro_modulo2.md`](../docs/registro/registro_modulo2.md).
+Responsable: Sebastian Estrada Villa. Registro detallado de decisiones: [`docs/registro/registro_modulo2.md`](../docs/registro/registro_modulo2.md).
 
 ## Datos
 

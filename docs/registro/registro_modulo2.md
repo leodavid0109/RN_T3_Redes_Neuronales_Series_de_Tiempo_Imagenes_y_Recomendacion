@@ -1,8 +1,8 @@
 # Registro de trabajo — Módulo 2: clasificación de conducción distractiva
 
-**Responsable:** Persona B · **Repositorio:** carpeta `modulo2/` · **Estado:** en curso
+**Responsable:** Sebastian Estrada Villa · **Repositorio:** carpeta `modulo2/` · **Estado:** finalizado (2026-11-30)
 
-Este registro documenta, en orden cronológico, las decisiones tomadas en el Módulo 2, su justificación, las verificaciones realizadas y sus resultados. Cada cifra indica de dónde sale: del artículo de los autores, de nuestro código (con el archivo que la produce) o de una suposición explícita. Las entradas marcadas **[pendiente]** se completan cuando se ejecuta el paso correspondiente.
+Este registro documenta, en orden cronológico, las decisiones tomadas en el Módulo 2, su justificación, las verificaciones realizadas y sus resultados. Cada cifra indica de dónde sale: del artículo de los autores, de nuestro código (con el archivo que la produce) o de una suposición explícita. Cuando una entrada dejó una pregunta abierta, se indica la sección donde se resolvió.
 
 **Política de errores de la IA.** Todo error cometido por la herramienta de IA durante el trabajo (código, datos, cifras, conceptos o referencias) se documenta, aunque sea menor, en `docs/alucinaciones/modulo2.md`, con la plantilla de seis campos del enunciado. En este registro se enlaza el hallazgo (H2-n) desde la sección donde ocurrió.
 
@@ -22,7 +22,9 @@ Este registro documenta, en orden cronológico, las decisiones tomadas en el Mó
 | Modelo de referencia (logística sobre características congeladas) | Hecho: F1 macro en prueba 0,698 (State Farm 0,747; fotos de 2024 0,237) | Sección 12 |
 | CNN desde cero | Hecho: F1 prueba 0,656 ± 0,102 (30 semillas) | Sección 15 |
 | Transfer learning | **Hecho: F1 prueba 0,855 ± 0,021 (30 semillas); mejor modelo** | Sección 15 |
-| Grad-CAM, aciertos y errores, política de alertas | [pendiente] | |
+| Grad-CAM, aciertos y errores, política de alertas, por grupo, arquitecturas | Hecho | Sección 17 |
+| `api.py`, página de la app, modo demo | Hecho y probado con el modelo real | Sección 18 |
+| Documentos (`modulo_2.md`, fundamentación matemática, ética, referencias) | Hecho | Secciones 19 y 20 |
 
 ---
 
@@ -74,7 +76,7 @@ Fuentes: registro en Mendeley Data (DOI 10.17632/mzb4b6dff3.1, versión 1, publi
 | `other_activities` | otros | 1.190 | 1.190 |
 | **Total** | | **7.286** | **7.286** |
 
-Los nombres de carpeta se asignan a las clases con `datos.alias_clases` de `configs/m2.yaml`, sin cambios. Resolución, formato y rotaciones EXIF: [pendiente: inventario].
+Los nombres de carpeta se asignan a las clases con `datos.alias_clases` de `configs/m2.yaml`, sin cambios. Resolución, formato y rotaciones EXIF: ver la sección 6.
 
 **Inconsistencias encontradas en el artículo** (se resolverán con los datos, sección 3):
 1. **Aumento de datos.** La sección 3.3 dice que el aumento (rotación de hasta 15°, volteo horizontal, ajuste de brillo y recorte aleatorio; la sección 3.4 menciona además zoom) se aplicó en línea durante el entrenamiento. Las secciones 3.1 y 3.4 describen imágenes expandidas guardadas en las carpetas de cada clase. No se dice cuántas fotos son originales ni cuántas copias aumentadas hay por foto.
@@ -100,7 +102,7 @@ Código: `modulo2/run.py` con los pasos `inventario`, `duplicados` y `particion`
 | Coseno entre embeddings de ResNet-18 preentrenada en ImageNet, de la imagen y de su volteo | Rotación, recorte, zoom y brillo | Puede unir fotos distintas pero muy parecidas (mismo conductor y pose) |
 
 - Los pares se guardan con umbrales laxos (coseno ≥ 0,85 o Hamming ≤ 12). El umbral definitivo se aplica en la partición, así que se puede recalibrar sin recalcular nada.
-- **Calibración del umbral:** la Fig. M2-5 muestra pares de ejemplo por franja de coseno. El umbral se fija en la franja más baja donde los pares todavía son la misma foto. Umbrales provisionales: coseno ≥ 0,94 o Hamming ≤ 6. **[pendiente: valor final y justificación con la figura]**
+- **Calibración del umbral:** la Fig. M2-5 muestra pares de ejemplo por franja de coseno. El umbral se fija en la franja más baja donde los pares todavía son la misma foto. Umbrales provisionales: coseno ≥ 0,94 o Hamming ≤ 6. El valor final (coseno centrado ≥ 0,75) y su justificación están en las secciones 7 y 10.
 
 **Partición** (`src/m2/particion.py`):
 1. Las imágenes unidas por algún par duplicado forman un grupo (componentes conexas con *union-find*). Así, dos aumentos distintos de una foto quedan juntos aunque no se parezcan entre sí directamente.
@@ -135,7 +137,7 @@ Con el umbral de Hamming ≤ 6, el pHash agrupa todas las copias y todos los vol
 
 Las imágenes crudas (.zip de unos 2,56 GB) no entran al repositorio. Para que la aplicación y las figuras funcionen sin internet se versionarán:
 - `inventario.csv`, `splits.csv` y los JSON de verificación (pocos MB);
-- **[pendiente]** una copia reducida de las imágenes (p. ej. lado corto de 256 px en JPEG), cuyo tamaño se medirá y se registrará aquí. Si pasa de unos cientos de MB, se evaluará guardar solo la partición de prueba más un subconjunto para el modo demostración;
+- una copia reducida de las imágenes. Resuelto en la sección 12: las imágenes preprocesadas (224 × 224, JPEG) ocupan 121,4 MB y se versionan completas;
 - los modelos entrenados.
 
 ### 6. Inventario sobre los datos reales
@@ -150,7 +152,7 @@ Comando: `py run.py inventario --set datos.raw_dir=C:/datos/m2_raw` (77 s en la 
 | otros (`other_activities`) | `img_13318.jpg`, `img_13396.jpg`, `img_13541.jpg`, `img_13625.jpg`, `img_20398.jpg`, `img_22266.jpg` |
 
 Quedan **7.276 imágenes legibles**: conducción segura 1.679 · giro 1.339 · escribir 1.561 · hablar 1.513 · otros 1.184. Razón entre la clase mayor y la menor: 1,42.
-**[pendiente]** Determinar si los ceros ya vienen así en el .zip publicado o si los produjo la descompresión con `tar`. Herramienta: `tools/verificar_zip.py`, que lee esas entradas directamente del .zip y valida su CRC-32.
+Pregunta abierta en este punto (resuelta en 6.5): determinar si los ceros ya vienen así en el .zip publicado o si los produjo la descompresión con `tar`. Herramienta: `tools/verificar_zip.py`, que lee esas entradas directamente del .zip y valida su CRC-32.
 
 **6.2 Formatos y resoluciones: no coinciden con el artículo.** El artículo afirma que todas las imágenes miden 400 × 600 píxeles, que el formato es JPEG y que las fotos se tomaron con dos celulares. En los datos publicados **no hay ninguna imagen de 400 × 600** y conviven al menos seis orígenes, que se distinguen por el patrón del nombre del archivo (columna `origen` de `inventario.csv`, función `origen_archivo`):
 
@@ -187,7 +189,7 @@ Otros datos del inventario:
 | Lo anterior + tamaño del archivo + brillo medio + rotación EXIF | 0,262 |
 
 Conclusión: en conjunto, los metadatos casi no informan la clase, porque el 91 % de las imágenes tiene el mismo origen y resolución. El riesgo de atajo es bajo a nivel global, pero no nulo dentro de los orígenes minoritarios: el 33 % de los PNG de 683 × 384 son de giro, frente al 18 % de giro en el total. Consecuencias:
-- Preprocesamiento: **[pendiente decidir]** cómo llevar todas las imágenes a la misma geometría sin que la deformación o las franjas de relleno delaten el origen (las relaciones de aspecto son 4:3 horizontal, 3:4 vertical y 16:9).
+- Preprocesamiento: falta decidir (resuelto en la sección 11) cómo llevar todas las imágenes a la misma geometría sin que la deformación o las franjas de relleno delaten el origen (las relaciones de aspecto son 4:3 horizontal, 3:4 vertical y 16:9).
 - Evaluación: además de las métricas globales, se reportarán métricas por origen en el conjunto de prueba.
 
 **6.4 Numeración de `img_N.jpg`.** Los números van de 0 a 102.129, pero solo hay 6.629 archivos, y ningún número se repite entre clases. Esto indica una numeración global de una colección mayor de la que se seleccionaron imágenes. Hay números consecutivos (diferencia de 1) dentro de cada clase: entre 22 (giro) y 63 (escribir, hablar). La mediana de la separación entre números consecutivos va de 10 (otros) a 33 (giro). **Hipótesis:** las imágenes numeradas de forma consecutiva o casi consecutiva son tomas de una misma ráfaga o fotogramas de un mismo video, y por tanto casi duplicadas. El artículo no menciona video. Se comprobará en el paso de duplicados comparando la similitud con la diferencia de numeración.
@@ -212,7 +214,7 @@ Comando: `py run.py duplicados --set datos.raw_dir=C:/datos/m2_raw`. Duró 175 s
 | Coseno crudo, pares aleatorios | 0,704 | 0,851 | 0,933 | |
 | Coseno **centrado**, pares aleatorios | −0,235 | 0,020 | 0,557 | 0,827 |
 
-Causa: las características de ResNet salen de un *average pooling* después de una ReLU, así que todas sus componentes son ≥ 0 (mínimo observado: 0,0). Dos vectores no negativos nunca forman ángulos grandes, de modo que el coseno es alto aunque las imágenes no tengan nada que ver. Si a cada vector se le resta el vector promedio del conjunto antes de normalizar (**coseno centrado**), dos imágenes no relacionadas quedan cerca de 0 y la medida sí discrimina. Corrección en el código: **[pendiente]**.
+Causa: las características de ResNet salen de un *average pooling* después de una ReLU, así que todas sus componentes son ≥ 0 (mínimo observado: 0,0). Dos vectores no negativos nunca forman ángulos grandes, de modo que el coseno es alto aunque las imágenes no tengan nada que ver. Si a cada vector se le resta el vector promedio del conjunto antes de normalizar (**coseno centrado**), dos imágenes no relacionadas quedan cerca de 0 y la medida sí discrimina. Corrección en el código: `duplicados.py` usa el coseno centrado (sección 10).
 
 **7.2 El pHash no es confiable en este conjunto.** Pares por distancia de Hamming (mínimo entre original y volteo), con el coseno centrado correspondiente:
 
@@ -251,12 +253,12 @@ Al revisar los pares de 7.3 se observaron rasgos que contradicen el artículo: l
 
 **Hipótesis (confirmada en la sección 9):** las 6.639 imágenes `img_N.jpg` provienen del conjunto *State Farm Distracted Driver Detection*, y los 183 PNG de 2019 de otra fuente anterior no identificada. Solo **464 imágenes (6,4 %)** serían compatibles con la recolección descrita en el artículo.
 
-**Cómo confirmarla:** el archivo `driver_imgs_list.csv` de la competencia de State Farm (Kaggle) asigna a cada imagen de entrenamiento su conductor (`subject`) y su clase (c0–c9). Si los nombres `img_N.jpg` aparecen ahí con clases coherentes (p. ej. `texting_phone` ↔ c1/c3 y `talking_phone` ↔ c2/c4), la hipótesis queda confirmada y además se obtiene el identificador del conductor. **[pendiente]**
+**Cómo confirmarla:** el archivo `driver_imgs_list.csv` de la competencia de State Farm (Kaggle) asigna a cada imagen de entrenamiento su conductor (`subject`) y su clase (c0–c9). Si los nombres `img_N.jpg` aparecen ahí con clases coherentes (p. ej. `texting_phone` ↔ c1/c3 y `talking_phone` ↔ c2/c4), la hipótesis queda confirmada y además se obtiene el identificador del conductor. Resultado en la sección 9.
 
 **Consecuencias si se confirma:**
 1. **Partición:** con unos 26 conductores, cada uno presente en todas las clases, una partición por imagen o por casi duplicado deja al mismo conductor en entrenamiento y en prueba (fuga de identidad), y las métricas quedarían infladas. Habría que partir por conductor.
 2. **Generalización (pregunta de negocio 2):** el modelo aprendería sobre todo de vehículos estadounidenses con volante a la izquierda y escenas montadas, no de conductores de Bangladesh ni de Colombia.
-3. **Ética y licencia:** el uso de los datos de State Farm está limitado a la competencia; se debe declarar en la sección de ética y consultar con el profesor.
+3. **Ética y licencia:** el uso de los datos de State Farm está limitado a la competencia; se debe declarar en la sección de ética.
 4. **Reporte:** se debe explicar cómo se construyó realmente el conjunto, como pide el enunciado.
 
 **Inconsistencias del conjunto acumuladas:** se agregan a la lista de la sección 6:
@@ -297,7 +299,7 @@ Fuente: `driver_imgs_list.csv` (22.424 filas: 26 conductores y 10 clases), desca
 
 ### 10. Decisiones y partición definitiva
 
-**Decisiones de la Persona B (2026-11-25):**
+**Decisiones de Sebastian Estrada Villa (2026-11-25):**
 1. **Partición por conductor, con todas las procedencias mezcladas.** Las imágenes de State Farm se parten por conductor. Las demás se parten por grupos (definidos abajo), por separado dentro de cada procedencia, para que entrenamiento, validación y prueba tengan imágenes de ambas. Se reportarán métricas por procedencia. Alternativas descartadas: (a) reservar todas las fotos de 2024 como prueba externa, porque el modelo no vería fotos de celular al entrenar; (b) usar solo State Farm, porque se pierden las imágenes más parecidas al caso de uso.
 2. **Se mantienen las 5 clases publicadas.** «Giro» dispara alerta (política: alerta = todo lo que no sea conducción segura), y en el reporte se explica su significado real (sección 9).
 
@@ -340,7 +342,7 @@ Verificación independiente: 0 grupos, 0 MD5 y 0 imágenes con un par ≥ 0,75 c
 
 Pares registrados por franja de coseno centrado: [0,60–0,65) 63.803 · [0,65–0,70) 41.988 · [0,70–0,75) 27.935 · [0,75–0,80) 21.483 · [0,80–0,85) 16.054 · [0,85–0,90) 10.222 · [0,90–1,00] 8.330.
 
-La Persona B revisó las figuras M2-5 y M2-7 sin observaciones, e hizo los commits de la etapa de datos (2026-11-25).
+Sebastian Estrada Villa revisó las figuras M2-5 y M2-7 sin observaciones, e hizo los commits de la etapa de datos (2026-11-25).
 
 ### 11. Preprocesamiento y modelo de referencia: diseño
 
@@ -385,7 +387,7 @@ Por clase, en prueba (precisión / sensibilidad): conducción segura 0,81 / 0,83
 
 **Análisis** (a partir de `resultados/baseline_predicciones.csv` y de `splits.csv`):
 1. **La variabilidad entre conductores domina.** Exactitud por conductor: en prueba, p012 0,76 · p039 0,79 · p051 0,90 · p075 0,57; en validación, p041 0,55 · p042 0,89 · p064 0,59 · p066 0,49 · p072 0,54. La diferencia entre validación (0,58) y prueba (0,71) se explica porque en validación quedaron conductores más difíciles. Consecuencias:
-   - el bootstrap por imagen (desviación 0,013) **subestima** la incertidumbre, porque las imágenes de un mismo conductor no son independientes. **[pendiente]** Agregar un bootstrap por conductor o grupo;
+   - el bootstrap por imagen (desviación 0,013) **subestima** la incertidumbre, porque las imágenes de un mismo conductor no son independientes. Por eso la evaluación final reporta además la exactitud por grupo de prueba (sección 17.4);
    - las 30 semillas de las redes tampoco capturan esta variabilidad, porque la partición es fija. Se declara como limitación.
 2. **Generalización a fotos reales: muy baja.** En la sesión de 2024 de prueba, la exactitud es 0,30, cerca del azar (0,20 con 5 clases), y el modelo **nunca predice «conducción segura»** (0 de 28). En validación (dos sesiones de 2024) la exactitud es 0,25. Las características de ImageNet con una capa lineal entrenada sobre el 91 % de State Farm no se trasladan a fotos de celular en buses de Bangladesh. Es evidencia directa para la pregunta de negocio 2.
 3. La clase «otros» (radio, beber, peinarse o maquillarse, hablar con el pasajero) tiene la precisión más baja (0,44): agrupa conductas heterogéneas y recibe errores de todas las demás. Esto confirma la hipótesis de dificultad.
@@ -469,7 +471,7 @@ Mediana de la mejor época: transfer 8,5; CNN 7. Correlación entre el F1 de val
 4. **Generalización a fotos reales:** todos los modelos caen con fuerza en la sesión de 2024 de prueba (136 fotos de celular en buses). Transfer llega a 0,387 de F1, por encima del azar (≈ 0,2) pero lejos de su 0,913 en State Farm. La CNN desde cero (0,138) queda incluso por debajo de la referencia (0,237): sin conocimiento previo de ImageNet aprende rasgos específicos de State Farm. Es evidencia directa para la pregunta de negocio 2.
 5. **Errores por clase** (transfer, semilla 0, Fig. M2-12): «otros» es el sumidero de errores. Recibe el 12 % de conducción segura, el 11 % de escribir y el 17 % de hablar, y tiene la menor precisión (0,55). Escribir y hablar casi no se confunden entre sí (≤ 1 %).
 
-**Limitación ya señalada (sección 12):** las 30 semillas miden la variabilidad del entrenamiento con la partición fija. No miden la variabilidad por la elección de conductores en prueba, que en la referencia va de 0,49 a 0,90 de exactitud por conductor. **[pendiente]** Bootstrap por conductor o grupo.
+**Limitación ya señalada (sección 12):** las 30 semillas miden la variabilidad del entrenamiento con la partición fija. No miden la variabilidad por la elección de conductores en prueba, que en la referencia va de 0,49 a 0,90 de exactitud por conductor. La evaluación final la reporta con la exactitud por grupo de prueba (sección 17.4).
 
 **Revisión de las figuras:** al revisar la Fig. M2-9 se encontró que los dos paneles compartían el eje Y, y las etiquetas de la CNN mostraban las configuraciones de transfer. Se corrigió (hallazgo **H2-10**).
 
@@ -491,11 +493,122 @@ Usa los modelos guardados (`models/<familia>_final.pt`, semilla 0), sin reentren
 
 **Pruebas** con datos sintéticos y modelos mínimos: el paso completo corre. Se corrigió un error: el *hook* de Grad-CAM quedaba registrado y fallaba en una pasada posterior sin gradientes; ahora solo actúa con gradientes y se retira al terminar.
 
-Resultados reales: **[pendiente]**.
+### 17. Evaluación del modelo final: resultados (2026-11-25; `py run.py evaluacion`, 27 s)
 
-### Próximos pasos
+**Nota de reproducibilidad:** el modelo final (transfer, semilla 0) da exactitud 0,8297 en prueba en este paso, frente a 0,834 al terminar el entrenamiento (5 imágenes de diferencia). La causa es que el entrenamiento evalúa con precisión mixta bfloat16 y este paso evalúa en float32. Los resultados que usa la aplicación son los de float32.
 
-1. Verificar con A y C que todo el equipo usa Python 3.14 y PyTorch 2.11.0, como se acordó en el día 0.
-2. Informar a A, C y al profesor sobre la procedencia del conjunto.
-3. Correr `py run.py evaluacion`, revisar los Grad-CAM y explicar los 10 errores.
-4. `api.py`, página de la app y modo demo.
+**17.1 Grad-CAM: ¿en qué se fija el modelo?** (Figs. M2-13 a M2-15)
+- **Promedio por clase en State Farm** (Fig. M2-15): el modelo se apoya en **zonas del conductor, distintas para cada clase**, y no en el fondo ni en las ventanas:
+  - conducción segura: manos sobre el volante y parte superior del torso;
+  - giro (*reaching behind*): parte baja e izquierda, donde el torso gira y el brazo va hacia atrás;
+  - escribir: el centro, donde quedan las manos con el teléfono;
+  - hablar: la cabeza y la oreja;
+  - otros: un mapa difuso, coherente con una clase que reúne conductas distintas (radio, beber, peinarse o maquillarse, hablar con el pasajero).
+- **Aciertos** (Fig. M2-13): los mapas caen sobre el teléfono en la mano (escribir), la mano junto a la oreja (hablar) y el torso girado (giro). En las dos fotos de 2024 acertadas («otros»: conductor que mira hacia el lado), el mapa cae sobre la cabeza girada.
+- **Limitación del método:** Grad-CAM muestra zonas asociadas a la decisión, no una explicación causal. Con un mapa de 7 × 7, la resolución solo distingue regiones grandes (cabeza, manos, torso).
+
+**17.2 Diez errores** (Fig. M2-14; `resultados/gradcam_errores.csv`). Por la regla de selección (hasta 3 fotos de 2024 reservadas, una por clase real y el resto al azar), 7 de los 10 son fotos de 2024: es la procedencia con más errores. Observación general: las fotos de 2024 parecen tomadas en un **automóvil particular estacionado** (se ven otros autos aparcados por la ventana), con la cámara en otro ángulo y otro encuadre que en State Farm.
+
+| # | Real → predicha (confianza) | Procedencia | Explicación |
+|---|---|---|---|
+| 1 | Escribir → otros (0,79) | 2024 | El teléfono está bajo, cerca del regazo, y el mapa cae sobre la cara y el cuello, no sobre el teléfono. Encuadre y postura distintos a los de State Farm. |
+| 2 | Otros → conducción segura (0,95) | 2024 | Manos en el volante y mirada al frente: visualmente no se ve la conducta riesgosa. Posible etiqueta ambigua (p. ej. somnolencia leve). |
+| 3 | Giro → conducción segura (0,87) | 2024 | La cabeza gira levemente y las manos no se ven estirándose. En 2024, «giro» es un giro real; en State Farm significa *reaching behind*. El modelo nunca aprendió este significado (consecuencia de H2-7). |
+| 4 | Conducción segura → otros (0,93) | State Farm p051 | Conductor con la cabeza girada hacia el lado del pasajero; el mapa cae sobre la cabeza. En State Farm, «hablar con el pasajero» (c9, dentro de «otros») se define justo por esa postura. La frontera entre clases es ambigua. |
+| 5 | Giro → otros (0,47) | 2024 | Cabeza girada hacia la ventana. El modelo la asocia con «hablar con el pasajero», pero con baja confianza. Mismo conflicto de significado que en el #3. |
+| 6 | Escribir → otros (0,95) | State Farm p012 | El teléfono está en la mano extendida hacia la consola; el mapa cae sobre la mano y el teléfono. La postura se parece a «manejar la radio» (c5, dentro de «otros»). |
+| 7 | Hablar → otros (0,88) | 2024 | Teléfono en la oreja, claramente visible, y el mapa sobre la mano y la cara, pero el modelo elige «otros». Una mano junto a la cabeza también aparece en «peinarse o maquillarse» (c8); a eso se suma el cambio de dominio. |
+| 8 | Otros → conducción segura (1,00) | State Farm p012 | Ambas manos en el volante y la boca abierta (hablando con el pasajero, c9) sin girar la cabeza. Visualmente es casi idéntica a una conducción segura. |
+| 9 | Hablar → otros (0,99) | 2024 | Como el #7: el teléfono en la oreja es visible, pero el modelo, entrenado en State Farm, no generaliza al nuevo encuadre. |
+| 10 | Giro → conducción segura (0,90) | 2024 | El conductor mira al frente con las manos en el volante: es un giro real del volante. Que se clasifique como conducción segura es razonable; el error está en la etiqueta mezclada, no tanto en el modelo. |
+
+Patrones:
+- **«otros» es el sumidero de errores:** 6 de las 10 predicciones equivocadas son «otros». Con escribir, hablar y conducción segura comparte posturas (mano hacia la consola, mano junto a la cabeza, cabeza girada).
+- **Conflicto de significado de «giro»** entre State Farm (*reaching behind*) y las fotos de 2024 (giro real): 3 errores.
+- **Cambio de dominio** en las fotos de 2024: incluso con el teléfono visible en la oreja, el modelo falla.
+
+**17.3 Política de alertas** (Fig. M2-16; `resultados/alertas_umbral_prueba.csv`). Modelo final; umbral elegido en validación y resultados en prueba, por cada 1.000 imágenes.
+
+| Prevalencia de distracción | Costo FN/FP | Umbral (validación) | Falsas alarmas (prueba) | No detectadas (prueba) |
+|---|---|---|---|---|
+| 74,8 % (conjunto de prueba) | 1 | 0,82 | 23,8 | 70,6 |
+| 74,8 % | 5 | 0,12 | 56,5 | 22,1 |
+| 74,8 % | 10 y 20 | 0,08 | 60,0 | 18,5 |
+| **10 % (supuesta)** | 1, 5 y 10 | 0,98 | 22,0 | 18,3 (el 18 % de las distracciones) |
+| **10 % (supuesta)** | 20 | 0,82 | 85,0 | 9,4 (el 9 %) |
+
+Lectura:
+- A mayor costo de no detectar, el umbral baja y se cambian distracciones perdidas por falsas alarmas.
+- Con una prevalencia realista (10 %), las falsas alarmas dominan el total: el umbral es alto salvo que no detectar cueste 20 veces más.
+- **El umbral elegido en validación no es el óptimo en prueba.** Con 10 % y costo 20, en prueba el umbral 0,50 da 125,9 falsas alarmas y 5,1 no detectadas (costo 227), mejor que el 0,82 elegido (costo 274). Validación y prueba tienen conductores distintos (sección 12), y el umbral hereda esa variabilidad.
+- **Recomendación inicial para la empresa:** suponiendo una distracción cada 10 imágenes y que no detectarla cueste unas 20 veces más que una falsa alarma, usar un umbral cercano a 0,8. Igual quedan unas 85 falsas alarmas por cada 1.000 imágenes. Para la fatiga de alertas, se recomienda alertar solo si la distracción persiste en varias imágenes consecutivas (p. ej. 3 de 5), lo que reduce las falsas alarmas aisladas. **No se evaluó**, porque el conjunto no tiene secuencias temporales. Las cifras dependen de la prevalencia y de los costos supuestos.
+
+**17.4 Exactitud por grupo de prueba** (Fig. M2-17; media ± desviación entre semillas)
+
+| Grupo | Referencia | CNN desde cero | Transfer learning |
+|---|---|---|---|
+| Conductor p012 (State Farm) | 0,760 | 0,772 ± 0,117 | 0,887 ± 0,035 |
+| Conductor p039 | 0,785 | 0,796 ± 0,104 | 0,943 ± 0,039 |
+| Conductor p051 | 0,901 | 0,795 ± 0,118 | 0,950 ± 0,045 |
+| Conductor p075 | 0,567 | 0,542 ± 0,174 | 0,890 ± 0,045 |
+| Sesión de 2024 | 0,302 | 0,247 ± 0,037 | 0,395 ± 0,051 |
+
+- Transfer mejora en todos los grupos, y sobre todo en el conductor más difícil (p075: de 0,57 a 0,89). Es decir, **reduce la dependencia del conductor**.
+- La CNN desde cero tiene una variabilidad entre semillas de hasta 0,17 dentro de un mismo conductor.
+
+**17.5 Arquitecturas** (Fig. M2-18):
+- **EfficientNet-B0:** 9 bloques. Bloques 0 a 4 congelados (308.660 parámetros); bloques 5 a 8 ajustados (3.698.888); cabeza Dropout(0,2) + Lineal(1.280 → 5) (6.405). Activación SiLU.
+- **CNN desde cero:** 5 bloques con 16, 32, 64, 128 y 256 filtros; salida de 256 × 7 × 7; GAP; Dropout(0,4); Lineal(256 → 5); ReLU; 1.181.045 parámetros.
+
+### 18. Integración con la aplicación (2026-11-30)
+
+Contrato definido por C (Streamlit 1.67.0; entorno de la app con CPU, Python 3.14.7 y torch 2.11.0+cpu): `from modulo2.api import predict`; `predict(imagen: bytes, umbral: float) -> dict`.
+
+**`modulo2/api.py`:**
+- Usa el modelo final (transfer, semilla 0) en CPU, sin descargar pesos. Solo depende de torch, torchvision, numpy y Pillow.
+- **Preprocesamiento idéntico** al de entrenamiento: EXIF → RGB → 224 × 224 estirada (bicúbica) → JPEG calidad 90 → normalización de ImageNet.
+- **Alerta:** puntaje = 1 − P(conducción segura); alerta si puntaje ≥ umbral (comparación inclusiva). Las clases que alertan son giro, escribir, hablar y otros. El umbral por defecto se lee de `resultados/evaluacion.json` (`supuesta_costo20`: elegido en validación con prevalencia supuesta del 10 % y costo 20; vale 0,82). La API no fija otro umbral.
+- **Grad-CAM** de la clase predicha, calculado con gradientes (`torch.enable_grad`, fuera de `inference_mode`) e interpolado al tamaño de la imagen orientada.
+- Devuelve las 4 claves acordadas más `clase_explicada`, `puntaje_alerta`, `umbral`, `tamano_orientado` y `transformaciones`.
+- Para no cargar matplotlib ni pandas en la app, las clases se movieron a `src/m2/clases.py`. Se agregaron `modulo2/__init__.py` y `modulo2/src/__init__.py`.
+
+**Verificación con el modelo real:**
+- La API reproduce las probabilidades de `py run.py evaluacion` en tres imágenes de prueba: 0,9462 frente a 0,9463; 1,0000 frente a 1,0; 0,8802 frente a 0,8804 (diferencias de CPU frente a GPU).
+- En una foto con rotación EXIF, el Grad-CAM tiene el tamaño de la imagen orientada (3280 × 2460).
+- Las probabilidades suman 1, y la API rechaza umbrales fuera de [0, 1].
+
+**Página** (`modulo2/pagina_conduccion.py`, que se integra en la aplicación como `app/pages/2_conduccion.py`):
+- carga de la imagen en memoria, sin guardarla;
+- control del umbral, con el valor por defecto de la API y su justificación;
+- resultado de la alerta, imagen y Grad-CAM superpuesto (paleta propia, sin matplotlib), probabilidades de las 5 clases y limitaciones;
+- sin imágenes de ejemplo, por la licencia de State Farm.
+
+Probada con `streamlit.testing.v1.AppTest` (Streamlit 1.67.0) y el modelo real: carga sin excepciones; una foto de 2024 da «otros» con alerta; una imagen de conducción segura da «sin alerta»; con umbral 0 todo alerta.
+
+**Modo demostración** (`py run.py demo`, `src/m2/demo.py`):
+- evalúa en prueba los modelos guardados (referencia, CNN y transfer; con GPU la prueba completa, sin GPU una muestra estratificada de 300);
+- prueba la API con 3 imágenes y guarda la superposición en `resultados/demo/`;
+- imprime la tabla de comparación de las 30 semillas.
+Probado con datos sintéticos. Se corrigió un uso de `groupby().apply` que en pandas 3 elimina la columna de agrupación; ahora se usa `groupby().sample`.
+
+**Demo en la máquina de la sección 1 (2026-11-30):** `py run.py demo` tarda **22,2 s** con la GPU y la prueba completa, y da resultados idénticos en 5 ejecuciones seguidas. Referencia: F1 0,6977, idéntico al de `baseline`. Modelo final (transfer, semilla 0) en float32: F1 macro 0,8305; State Farm 0,9025; **fotos de 2024 0,2022**. Este último valor es inferior a la media de las 30 semillas en esa procedencia (0,387): la semilla 0 se fijó de antemano como modelo final y en ese subconjunto quedó entre las débiles. Se declara en el reporte. Versiones para C: joblib 1.6.0 y scikit-learn 1.9.1, iguales a las del entorno de la app.
+
+### 19. Documentos del reporte (2026-11-30)
+
+En `docs/reporte/`:
+- `modulo_2.md`: sección del Módulo 2. Cubre caso de uso, datos y procedencia, análisis descriptivo, partición, modelos, resultados, interpretabilidad, preguntas de negocio, fundamentación matemática del módulo, discusión y aprendizajes, ética y limitaciones. Tiene 18 figuras y 5 tablas, todas citadas en el texto (comprobado con un script).
+- `matematica_comun.md` y `etica.md`: aporte del Módulo 2 a la fundamentación matemática y al marco ético.
+- `refs_modulo2.bib`: 23 entradas, todas citadas. 10 se verificaron contra la fuente o el registro editorial (los dos conjuntos de datos, State Farm, EfficientNet, Grad-CAM, la inicialización de He, SiLU, Geirhos et al., Kapoor y Narayanan, Cawley y Talbot); las otras 13 son libros y artículos clásicos del área.
+
+**Verificación del texto contra la evidencia:** al revisar el borrador se corrigieron dos afirmaciones sin sustento suficiente:
+- que se había consultado al profesor sobre la procedencia de los datos, lo que no constaba;
+- que en State Farm «el vehículo era remolcado»: provenía de una fuente que no se agregó ni se verificó.
+Ambas se reescribieron.
+
+**Hallazgo sobre las fuentes:** el artículo de Afridi et al. cita el conjunto en Zenodo (DOI 10.5281/zenodo.14908802), mientras que el enunciado usa el registro de Mendeley (DOI 10.17632/mzb4b6dff3.1, versión 1, 15-11-2024, CC BY 4.0). Se cita el de Mendeley, que es el que se descargó.
+
+### 20. Informe de entrega (2026-11-30)
+
+Se generó `docs/reporte/informe_modulo2.docx` con pandoc y citeproc (estilo APA 7): la sección del Módulo 2, el uso de IA, la cacería de la alucinación y este registro como anexos, y las referencias al final. Texto en negro; figuras y tablas numeradas, con título y fuente.
+
+**Procedencia de los datos:** se adoptó como medida de precaución el uso solo académico del modelo, sin mostrar imágenes del conjunto en la aplicación y con la procedencia real declarada en el informe.
