@@ -1,6 +1,6 @@
 # Reproducir la aplicación y devolver evidencia de recepción
 
-Rama: **codex/integracion-m3-revision**. Estado de esta revisión: M2 conectado y
+Rama base compartida: **main** (PR1 integrado). Esta continuación prepara cambios adicionales solo en main local; no se enviaron al remoto. Estado de esta revisión: M2 conectado y
 comprobado técnicamente; M3 conectado con recursos locales adicionales; M1 tiene
 entregables científicos, pero su API/página pública aún no están integradas.
 No es una entrega académica completa ni una aplicación desplegada.
@@ -10,7 +10,7 @@ No es una entrega académica completa ni una aplicación desplegada.
 No ejecutar estos pasos encima de la main local divergente del autor.
 
 ```powershell
-git clone --single-branch --branch codex/integracion-m3-revision https://github.com/leodavid0109/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion.git
+git clone --single-branch --branch main https://github.com/leodavid0109/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion.git
 cd RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion
 git status --short --branch
 git rev-parse HEAD
@@ -142,3 +142,12 @@ la subida M2 manual completa con esa revisión. AppTest sí comprobó la página
 bytes reales en memoria y API real. Son evidencias distintas.
 
 Detalle de recepción, incidencias y límites: [recepcion_funcional.md](recepcion_funcional.md).
+
+
+## Continuación del 1 de diciembre de 2026
+
+La carpeta principal del integrador está en main. Las ramas divergentes y el reporte completo permanecen respaldados; no incorporarlas mediante pull/merge para obtener recursos. El informe M1 disponible es modulo1/informe_cierre_modulo1.md: sus marcadores antiguos ya están resueltos, pero faltan literales IA y revisión normativa. El handoff sigue sin API pública.
+
+Desde Git remoto se reproduce la base del PR1. El nuevo reporte preparado y la guía de alojamiento de esta continuación requieren recibir posteriormente sus commits autorizados: no se presume que ya estén en GitHub. Ver [consolidación](consolidacion_main.md), [reporte](../reporte_compartible/README.md) y [alojamiento preparado](../../deploy/streamlit/README.md).
+
+Comprobación nueva local: 34 tests sin omisiones, rueda e importación externa en el mismo equipo; no prueba en otra máquina. La preparación Linux sigue pendiente. El handoff A propone numpy2.5.5/pandas3.1.1, mientras el entorno común comprobado conserva numpy2.5.3/pandas3.0.5 de B: A debe confirmar el futuro adaptador en el entorno común, sin cambiar paquetes globales ni resultados.

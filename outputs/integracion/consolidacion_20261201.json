@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-12-01",
+  "base_remota": "b421fe2627ab60e9c667b3bd6974c7e9ff873b9c",
+  "rama_local": "main",
+  "fuentes_A_B": {
+    "M1": "modulo1/informe_cierre_modulo1.md, commit 23af971",
+    "M2": "docs/reporte/modulo_2.md, commit 9423dc0; integración 25fb276"
+  },
+  "respaldo": ".runtime-integracion/respaldo-original-20261201/inventario_respaldo.json",
+  "Desktop": {
+    "metodo": "Interfaz GitHub Desktop y Show in Explorer",
+    "arbol": "Carpeta principal solicitada",
+    "rama_observada": "main",
+    "captura_guardada": false
+  },
+  "recepcion": {
+    "estado": "completo",
+    "metodo": "Mismo equipo, rueda instalada fuera de raíz y dependencias CPU existentes",
+    "pasos": [
+      {
+        "nombre": "pip_check",
+        "codigo_salida": 0,
+        "duracion_s": 0.7774375999943004,
+        "omitidas": 0
+      },
+      {
+        "nombre": "rueda",
+        "codigo_salida": 0,
+        "duracion_s": 3.0880527999979677,
+        "omitidas": 0
+      },
+      {
+        "nombre": "instalacion",
+        "codigo_salida": 0,
+        "duracion_s": 1.5595547999982955,
+        "omitidas": 0
+      },
+      {
+        "nombre": "importacion_y_ausencia_real_M3",
+        "codigo_salida": 0,
+        "duracion_s": 3.101551899999322,
+        "omitidas": 0
+      },
+      {
+        "nombre": "cascaron_sin_M3",
+        "codigo_salida": 0,
+        "duracion_s": 16.937065000005532,
+        "pruebas": 4,
+        "omitidas": 0
+      },
+      {
+        "nombre": "recepcion_M3",
+        "codigo_salida": 0,
+        "duracion_s": 0.30212800000299467,
+        "omitidas": 0
+      },
+      {
+        "nombre": "recepcion_integridad",
+        "codigo_salida": 0,
+        "duracion_s": 0.500267100003839,
+        "pruebas": 3,
+        "omitidas": 0
+      },
+      {
+        "nombre": "API_M3",
+        "codigo_salida": 0,
+        "duracion_s": 5.654577000001154,
+        "pruebas": 11,
+        "omitidas": 0
+      },
+      {
+        "nombre": "pagina_M3",
+        "codigo_salida": 0,
+        "duracion_s": 9.205101600004127,
+        "pruebas": 6,
+        "omitidas": 0
+      },
+      {
+        "nombre": "M2_y_navegacion",
+        "codigo_salida": 0,
+        "duracion_s": 10.735960199999681,
+        "pruebas": 6,
+        "omitidas": 0
+      },
+      {
+        "nombre": "cascaron_con_M3",
+        "codigo_salida": 0,
+        "duracion_s": 8.256437600000936,
+        "pruebas": 4,
+        "omitidas": 0
+      }
+    ],
+    "pruebas": 34,
+    "omitidas": 0,
+    "incidente_previo": "intento_001 conservado: permisos del tracker temporal de pip"
+  },
+  "servidor": {
+    "direccion": "127.0.0.1",
+    "metodo": "Servidor real, HTTP health y rutas; contenido de páginas comprobado separadamente con AppTest",
+    "respuestas": {
+      "/_stcore/health": 200,
+      "/": 200,
+      "/demanda": 200,
+      "/conduccion": 200,
+      "/recomendacion": 200
+    },
+    "servidor_detenido": true,
+    "publicado": false
+  },
+  "reporte": {
+    "fuente_M1_final": true,
+    "marcadores_M1_antiguos": 0,
+    "referencias": 38,
+    "tablas": 41,
+    "figuras_incluidas_revision": 41,
+    "figuras_excluidas": 7,
+    "html_sha256": "64e89afb95ee70afdacdebc0ecd00b3c7616018014380bb250c14579f8d006c1",
+    "visual": true,
+    "permiso_distribucion_confirmado": false
+  },
+  "Linux_instalacion_validada": false,
+  "Cloud_validado": false,
+  "entrenamiento": false,
+  "evaluacion_final": false,
+  "push": false,
+  "despliegue": false,
+  "otra_maquina": false,
+  "conservacion": {
+    "plan_sha256": "b21518a7cdd8c5d520aa5131d804ab7a8ad7751a618cafe0216e97be54eea441",
+    "checkpoints_conservados": 30,
+    "matriz_sin_cambios": true,
+    "M1_M2_app_sin_diferencias": true,
+    "otros_worktrees_limpios": true
+  }
+}

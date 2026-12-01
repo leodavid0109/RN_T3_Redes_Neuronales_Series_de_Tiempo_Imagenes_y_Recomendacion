@@ -1,36 +1,29 @@
 # RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion
 
-## Rama de revisión de C: alcance vigente (2026-11-30)
+## Integración vigente en main local — 1 de diciembre de 2026
 
-Esta entrega comparte **código y documentación** de la base CPU y de M3. Parte de
-`origin/main` en `9423dc0`, incorporando los aportes remotos de A/B sin modificarlos.
-Los nueve commits de la rama local original NO son antecesores de esta rama:
-contienen derivados y pesos cuya redistribución sigue pendiente de aclaración.
+Carpeta principal en **main**, basada en el main remoto b421fe2 (PR1 ya integrado). Se conservan los aportes de A/B. Los nueve commits locales divergentes y el análisis secundario no se fusionaron: sus referencias y recursos se preservan por separado. Los nuevos commits de esta fase son locales, **sin push ni despliegue**; el remoto todavía no contiene este cierre documental.
 
-El checkout permite instalar el paquete y abrir Inicio y las tres páginas. **No
-incluye los ocho recursos de inferencia M3**: antes de recomendar deben recibirse
-localmente, con permiso de uso, y verificar sus huellas. No se generan sustitutos.
-La rueda también excluye datos y pesos. No basta este checkout para reproducir
-los entrenamientos o la evaluación académica completa.
+M2 y M3 disponen de API/página comprobadas en CPU con artefactos guardados. M1 tiene informe de cierre, handoff, pronósticos/P90 y configuración operativa; faltan forecast/size_fleet y página funcional de A. No se declara completa la app ni la entrega académica.
 
-- [Instalación, recepción local y verificaciones](docs/integracion/revision_envio.md).
-- [Guía breve para compañeros](docs/integracion/guia_companeros.md) y [recepción funcional actual](docs/integracion/recepcion_funcional.md).
-- [Contrato](docs/integracion/contratos.md) y [recepción actualizada](docs/integracion/entregas.md).
-- [API M3](modulo3/docs/api.md), [estado y pendientes M3](modulo3/README.md).
-- [Matriz original de planificación](outputs/matrices_trabajo3/Matrices_cumplimiento_Trabajo3_PersonaC.xlsx), sin modificar ni marcar cumplimiento.
+El checkout de Git no incluye los ocho recursos M3. En esta carpeta se recibieron localmente y se verificaron; no deben añadirse a commits mientras siga pendiente su distribución. No se reentrena ni se descarga al consultar.
 
-```powershell
-# Python 3.14, desde la raíz; crea solo el entorno local CPU.
-python -B -X utf8 tools/integracion/preparar_entorno.py
-.\.venv-app-cpu\Scripts\Activate.ps1
-python -B tools/integracion/verificar_app.py
-python -m streamlit run app/Inicio.py
-```
+- [Guía para compañeros](docs/integracion/guia_companeros.md), [recepción funcional](docs/integracion/recepcion_funcional.md) y [consolidación/respaldos](docs/integracion/consolidacion_main.md).
+- [Contrato](docs/integracion/contratos.md), [entregas](docs/integracion/entregas.md) y [ocho recursos](docs/integracion/recursos_m3.md).
+- [API M3](modulo3/docs/api.md) y [estado M3](modulo3/README.md).
+- [Reporte preparado para revisión](docs/reporte_compartible/README.md), manifiesto de contenidos y HTML local (no publicado).
+- [Preparación de Community Cloud](deploy/streamlit/README.md): requisitos Linux propuestos, configuración no activada y verificaciones pendientes; no equivale a alojamiento validado.
+- [Matriz original](outputs/matrices_trabajo3/Matrices_cumplimiento_Trabajo3_PersonaC.xlsx), sin modificar.
 
-M1: módulo y handoff recibidos, API pública/página por integrar. M2: API y página
-conectadas y comprobadas técnicamente con imagen geométrica; subida manual en navegador pendiente. M3: API y página
-implementadas y comprobadas con los recursos locales; sin ellos muestra un error
-explicado. No se declara completo el proyecto. No se desplegó app/blog ni se hizo merge.
+Desde la raíz, con Python3.14:
+
+    python -B -X utf8 tools/integracion/preparar_entorno.py
+    .\.venv-app-cpu\Scripts\Activate.ps1
+    python -B tools/integracion/recibir_recursos_m3.py --origen "CARPETA_LOCAL_MODULO3"
+    python -B tools/integracion/verificar_app.py --con-recursos
+    python -m streamlit run app/Inicio.py --server.address 127.0.0.1
+
+Antes de recibir M3, el comprobador se ejecuta sin --con-recursos y espera el error de ausencia real. Windows utiliza requirements-app-cpu.lock.txt; requirements.txt raíz es la propuesta para Cloud Linux, todavía no instalada allí. No usar el archivo Linux para actualizar el entorno Windows/GPU de B.
 
 ## Registro histórico de las fases anteriores
 

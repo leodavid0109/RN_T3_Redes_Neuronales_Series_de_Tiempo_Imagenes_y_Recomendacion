@@ -191,3 +191,14 @@ cambiar modelos/políticas. No se enviaron mensajes o archivos a integrantes.
 
 Solicitudes concretas, recursos y pregunta de derechos:
 [informe](recepcion_funcional.md), [guía](guia_companeros.md), [recursos M3](recursos_m3.md).
+
+
+## Actualización de consolidación local — 1 de diciembre de 2026
+
+Se conserva el registro anterior como histórico. Fuente M1 localizada: informe_cierre_modulo1.md de A (commit23af971), con GRU/presupuesto completados y treinta semillas de prueba; cinco de validación declaradas. Los trece marcadores de los borradores ya no se consideran entrega faltante. Los prompts literales de sus candidatos IA siguen pendientes según su sección10. B mantiene sección M2/comunes/bibliografía de9423dc0 y recepción técnica de25fb276, sin nuevas aprobaciones científicas.
+
+main local parte de b421fe2; recursos completos de C e historiales divergentes respaldados, sin mezclar sus commits. API/página M3, empaquetado y recepción M2 ya están en esa base; no se recrearon ni se alteraron modelos. La instalación aislada se repitió desde la carpeta principal:34 tests sin omisiones, recepción8/8, ausencia real de recursos, carga CPU, flujos API/AppTest y navegación. Son controles del mismo equipo. No se reentrenó ni se volvió a evaluar prueba.
+
+M1 sigue requiriendo forecast/size_fleet y página o adaptador entregado por A; el handoff de CSV es utilizable como diseño sin TensorFlow, pero C no implementó su lógica pendiente. Hay diferencia de versiones numpy/pandas entre handoff A y entorno común B; no se cambiaron silenciosamente. M2 conserva su umbral y política; no se incorporaron nuevas imágenes. Revisión de derechos/procedencia y prueba externa permanecen separadas de recepción técnica.
+
+La analítica secundaria M3 ya existe localmente; quedan revisión, ensamblaje compartible y evidencias de entrega. [Consolidación y respaldos](consolidacion_main.md), [reporte para revisión](../reporte_compartible/README.md) y [preparación de alojamiento](../../deploy/streamlit/README.md) detallan alcances. No se publicó ni envió esta continuación; no se declaran satisfechos despliegue o cierre académico.

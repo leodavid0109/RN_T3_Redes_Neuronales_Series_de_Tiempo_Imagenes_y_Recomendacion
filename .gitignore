@@ -24,3 +24,6 @@ node_modules/
 /.runtime-integracion/
 /rn_t3_integracion.egg-info/
 /build/
+
+# Secretos locales; la documentación de despliegue no contiene valores reales.
+/.streamlit/secrets.toml
