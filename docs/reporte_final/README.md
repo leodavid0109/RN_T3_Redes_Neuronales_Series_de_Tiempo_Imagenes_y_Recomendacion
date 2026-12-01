@@ -1,4 +1,10 @@
-# Informe académico local vigente
+# Informe académico: edición de lectura
+
+La versión revisada con formato APA y preparación para GitHub Pages se mantiene en [docs/informe](../informe/README.md). Abrir [el informe de lectura](../informe/sitio/index.html). El archivo `reporte_final.html` de esta carpeta abre la misma edición. La fuente editable de M3 es [05_recomendacion.md](../informe/fuentes/05_recomendacion.md).
+
+Los procedimientos siguientes describen el ensamblaje histórico con anexos. Para regenerar la edición de lectura se utilizan las instrucciones de `docs/informe/README.md`; el ensamblador histórico reconstruye otra versión y puede sustituir el HTML local.
+
+## Ensamblaje histórico conservado
 
 Abrir [reporte_final.html](reporte_final.html), generado localmente y excluido de Git. Incluye M1/M2/M3, comunes y anexos académicos; no implica aprobación científica o publicación. La [versión compartible](../reporte_compartible/README.md) es distinta y omite recursos enumerados.
 

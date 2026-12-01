@@ -1,0 +1,18 @@
+{
+  "tablas": 43,
+  "figuras": 43,
+  "referencias": 38,
+  "enlaces_internos": 210,
+  "enlaces_rotos": [],
+  "rutas_locales_publicadas": [],
+  "marcadores_o_alusiones_ia_fuera_de_sus_secciones": [],
+  "secciones_ia_restauradas": [
+    "uso-ia",
+    "caceria"
+  ],
+  "tablas_M3_con_valores_conservados": 12,
+  "palabras_M3_antes": 4001,
+  "palabras_M3_despues": 5846,
+  "html_autocontenido": true,
+  "sha256": "708fcbdfe02ae1e1adf81c3a512addbcbc72807723230822fecfa5465fb501d2"
+}

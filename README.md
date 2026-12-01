@@ -1,6 +1,8 @@
 # RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion
 
-**Para consultar y revisar ahora:** [Guía de entregables](GUIA_ENTREGABLES.md), [informe académico local](docs/reporte_final/README.md) y [comparación de los Word de M2](docs/reporte_final/comparacion_fuentes.md). La entrega Final de B (`1589543`) se incorporó mediante merge normal, conservando los commits de C. Los HTML se generan localmente; los nuevos commits aún no se enviaron ni publicaron.
+**Informe revisado:** [edición APA para lectura](docs/informe/sitio/index.html), [fuente editable de M3](docs/informe/fuentes/05_recomendacion.md) y [guía de edición y GitHub Pages](docs/informe/README.md). La versión web está preparada localmente, con publicación manual configurada; esta revisión no realizó envío ni despliegue.
+
+**Otros entregables y antecedentes:** [Guía de entregables](GUIA_ENTREGABLES.md), [ensamblaje académico histórico](docs/reporte_final/README.md) y [comparación de los Word de M2](docs/reporte_final/comparacion_fuentes.md). La entrega Final de B (`1589543`) se incorporó mediante merge normal, conservando los commits de C.
 
 ## Integración de la fase anterior — registro conservado
 

@@ -22,6 +22,7 @@ node_modules/
 # Integración CPU: entorno y temporales locales; conservar evidencias.
 /.venv-app-cpu/
 /.runtime-integracion/
+/.runtime-video/
 /rn_t3_integracion.egg-info/
 /build/
 

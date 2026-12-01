@@ -1,0 +1,536 @@
+{
+  "tablas": 43,
+  "figuras": 43,
+  "numeracion": [
+    {
+      "tipo": "tabla",
+      "original": "COM-T01",
+      "numero": 1,
+      "titulo": "Elementos matemáticos usados por cada módulo"
+    },
+    {
+      "tipo": "tabla",
+      "original": "COM-T02",
+      "numero": 2,
+      "titulo": "Funciones de activación usadas en los tres módulos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T01",
+      "numero": 3,
+      "titulo": "Procedencia, dimensiones y alcance de datos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T02",
+      "numero": 4,
+      "titulo": "Pares de rutas"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T03",
+      "numero": 5,
+      "titulo": "Periodos de entrenamiento, validación y prueba"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T04",
+      "numero": 6,
+      "titulo": "Hipótesis del EDA y evidencia del análisis exploratorio"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T05",
+      "numero": 7,
+      "titulo": "Presupuesto de búsqueda por familia"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T06",
+      "numero": 8,
+      "titulo": "Resultados de validación, once orígenes"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T07",
+      "numero": 9,
+      "titulo": "Prueba global y contraste con validación"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T08",
+      "numero": 10,
+      "titulo": "Resumen histórico de cinco semillas de prueba"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T09",
+      "numero": 11,
+      "titulo": "MASE por horizonte de prueba"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T10",
+      "numero": 12,
+      "titulo": "MASE por tipo de día"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T11",
+      "numero": 13,
+      "titulo": "Cobertura y pérdida P90"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T12",
+      "numero": 14,
+      "titulo": "Despachos, flota y conductores bajo supuestos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T13",
+      "numero": 15,
+      "titulo": "Escenarios operativos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T14",
+      "numero": 16,
+      "titulo": "Sensibilidad a parámetros operativos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T15",
+      "numero": 17,
+      "titulo": "Valor del pronóstico bajo costos supuestos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T16",
+      "numero": 18,
+      "titulo": "Decisión según costo relativo"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T17",
+      "numero": 19,
+      "titulo": "Temporada alta frente a semana normal"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T18",
+      "numero": 20,
+      "titulo": "Comparación y discusión de modelos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M1-T19",
+      "numero": 21,
+      "titulo": "Resumen ya guardado de treinta semillas"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F01",
+      "numero": 1,
+      "titulo": "Series diarias de las dieciséis rutas"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F02",
+      "numero": 2,
+      "titulo": "Tendencia mensual"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F03",
+      "numero": 3,
+      "titulo": "Estacionalidad semanal y mensual"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F04",
+      "numero": 4,
+      "titulo": "Autocorrelación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F05",
+      "numero": 5,
+      "titulo": "Descomposición de una ruta"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F06",
+      "numero": 6,
+      "titulo": "MASE MLP por horizonte de validación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F07",
+      "numero": 7,
+      "titulo": "MASE GRU por horizonte de validación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F08",
+      "numero": 8,
+      "titulo": "MASE MLP por ruta"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F09",
+      "numero": 9,
+      "titulo": "Observación y pronóstico MLP en validación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F10",
+      "numero": 10,
+      "titulo": "Curvas y búsqueda MLP"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F11",
+      "numero": 11,
+      "titulo": "Curvas y búsqueda GRU"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F12",
+      "numero": 12,
+      "titulo": "Distribución GRU de cinco semillas en validación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F13",
+      "numero": 13,
+      "titulo": "Arquitecturas declaradas por A"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F14",
+      "numero": 14,
+      "titulo": "Observación y pronóstico en prueba"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F15",
+      "numero": 15,
+      "titulo": "Error por horizonte en prueba"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F16",
+      "numero": 16,
+      "titulo": "Comparación de modelos en prueba"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F17",
+      "numero": 17,
+      "titulo": "Treinta semillas en prueba, resumen ya guardado"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F18",
+      "numero": 18,
+      "titulo": "Flota y conductores bajo supuestos operativos"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F19",
+      "numero": 19,
+      "titulo": "Sensibilidad de la flota a parámetros supuestos"
+    },
+    {
+      "tipo": "figura",
+      "original": "M1-F20",
+      "numero": 20,
+      "titulo": "Temporada alta y costos hipotéticos"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M2-T01",
+      "numero": 22,
+      "titulo": "Correspondencia entre las clases del conjunto y las de State Farm (6.629 imágenes legibles)"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F01",
+      "numero": 21,
+      "titulo": "Número de imágenes por clase"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F03",
+      "numero": 22,
+      "titulo": "Brillo medio de las imágenes por clase"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M2-T02",
+      "numero": 23,
+      "titulo": "Partición final"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F04",
+      "numero": 23,
+      "titulo": "Coseno centrado con el vecino más cercano frente a pares aleatorios"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F06",
+      "numero": 24,
+      "titulo": "Imágenes por clase, partición y procedencia"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F07",
+      "numero": 25,
+      "titulo": "Coseno centrado máximo entre particiones frente al umbral de agrupación"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F08",
+      "numero": 26,
+      "titulo": "Modelo de referencia: F1 macro en validación según la regularización C"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F09",
+      "numero": 27,
+      "titulo": "Búsqueda aleatoria de hiperparámetros: F1 macro en validación de las 16 configuraciones de cada red"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F18",
+      "numero": 28,
+      "titulo": "Arquitectura de las redes finales: capas, dimensiones y parámetros"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M2-T03",
+      "numero": 24,
+      "titulo": "Comparación justa en el conjunto de prueba (1.133 imágenes; GPU RTX 5060)"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F10",
+      "numero": 29,
+      "titulo": "Curvas de aprendizaje de las redes finales (semilla 0), con la mejor época y la parada temprana"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F11",
+      "numero": 30,
+      "titulo": "F1 macro en prueba: 30 semillas por red y bootstrap de la referencia; desempeño por procedencia"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F12",
+      "numero": 31,
+      "titulo": "Matriz de confusión en prueba del mejor modelo (transfer learning, semilla 0)"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F17",
+      "numero": 32,
+      "titulo": "Exactitud en prueba por conductor o sesión, para cada modelo"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M2-T04",
+      "numero": 25,
+      "titulo": "Explicación de los diez errores de prueba inspeccionados"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M2-T05",
+      "numero": 26,
+      "titulo": "Política de alertas del modelo final: umbral elegido en validación, resultados en prueba"
+    },
+    {
+      "tipo": "figura",
+      "original": "M2-F16",
+      "numero": 33,
+      "titulo": "Falsas alarmas y distracciones no detectadas por cada 1.000 imágenes según el umbral"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T01",
+      "numero": 27,
+      "titulo": "Hipótesis estructurales y límites del EDA"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-EDA-02",
+      "numero": 34,
+      "titulo": "Actividad observada por usuario y grupo; incluye ceros"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T02",
+      "numero": 28,
+      "titulo": "Poblaciones y denominadores congelados"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-NN-01",
+      "numero": 35,
+      "titulo": "Arquitectura n05 efectivamente implementada"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T03a",
+      "numero": 29,
+      "titulo": "Métricas warm_dev"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T03b",
+      "numero": 30,
+      "titulo": "Métricas warm_test"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T04",
+      "numero": 31,
+      "titulo": "Variabilidad neuronal warm-test; extremos no seleccionables"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T05",
+      "numero": 32,
+      "titulo": "Usuarios nuevos: estrategias globales separadas"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T06",
+      "numero": 33,
+      "titulo": "Presupuesto, complejidad y tiempos registrados"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-NN-02",
+      "numero": 36,
+      "titulo": "Curvas de búsqueda/representante/ablación y checkpoint elegido"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-NN-03",
+      "numero": 37,
+      "titulo": "Búsqueda de configuraciones neuronales, selección solo warm-dev"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-FIN-01",
+      "numero": 38,
+      "titulo": "Comparación final de poblaciones con y sin contexto"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-FIN-02",
+      "numero": 39,
+      "titulo": "Variabilidad de treinta redes sobre la misma cohorte"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T07",
+      "numero": 34,
+      "titulo": "NDCG por segmento warm-test"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-AS-01",
+      "numero": 40,
+      "titulo": "NDCG por contexto, misma cohorte y candidatos congelados"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T08",
+      "numero": 35,
+      "titulo": "Cinco casos estructurales, no muestra representativa"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T09",
+      "numero": 36,
+      "titulo": "Concentración; cada semilla tiene su propio denominador"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T10",
+      "numero": 37,
+      "titulo": "Participación por grupo warm-test, K2"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-AS-02",
+      "numero": 41,
+      "titulo": "Participación top2 y HHI por población/modelo, con DE entre redes para sus medias"
+    },
+    {
+      "tipo": "tabla",
+      "original": "M3-T11",
+      "numero": 38,
+      "titulo": "Escenarios, no pronóstico comercial"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-AS-03",
+      "numero": 42,
+      "titulo": "Conversión condicional a tasas asumidas y exposición de toda la audiencia propuesta"
+    },
+    {
+      "tipo": "figura",
+      "original": "M3-AS-04",
+      "numero": 43,
+      "titulo": "PCA2D de vectores de grupo aprendidos por representante 0, con nombres, ejes y proporción de varianza"
+    },
+    {
+      "tipo": "tabla",
+      "original": "APP-T01",
+      "numero": 39,
+      "titulo": "Funciones y alcance de la demostración local"
+    },
+    {
+      "tipo": "tabla",
+      "original": "IA-T01",
+      "numero": 40,
+      "titulo": "Interacciones principales y efecto sobre el trabajo"
+    },
+    {
+      "tipo": "tabla",
+      "original": "IA-T02",
+      "numero": 41,
+      "titulo": "Auditoría de las incidencias y verificaciones documentadas"
+    },
+    {
+      "tipo": "tabla",
+      "original": "IA-T03",
+      "numero": 42,
+      "titulo": "Cobertura documental de los criterios de la cacería"
+    },
+    {
+      "tipo": "tabla",
+      "original": "IA-T04",
+      "numero": 43,
+      "titulo": "Comprobación sintética de la corrección de la similitud"
+    }
+  ],
+  "sha256_html": "708fcbdfe02ae1e1adf81c3a512addbcbc72807723230822fecfa5465fb501d2",
+  "fuentes": {
+    "01_presentacion.md": "d2e0ec81e9688abc8707b0f86b4a7ad0f4fa32e59b8dc752931e04af36f28edd",
+    "02_fundamentacion.md": "c07d58fc5380a6bcba777fc214d6d18abc0bcd99d8eeb7a54f24f40db2c09c23",
+    "03_demanda.md": "faad21abf9a31a9f63860fc9a8df11347a6861615788fc482f87db8f598c7ca8",
+    "04_conduccion.md": "c1b48720db0f40e98e83a4788736dc644e8f61e4a916626e8341c9d05fa02cb0",
+    "05_recomendacion.md": "27639f14a9341ede6c42e132af9c5e0f2a7e80d1a56f3bf322dfc90516df65fd",
+    "06_aplicacion.md": "8b61d62adae8b8c83e27537c0a1f4f34d948d259b07298795ac55056c3c3854e",
+    "07_etica.md": "3e0f684364b037c83de1f6430002d7cde57352ef670f23a45165df1d3422c052",
+    "08_conclusiones.md": "62b4fd044ef0533a8515ff2d3bc85d7c21d515bac022dc0a4bf9b8a05451b98c",
+    "09_uso_ia.md": "bc8396ee778bb1ec6961fde07e30099057a921d0a063f6eab7579bd5c3d85606",
+    "10_caceria.md": "209d3f0e3742c91775b6a77a2bb69ca91b9a31d19152ca3dea5bc09f0e7fbc7e"
+  },
+  "experimentos_ejecutados": false
+}

@@ -4,3 +4,7 @@
 /modulo3/src/m3/*.py -text
 /modulo3/tools/*.py -text
 /modulo3/serving/manifiesto.json -text
+
+# El HTML y las fuentes del informe se validan mediante huellas de sus bytes.
+# Conservarlas al pasar del equipo Windows al ejecutor Linux de GitHub Pages.
+/docs/informe/** -text

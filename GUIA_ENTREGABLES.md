@@ -1,5 +1,11 @@
 # Consultar y revisar los entregables
 
+**Informe de lectura revisado:** abrir [la edición APA](docs/informe/sitio/index.html). Su [guía de edición y conexión a GitHub Pages](docs/informe/README.md) contiene el procedimiento vigente para regenerarla. M3 se edita en [05_recomendacion.md](docs/informe/fuentes/05_recomendacion.md). Esta edición reemplaza el punto de entrada HTML anterior, conserva los resultados y utiliza explicaciones ampliadas, numeración continua y bibliografía de autor y año.
+
+Los apartados siguientes conservan el registro del ensamblaje académico y de la integración anteriores. Los comandos históricos de ensamblaje no se utilizan para regenerar la edición APA de lectura.
+
+## Registro de entregables e integración
+
 **Punto de entrada vigente, 1 de diciembre de 2026.** Trabajar desde la carpeta principal del proyecto, en `main`. Esta continuación integra Final de B mediante merge normal y conserva los commits de C; los nuevos commits permanecen locales, sin push. No cambiar al árbol temporal para utilizar la aplicación.
 
 ## Abrir el informe
