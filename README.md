@@ -68,3 +68,12 @@ La instalación descarga únicamente las dependencias necesarias; no entrena ni 
 - [M3: EDA, particiones y evaluador](modulo3/README.md). Próximo paso: dos referencias; su arquitectura neuronal sigue siendo propuesta.
 
 No se publicaron servicios, imágenes ni modelos. La consulta al profesor sobre procedencia State Farm/condiciones de uso sigue pendiente; omitir ejemplos en pantalla no resuelve esa cuestión.
+
+
+## Enlaces de referencia
+
+- [Reporte del proyecto](https://leodavid0109.github.io/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion/)
+- [Video promocional](https://drive.google.com/file/d/1egGBRxM6E1IR3TlO-mfg7bl_0irg1iUE/view?usp=sharing)
+- [Video A](https://drive.google.com/file/d/1FTaNxpyUdQ8ldPV7KNATuXmDS4pJahsl/view?usp=sharing)
+- [Video B](https://drive.google.com/file/d/1nRQ0XRRmLmy6uKi1A8Vb1odL9F6_9Zm1/view?usp=sharing)
+- [Video C](https://drive.google.com/file/d/1L7Bs9y8uyRFD_1Cz5xWmTz0rmPZHx5Mm/view?usp=sharing)
