@@ -170,7 +170,6 @@ def ejecutar(cfg: dict) -> None:
     o_val = {o: int(fechas.get_loc(pd.Timestamp(o))) for o in cb["origenes_validacion"]}
     assert max(o_val.values()) + H <= len(fechas) - 1, "Un origen pronostica después del 2023-12-01"
 
-    # Baselines de la Etapa 4 (mismas predicciones, mismas fechas)
     P = pd.read_csv(resolve(cb["salida_dir"]) / "predicciones_validacion.csv.gz")
     if "pred_sin_tope" not in P.columns:
         raise ValueError("Las predicciones de baselines no tienen 'pred_sin_tope'. Ejecute: python run.py baselines")
