@@ -16,10 +16,12 @@ from __future__ import annotations
 import copy
 import time
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
+try:                                   # matplotlib solo se usa para generar figuras en ejecutar();
+    import matplotlib                  # la app (que solo llama a dimensionar/parametros/...) puede no tenerlo.
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+except ModuleNotFoundError:            # sin matplotlib, las funciones de cálculo siguen disponibles
+    plt = None
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
@@ -79,6 +81,9 @@ def resumen(op: pd.DataFrame, p: dict) -> dict:
 
 
 def ejecutar(cfg: dict) -> None:
+    if plt is None:
+        raise ModuleNotFoundError("Se requiere matplotlib para generar las figuras de 'operacion'. "
+                                  "Instálelo o use solo las funciones de cálculo (dimensionar, resumen, ...).")
     t0 = time.time()
     co, cp, cb, cs = cfg["operacion"], cfg["prueba"], cfg["baselines"], cfg["series"]
     out = resolve(co["salida_dir"])

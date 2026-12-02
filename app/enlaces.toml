@@ -1,6 +1,6 @@
 # Completar solo con URLs efectivamente disponibles; vacío significa pendiente.
 reporte = ""
 video_promocional = ""
-video_a = ""
-video_b = ""
+video_a = "https://drive.google.com/file/d/1FTaNxpyUdQ8ldPV7KNATuXmDS4pJahsl/view?usp=sharing"
+video_b = "https://drive.google.com/file/d/1nRQ0XRRmLmy6uKi1A8Vb1odL9F6_9Zm1/view?usp=sharing"
 video_c = ""
