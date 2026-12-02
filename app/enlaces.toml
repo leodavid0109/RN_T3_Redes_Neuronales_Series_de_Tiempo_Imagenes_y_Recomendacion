@@ -1,6 +1,6 @@
 # Completar solo con URLs efectivamente disponibles; vacío significa pendiente.
-reporte = ""
-video_promocional = ""
+reporte = "https://leodavid0109.github.io/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion/"
+video_promocional = "https://drive.google.com/file/d/1egGBRxM6E1IR3TlO-mfg7bl_0irg1iUE/view?usp=sharing"
 video_a = "https://drive.google.com/file/d/1FTaNxpyUdQ8ldPV7KNATuXmDS4pJahsl/view?usp=sharing"
 video_b = "https://drive.google.com/file/d/1nRQ0XRRmLmy6uKi1A8Vb1odL9F6_9Zm1/view?usp=sharing"
-video_c = ""
+video_c = "https://drive.google.com/file/d/1L7Bs9y8uyRFD_1Cz5xWmTz0rmPZHx5Mm/view?usp=sharing"
