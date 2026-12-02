@@ -10,10 +10,12 @@ requires-python = ">=3.14,<3.15"
 dependencies = []
 
 [tool.setuptools]
-packages = ["app", "app.pages", "modulo2", "modulo2.src", "modulo2.src.m2", "modulo3", "modulo3.src", "modulo3.src.m3", "modulo3.tools"]
+packages = ["app", "app.pages", "modulo1", "modulo1.src", "modulo1.src.m1", "modulo2", "modulo2.src", "modulo2.src.m2", "modulo3", "modulo3.src", "modulo3.src.m3", "modulo3.tools"]
 include-package-data = false
 
 [tool.setuptools.package-data]
 app = ["enlaces.toml"]
-# Metadatos de integridad propios; datos y pesos requieren recepción local separada.
+modulo1 = ["configs/operacion.json", "data/processed/rutas_seleccionadas_propuesta.csv", "resultados/prueba/predicciones_prueba.csv.gz", "resultados/prueba/predicciones_p90_prueba.csv.gz"]
+modulo2 = ["models/transfer_final.pt", "resultados/evaluacion.json"]
+# Los ocho recursos M3 se aprovisionan de forma privada desde Streamlit Secrets.
 modulo3 = ["serving/manifiesto.json"]

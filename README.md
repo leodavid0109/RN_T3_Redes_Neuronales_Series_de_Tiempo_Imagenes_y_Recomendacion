@@ -1,6 +1,8 @@
 # RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion
 
-**Informe revisado:** [edición APA para lectura](docs/informe/sitio/index.html), [fuente editable de M3](docs/informe/fuentes/05_recomendacion.md) y [guía de edición y GitHub Pages](docs/informe/README.md). La versión web está preparada localmente, con publicación manual configurada; esta revisión no realizó envío ni despliegue.
+**Aplicación:** [abrir la app](https://rnt3app.streamlit.app/). La instalación incluye la API, página y recursos de consulta de M1. Para activar M3 en el alojamiento, cargar los ocho recursos mediante **Settings → Secrets**, siguiendo [la guía de aprovisionamiento](deploy/streamlit/RECURSOS_M3.md). Los datos y pesos M3 se conservan fuera del repositorio público. Las menciones de APIs pendientes en los registros históricos siguientes corresponden a fases anteriores.
+
+**Informe revisado:** [reporte publicado](https://leodavid0109.github.io/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion/), [edición APA local](docs/informe/sitio/index.html), [fuente editable de M3](docs/informe/fuentes/05_recomendacion.md) y [guía de edición y GitHub Pages](docs/informe/README.md).
 
 **Otros entregables y antecedentes:** [Guía de entregables](GUIA_ENTREGABLES.md), [ensamblaje académico histórico](docs/reporte_final/README.md) y [comparación de los Word de M2](docs/reporte_final/comparacion_fuentes.md). La entrega Final de B (`1589543`) se incorporó mediante merge normal, conservando los commits de C.
 

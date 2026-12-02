@@ -1,0 +1,16 @@
+{
+  "instalacion_fuera_del_repositorio": true,
+  "M1_rutas": 16,
+  "M1_horizonte": 30,
+  "M2_imagen_probabilidades_gradcam": true,
+  "M3_recepcion_privada": 8,
+  "M3_tres_modelos": true,
+  "M3_Beach": [
+    "Goa Beaches"
+  ],
+  "M3_usuarios": 999,
+  "tres_paginas_sin_excepciones": true,
+  "recursos_M3_en_rueda": false,
+  "entrenamiento": false,
+  "evidencias": ".runtime-integracion\\cloud_limpio_nb6l9gr6"
+}

@@ -63,7 +63,7 @@ def preparar_pagina(titulo, icono):
         except (OSError, tomllib.TOMLDecodeError):
             st.caption('Enlaces pendientes de configurar')
     st.title(titulo)
-    st.caption('Versión local de integración · componentes en recepción')
+    st.caption('Proyecto académico · modelos guardados, sin reentrenamiento al consultar')
 
 
 def mostrar_entrega(numero, responsable):

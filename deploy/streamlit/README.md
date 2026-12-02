@@ -1,5 +1,7 @@
 # Preparación de Streamlit Community Cloud — sin desplegar
 
+**Actualización de integración:** la aplicación ya dispone de URL en https://rnt3app.streamlit.app/. M1 se incluye en la instalación y M3 se aprovisiona mediante configuración privada. Utilizar [la guía vigente de recursos](RECURSOS_M3.md); el texto inferior conserva el estado histórico de preparación. La prueba de instalación limpia comprobó los tres módulos con recepción privada M3 en este mismo equipo, sin validar una instalación Linux nueva.
+
 Estado 1 de diciembre de 2026: primera opción mantenida. Se preparan dependencias/configuración y recursos; **no se ha validado una instalación Linux ni el alojamiento**. No hay Docker ni Linux/WSL utilizable en esta máquina. No se instalaron.
 
 Actualización documental: Final de B (`1589543`) está integrado mediante merge normal; modifica su reporte/registros y añade un Word, sin cambiar modelos o servicio. Se reutilizan los 34 controles funcionales válidos y se comprobó arranque local en `http://127.0.0.1:8501`; Windows no valida Linux. M1 continúa sin adaptador/API y página propios. La [guía de entregables](../../GUIA_ENTREGABLES.md) distingue informe local completo, compartible y revisión manual. No hay nuevos secretos, recursos públicos, enlaces de descarga ni automatismos de despliegue.

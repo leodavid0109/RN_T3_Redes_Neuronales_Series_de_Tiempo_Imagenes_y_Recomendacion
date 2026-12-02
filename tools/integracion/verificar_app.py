@@ -23,6 +23,7 @@ CON_RECURSOS=False
 class CascaronTest(unittest.TestCase):
     def test_importaciones_fuera_de_la_raiz(self):
         codigo = ('from importlib.util import find_spec; import app.comun; '
+                  'from modulo1.api import rutas; assert len(rutas()) == 16; '
                   'assert find_spec("modulo2.src.m2.modelos") is not None; '
                   'assert find_spec("modulo3") is not None')
         proceso = subprocess.run([sys.executable, '-B', '-X', 'utf8', '-c', codigo],
@@ -39,7 +40,8 @@ class CascaronTest(unittest.TestCase):
             self.assertFalse(app.exception)
             self.assertEqual(app.title[0].value, titulo)
             if numero == 1:
-                self.assertTrue(any('Pendiente de entrega de API' in m.value for m in app.info))
+                self.assertFalse(app.error)
+                self.assertTrue(any(m.label == 'Flota pico (vehículos)' for m in app.metric))
             elif numero == 2:
                 self.assertFalse(app.error)
                 self.assertTrue(any('Esperando una imagen' in m.value for m in app.info))
@@ -55,7 +57,7 @@ class CascaronTest(unittest.TestCase):
         self.assertEqual(api_m2._modelo.cache_info().currsize,0,'Navegar no debe cargar pesos M2.')
 
     def test_api_ausente_o_dependencia_rota_no_rompe_la_pagina(self):
-        self.assertEqual([estado_api(n) for n in (1, 2, 3)], ['pendiente', 'localizada', 'localizada'])
+        self.assertEqual([estado_api(n) for n in (1, 2, 3)], ['localizada'] * 3)
         with patch('app.comun.importlib.util.find_spec', side_effect=ModuleNotFoundError(name='dependencia_interna')):
             self.assertEqual(estado_api(2), 'incompatible')
         with patch('app.comun.estado_api', return_value='incompatible'):
@@ -83,7 +85,7 @@ if __name__ == '__main__':
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     out = {'metodo': 'Streamlit AppTest; ejecución del motor, sin navegador manual',
            'con_recursos_locales': CON_RECURSOS, 'pruebas': result.testsRun, 'errores': len(result.errors), 'fallos': len(result.failures),
-           'paginas': {'Inicio': 'cascarón', 'M1': 'Módulo recibido; API pública pendiente', 'M2': 'API y página conectadas; imagen de entrada requerida', 'M3': 'API y página; recursos locales separados'},
+           'paginas': {'Inicio': 'Navegación a tres módulos', 'M1': 'Pronóstico y controles operativos conectados', 'M2': 'API y página conectadas; imagen de entrada requerida', 'M3': 'API y página; recursos privados o locales'},
            'carga_modelos_durante_navegacion': False, 'exito': result.wasSuccessful()}
     (ROOT / '.runtime-integracion' / ('app_revision_con_recursos.json' if CON_RECURSOS else 'app_revision_sin_recursos.json')).write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     sys.exit(not result.wasSuccessful())

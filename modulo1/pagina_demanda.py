@@ -35,7 +35,6 @@ def _size_fleet(par: int, ocupacion: float, cuantil: str, modelo: str, cuota: fl
     return api.size_fleet(par, ocupacion=ocupacion, cuantil=cuantil, modelo=modelo, cuota_mercado=cuota)
 
 
-st.title("Pronóstico de demanda y planeación de la operación")
 st.markdown(
     "Pronóstico de pasajeros a 30 días por ruta (diciembre de 2023, el periodo de prueba reservado) y "
     "dimensionamiento de **flota y conductores** por par de ida y vuelta. Los modelos están congelados: "
@@ -70,7 +69,8 @@ par = ruta["par"]
 f = _forecast(ruta["ruta"], clave_modelo)
 df = pd.DataFrame({"fecha": pd.to_datetime(f["fechas"]), "Pronóstico": f["puntual"], "P90": f["p90"], "Real": f["real"]})
 st.subheader(f"Pronóstico a 30 días · {f['nombre']}")
-st.caption(f"Modelo: {f['modelo_nombre']}. Origen {f['origen']}. La banda hasta el P90 marca la incertidumbre alta.")
+st.caption(f"Modelo puntual: {f['modelo_nombre']}. Origen {f['origen']}. "
+           "El P90 procede del modelo cuantílico MLP guardado y es común a los modelos puntuales.")
 st.line_chart(df.set_index("fecha")[["Real", "Pronóstico", "P90"]])
 
 col = st.columns(3)
@@ -89,7 +89,7 @@ m = st.columns(4)
 m[0].metric("Flota pico (vehículos)", s["flota_pico"])
 m[1].metric("Plantilla de conductores", s["plantilla_conductores"])
 m[2].metric("Despachos del mes", f"{s['despachos_mes']:,}")
-m[3].metric("Vueltas por vehículo/día", s["tramos_por_vehiculo_dia"])
+m[3].metric("Tramos por vehículo/día", s["tramos_por_vehiculo_dia"])
 if s["conductores_por_tramo"] == 2:
     st.info("Esta ruta supera 8 h de recorrido: requiere **dos conductores por vehículo** (Resolución 315 de 2013).")
 

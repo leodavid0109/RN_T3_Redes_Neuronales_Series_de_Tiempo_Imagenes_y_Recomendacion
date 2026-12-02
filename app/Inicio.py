@@ -4,10 +4,10 @@ from app.comun import preparar_pagina
 
 preparar_pagina('Redes neuronales para decisiones', '🏠')
 st.write('Proyecto académico de pronóstico de demanda, clasificación de conducción y recomendación de destinos.')
-st.info('M3 dispone de API y página para artefactos guardados y preferencias declaradas. '
-        'Las consultas requieren recibir los recursos locales verificados: esta rama no distribuye datos ni pesos de M3. '
-        'M1 entregó su módulo, sin API pública forecast/size_fleet. M2 tiene API y página conectadas; '
-        'las comprobaciones con imágenes técnicas no certifican desempeño con conductores reales.')
+st.info('Demanda permite consultar pronósticos guardados y ajustar la flota y los conductores. '
+        'Conducción clasifica una imagen y muestra probabilidades, alerta y Grad-CAM. '
+        'Destinos recomienda para un perfil existente o según preferencias declaradas. '
+        'Los resultados son académicos y dependen de los datos y supuestos documentados.')
 columnas = st.columns(3)
 for columna, titulo, texto, ruta in [
     (columnas[0], 'Demanda y operación', 'Pronóstico y dimensionamiento de flota y conductores.', 'pages/1_demanda.py'),

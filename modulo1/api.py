@@ -18,7 +18,6 @@ Todas devuelven tipos nativos de Python/listas (serializables a JSON), sin objet
 from __future__ import annotations
 
 import json
-import sys
 from functools import lru_cache
 from pathlib import Path
 
@@ -27,8 +26,7 @@ import pandas as pd
 
 # La ciencia operativa vive en src/m1/operacion.py. Se importa sin arrastrar TensorFlow.
 _RAIZ = Path(__file__).resolve().parent
-sys.path.insert(0, str(_RAIZ / "src"))
-from m1.operacion import dimensionar, parametros, plantilla, resumen  # noqa: E402
+from .src.m1.operacion import dimensionar, parametros, plantilla, resumen
 
 _PRED = _RAIZ / "resultados" / "prueba" / "predicciones_prueba.csv.gz"
 _P90 = _RAIZ / "resultados" / "prueba" / "predicciones_p90_prueba.csv.gz"
@@ -179,6 +177,7 @@ def size_fleet(par: int, ocupacion: float | None = None, cuantil: str = "puntual
 
 # --------------------------------------------------------------------------- autocomprobación
 if __name__ == "__main__":
+    import sys
     sys.stdout.reconfigure(encoding="utf-8")                 # la consola de Windows (cp1252) no imprime "→"
     print("rutas:", len(rutas()), "| pares:", len(pares()), "| modelos:", [m["clave"] for m in modelos()])
     f = forecast("11001-50001")

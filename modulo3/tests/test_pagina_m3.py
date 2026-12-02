@@ -55,11 +55,13 @@ class PaginaM3Test(unittest.TestCase):
     def test_06_estado_real_M1_M2_y_navegacion_sin_cargar_M3(self):
         with patch.object(servicio,'red',side_effect=AssertionError('No cargar desde navegación')):
             at=AppTest.from_file(ROOT/'app/Inicio.py',default_timeout=40).run()
-            self.assertTrue(any('M3 dispone de API' in m.value for m in at.info))
-            for ruta,estado in [('pages/1_demanda.py','Pendiente de entrega de API'),
-                                ('pages/2_conduccion.py','Esperando una imagen')]:
-                at.switch_page(ruta).run();self.assertFalse(at.exception)
-                self.assertTrue(any(estado in m.value for m in [*at.info,*at.warning]))
+            self.assertTrue(any('Destinos recomienda' in m.value for m in at.info))
+            at.switch_page('pages/1_demanda.py').run()
+            self.assertFalse(at.exception);self.assertFalse(at.error)
+            self.assertTrue(any(m.label=='Flota pico (vehículos)' for m in at.metric))
+            at.switch_page('pages/2_conduccion.py').run()
+            self.assertFalse(at.exception)
+            self.assertTrue(any('Esperando una imagen' in m.value for m in at.info))
 
 
 if __name__=='__main__':unittest.main()

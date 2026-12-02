@@ -14,6 +14,8 @@ except ImportError:
     st.stop()
 
 try:
+    from app.recursos import preparar_recomendacion
+    preparar_recomendacion()
     preferencias=api.list_preferences();usuarios=api.list_users()
 except api.ErrorM3 as exc:
     st.error(str(exc));st.stop()
