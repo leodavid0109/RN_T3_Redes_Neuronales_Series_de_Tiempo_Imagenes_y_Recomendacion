@@ -69,6 +69,19 @@ La instalación descarga únicamente las dependencias necesarias; no entrena ni 
 
 No se publicaron servicios, imágenes ni modelos. La consulta al profesor sobre procedencia State Farm/condiciones de uso sigue pendiente; omitir ejemplos en pantalla no resuelve esa cuestión.
 
+## Aplicación web
+
+La aplicación del proyecto está disponible en:
+
+**[Abrir la aplicación](https://rnt3app.streamlit.app/)**
+
+Integra los tres módulos del trabajo:
+
+- **Demanda y operación:** pronóstico de pasajeros y dimensionamiento de flota y conductores.
+- **Conducción distractiva:** clasificación de imágenes, probabilidades, alertas y mapas de interpretabilidad.
+- **Recomendación de destinos:** consulta de usuarios existentes y selección de preferencias para perfiles nuevos.
+
+Se accede desde el navegador, sin instalar el proyecto localmente.
 
 ## Enlaces de referencia
 
