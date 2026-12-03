@@ -23,3 +23,19 @@
 **Ablación.** Comparación en la que se retira un componente, como el contenido de tipo, para examinar su contribución dentro de la configuración estudiada.
 
 **Cobertura y HHI.** Medidas de variedad y concentración de la exposición de los destinos. Complementan precisión, exhaustividad y NDCG sin sustituirlas.
+
+# Anexo B. Repositorio y reporte del proyecto {#recursos-proyecto}
+
+El repositorio y la versión web del reporte del proyecto se encuentran disponibles en los siguientes enlaces:
+
+- [Repositorio del proyecto en GitHub](https://github.com/leodavid0109/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion)
+- [Reporte del proyecto en línea](https://leodavid0109.github.io/RN_T3_Redes_Neuronales_Series_de_Tiempo_Imagenes_y_Recomendacion/)
+
+# Anexo C. Material audiovisual {#material-audiovisual}
+
+Como material complementario del informe, se incluyen los siguientes videos:
+
+- [Video promocional](https://drive.google.com/file/d/1egGBRxM6E1IR3TlO-mfg7bl_0irg1iUE/view?usp=sharing)
+- [Video A](https://drive.google.com/file/d/1FTaNxpyUdQ8ldPV7KNATuXmDS4pJahsl/view?usp=sharing)
+- [Video B](https://drive.google.com/file/d/1nRQ0XRRmLmy6uKi1A8Vb1odL9F6_9Zm1/view?usp=sharing)
+- [Video C](https://drive.google.com/file/d/1L7Bs9y8uyRFD_1Cz5xWmTz0rmPZHx5Mm/view?usp=sharing)

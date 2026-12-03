@@ -2,7 +2,7 @@
   "tablas": 43,
   "figuras": 43,
   "referencias": 38,
-  "enlaces_internos": 210,
+  "enlaces_internos": 212,
   "enlaces_rotos": [],
   "rutas_locales_publicadas": [],
   "marcadores_o_alusiones_ia_fuera_de_sus_secciones": [],
@@ -14,5 +14,5 @@
   "palabras_M3_antes": 4001,
   "palabras_M3_despues": 5846,
   "html_autocontenido": true,
-  "sha256": "708fcbdfe02ae1e1adf81c3a512addbcbc72807723230822fecfa5465fb501d2"
+  "sha256": "3a6945232b3a6d82e9ba91fb189c87d50d4c3414d17ccc4c983fde741353a5b0"
 }

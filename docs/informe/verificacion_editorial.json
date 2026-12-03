@@ -519,7 +519,7 @@
       "titulo": "Comprobación sintética de la corrección de la similitud"
     }
   ],
-  "sha256_html": "708fcbdfe02ae1e1adf81c3a512addbcbc72807723230822fecfa5465fb501d2",
+  "sha256_html": "3a6945232b3a6d82e9ba91fb189c87d50d4c3414d17ccc4c983fde741353a5b0",
   "fuentes": {
     "01_presentacion.md": "d2e0ec81e9688abc8707b0f86b4a7ad0f4fa32e59b8dc752931e04af36f28edd",
     "02_fundamentacion.md": "c07d58fc5380a6bcba777fc214d6d18abc0bcd99d8eeb7a54f24f40db2c09c23",
