@@ -25,6 +25,23 @@ Opciones:
   --config A.json B.json     archivos de configuración (se combinan; por defecto auditoria.json y series.json)
   --set clave.subclave=valor cambia un parámetro sin editar archivos (repetible),
                              p. ej. --set series.criterios_cobertura.pct_dias_observados_min=90
+
+Variaciones con --set para la modificación en vivo (comando: python run.py demo --set ...).
+Archivo: configs/operacion.json. Cifras del escenario principal (Ridge, dic-2023): base = flota pico 88, 250 conductores.
+  operacion.ocupacion_objetivo.valor=0.7                  flota 105, conductores 300 (buses más vacíos → más buses)
+  operacion.ocupacion_objetivo.valor=0.95                 flota 79, conductores 224 (buses más llenos → menos buses)
+  operacion.horas_operacion_dia.valor=16                  flota 115, conductores 250 (menos vueltas por bus; las horas de manejo no cambian)
+  operacion.horas_alistamiento_por_tramo.valor=1.0        flota 117, conductores 283 (cada vuelta dura más)
+  operacion.cuota_mercado.valor=0.3                       flota 132, conductores 368 (la empresa atiende más pasajeros)
+  operacion.clases_vehiculo.bus.capacidad=50              flota 77, conductores 219 (más sillas por bus)
+  operacion.pares.5.horas_recorrido=7.5                   flota 88, conductores 210 (Bucaramanga ya no exige segundo conductor)
+  operacion.conductores.umbral_segundo_conductor_horas.valor=10   flota 88, conductores 214 (igual efecto: nadie supera 10 h)
+  operacion.conductores.ausentismo.valor=0.15             flota 88, conductores 280 (más reserva por ausentismo)
+  operacion.balance_flota.valor=suma                      flota 68, conductores 187 (los buses pueden pernoctar en el destino)
+  operacion.pronostico_principal=GRU_ensamble_5           flota 111, conductores 296 (la GRU pronostica más demanda)
+  Modelos válidos para pronostico_principal: A_naive_estacional, B_promedio_4_semanas,
+  C_ridge_2021-07_con_tope (por defecto), C_ridge_2021-07_sin_tope, MLP_ensamble_5, GRU_ensamble_5.
+  Al terminar, correr python run.py demo sin --set para dejar los resultados base.
 """
 from __future__ import annotations
 
@@ -64,7 +81,9 @@ def main(argv=None):
     t0 = time.time()
     pasos = list(PASOS[args.paso])
     # Dependencias: si faltan salidas previas, se ejecutan los pasos necesarios
-    if "lectura" not in pasos and not (resolve(cfg["datos"]["interim_dir"]) / "auditoria_codigos.npz").exists():
+    # demo, figuras y operacion solo leen resultados guardados: no necesitan el CSV original ni data/interim
+    solo_guardados = set(pasos) <= {"figuras", "operacion"}
+    if not solo_guardados and "lectura" not in pasos and not (resolve(cfg["datos"]["interim_dir"]) / "auditoria_codigos.npz").exists():
         pasos.insert(0, "lectura")
     if "eda" in pasos and "seleccion" not in pasos and not resolve(cfg["eda"]["rutas"]).exists():
         pasos.insert(pasos.index("eda"), "seleccion")

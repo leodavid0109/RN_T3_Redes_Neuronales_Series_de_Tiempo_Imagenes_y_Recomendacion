@@ -17,6 +17,30 @@ Uso (en Windows, `py` en lugar de `python`):
 Opciones comunes:
   --config configs/m2.yaml       archivo de configuración
   --set clave.subclave=valor     cambia cualquier parámetro sin editar el YAML (repetible)
+
+Variaciones con --set para la modificación en vivo (comando: py run.py entrenar --set ...).
+Archivo: configs/m2.yaml, sección red. `entrenar` NO reemplaza los modelos finales: guarda
+resultados/entrenar_<familia>_<fecha>.json e imprime el F1 macro. Usar pocas épocas en vivo y comparar
+contra una corrida base corta (py run.py entrenar --set red.epocas_max=3), no contra 0,855 (30 épocas).
+  red.epocas_max=3                       corrida corta de referencia
+  red.lr=0.01                            lr 10 veces mayor → inestable, F1 menor (borra lo preentrenado)
+  red.lr=0.0001                          lr muy baja → aprende lento, F1 menor con pocas épocas
+  red.familia=cnn --set red.optimizador=sgd --set red.lr=0.03    red desde cero → F1 menor e inestable
+  red.transfer.bloques_descongelados=0   solo la cabeza → F1 cerca de la referencia (~0,70 con épocas completas)
+  red.transfer.bloques_descongelados=9   ajusta toda la red → más lento, riesgo de sobreajuste
+  red.transfer.factor_lr_base=1.0        la base aprende al mismo ritmo que la cabeza → más inestable
+  red.dropout=0.6                        más regularización → F1 de entrenamiento menor, puede bajar en prueba
+  red.dropout=0.0                        sin dropout → más riesgo de sobreajuste
+  red.weight_decay=0.1                   encoge más los pesos → modelo más simple
+  red.optimizador=sgd --set red.lr=0.01  SGD con Nesterov en vez de AdamW
+  red.batch_size=16                      lotes pequeños → gradiente más ruidoso y más lento
+  red.paciencia=2                        parada temprana antes
+  red.cnn.bloques=3                      CNN más pequeña (solo con red.familia=cnn)
+  "red.aumento={rotacion: 15, brillo_contraste: 0.4, recorte_escala_min: 0.6, volteo_h: 0.5}"
+                                         aumento fuerte → empeora (cámara fija; el volteo cambia de lado la mano)
+  dispositivo=cpu                        forzar CPU (mucho más lento)
+  Otros pasos: py run.py evaluacion --set alertas.prevalencia_supuesta=0.05 (recalcula umbrales);
+  py run.py demo --set demo.max_imagenes_cpu=100. El umbral de alerta (0,82) se mueve en la app.
 """
 from __future__ import annotations
 
